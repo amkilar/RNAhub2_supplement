@@ -1,67 +1,42 @@
-library(tidyverse)
+require(tidyverse)
+require(forcats)
+require(scales)
 
 #--------------------------------------------------------------------------------------------------------------------------------------------------------
 
-#65
-plant_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.65.csv"
-plant_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Plants_taxonomy_table.tsv"
-plant_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/plant_genome_sizes_naf.tsv"
-
-
-#80  
-vertebrate_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_all_genomes_0.80.csv"
-vertebrates_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Vertebrates_taxonomy_table.tsv"
-vertebrates_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/vertebrate_genome_sizes_naf.tsv"
-
-#60  
-invertebrates_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.60.csv"
-invertebrates_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Invertebrate_taxonomy_table.tsv"
-invertebrates_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/invertebrate_genome_sizes_naf.tsv"
-
-#70
-fungi_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.70.csv"
-fungi_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Fungi_taxonomy_table.tsv"
-fungi_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/fungi_genome_sizes_naf.tsv"
-
-
-#------------------- UPDATING UP TO THE MOST RECENT NUMBERS ON RNAHUB WEBPAGE --------------------------
-
 #60
-plant_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.60_plants.csv"
-plant_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Plants_taxonomy_table.tsv"
-plant_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/plant_genome_sizes_naf.tsv"
+plant_subclustered <- "~/supplement/estimate_databases/01_input_data/RNaseMRP_one_per_cluster_0.60_plants.csv"
+plant_taxonomy <- "~/supplement/estimate_databases/01_input_data/Plants_taxonomy_table.tsv"
+plant_sizes <- "~/supplement/estimate_databases/01_input_data/plant_genome_sizes_naf.tsv"
 
 
 #80  
-vertebrate_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.80.csv"
-vertebrates_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Vertebrates_taxonomy_table.tsv"
-vertebrates_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/vertebrate_genome_sizes_naf.tsv"
+vertebrate_subclustered <- "~/supplement/estimate_databases/01_input_data/RNaseMRP_one_per_cluster_0.80.csv"
+vertebrates_taxonomy <- "~/supplement/estimate_databases/01_input_data/Vertebrates_taxonomy_table.tsv"
+vertebrates_sizes <- "~/supplement/estimate_databases/01_input_data/vertebrate_genome_sizes_naf.tsv"
 
 #60  
-invertebrates_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.60.csv"
-invertebrates_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Invertebrate_taxonomy_table.tsv"
-invertebrates_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/invertebrate_genome_sizes_naf.tsv"
+invertebrates_subclustered <- "~/supplement/estimate_databases/01_input_data/RNaseMRP_one_per_cluster_0.60.csv"
+invertebrates_taxonomy <- "~/supplement/estimate_databases/01_input_data/Invertebrate_taxonomy_table.tsv"
+invertebrates_sizes <- "~/supplement/estimate_databases/01_input_data/invertebrate_genome_sizes_naf.tsv"
 
 #70
-fungi_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.70.csv"
-fungi_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Fungi_taxonomy_table.tsv"
-fungi_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/fungi_genome_sizes_naf.tsv"
+fungi_subclustered <- "~/supplement/estimate_databases/01_input_data/RNaseMRP_one_per_cluster_0.70.csv"
+fungi_taxonomy <- "~/supplement/estimate_databases/01_input_data/Fungi_taxonomy_table.tsv"
+fungi_sizes <- "~/supplement/estimate_databases/01_input_data/fungi_genome_sizes_naf.tsv"
 
 #70
-mammals_subclustered <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.825.csv"
-mammals_taxonomy <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/Mammals_taxonomy_table.tsv"
-mammals_sizes <- "/Users/agata/mnt/eddy/RNAhub_genomes_selection/mammalian_genome_sizes_naf.tsv"
+mammals_subclustered <- "~/supplement/estimate_databases/01_input_data/RNaseMRP_one_per_cluster_0.825.csv"
+mammals_taxonomy <- "~/supplement/estimate_databases/01_input_data/Mammals_taxonomy_table.tsv"
+mammals_sizes <- "~/supplement/estimate_databases/01_input_data/mammalian_genome_sizes_naf.tsv"
 
 #------------------------------------------------------------------------------------------------------------
-
-
 
 
 # Helper to normalize missing taxon names to "others"
 normalize_taxon <- function(x) {
   ifelse(is.na(x) | x == "" | x == "NA", "others", x)
 }
-
 
 
 prepare_data <- function(taxonomy_input, subclusterd_input, genomes_sizes, db) {
@@ -97,15 +72,11 @@ prepare_data <- function(taxonomy_input, subclusterd_input, genomes_sizes, db) {
       family = normalize_taxon(family)
     )
   
-  out_dir <- paste0("/Users/agata/mnt/eddy/RNAhub_genomes_selection/", db)
+  out_dir <- paste0("~/supplement/estimate_databases/01_input_data/", db)
   write_csv(merge_clean, paste0(out_dir, "/", db, "_table_sizes_taxonomy.csv"))
   
   return(merge_clean)
 }
-
-
-library(forcats)
-library(scales)
 
 
 ### Function for plots
@@ -164,69 +135,38 @@ plot_taxon_representation <- function(df, rank_col, db, color) {
   # Dynamic height so long lists stay readable
   height_in <- max(6, nrow(agg) * 0.25)
   
-  out_dir <- paste0("/Users/agata/mnt/eddy/RNAhub_genomes_selection/", db)
+  out_dir <- paste0("~/supplement/estimate_databases/01_input_data/", db)
   
   if (!dir.exists(out_dir)) {
     dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
   }
-  
-  ggsave(paste0(out_dir, "/", db, "_", rank_col, ".eps"),
-         p, width = 10, height = height_in, dpi = 200, device = "eps", limitsize = FALSE)
-  
-  ggsave(paste0(out_dir, "/", db, "_", rank_col, ".png"),
-         p, width = 10, height = height_in, dpi = 200, device = "png", limitsize = FALSE)
 
   ggsave(paste0(out_dir, "/", db, "_", rank_col, ".pdf"),
          p, width = 10, height = height_in, dpi = 200, device = "pdf", limitsize = FALSE)
 
-  
-  under75 <- agg %>% filter(pct_rep < 75) %>% arrange(-total)
-  write_csv(under75, paste0(out_dir, "/", db, "_", rank_col, "_under75.csv"))
-
-  
-  p
-  
-  #return(agg)
 }
 
-
-#0496FF - Vertebrates
-#0f7173 - plants
-#ffbc42 - fungi
-#d81159 - invertebrates
-#54494b - mammals
 
 
 # Usage:
 merge_clean <- prepare_data(vertebrates_taxonomy, vertebrate_subclustered, vertebrates_sizes, "Vertebrates")
-plot_taxon_representation(merge_clean, "order",  "Vertebrates", "#0496FF")
 plot_taxon_representation(merge_clean, "class",  "Vertebrates", "#0496FF")
-plot_taxon_representation(merge_clean, "family", "Vertebrates", "#0496FF")
 
 merge_clean <- prepare_data(fungi_taxonomy, fungi_subclustered, fungi_sizes, "Fungi")
-plot_taxon_representation(merge_clean, "order",  "Fungi", "#ffbc42")
 plot_taxon_representation(merge_clean, "class",  "Fungi", "#ffbc42")
-plot_taxon_representation(merge_clean, "family", "Fungi", "#ffbc42")
+
 
 merge_clean <- prepare_data(plant_taxonomy, plant_subclustered, plant_sizes, "Plants")
-plot_taxon_representation(merge_clean, "order",  "Plants", "#0f7173")
 plot_taxon_representation(merge_clean, "class",  "Plants", "#0f7173")
-plot_taxon_representation(merge_clean, "family", "Plants", "#0f7173")
+
 
 merge_clean <- prepare_data(invertebrates_taxonomy, invertebrates_subclustered, invertebrates_sizes, "Invertebrates")
-plot_taxon_representation(merge_clean, "order",  "Invertebrates", "#d81159")
 plot_taxon_representation(merge_clean, "class",  "Invertebrates", "#d81159")
-plot_taxon_representation(merge_clean, "family", "Invertebrates", "#d81159")
+
 
 merge_clean <- prepare_data(mammals_taxonomy, mammals_subclustered, mammals_sizes, "Mammals")
 plot_taxon_representation(merge_clean, "order",  "Mammals", "#54494b")
-plot_taxon_representation(merge_clean, "class",  "Mammals", "#54494b")
-plot_taxon_representation(merge_clean, "family", "Mammals", "#54494b")
 
 
-
-merge_clean <- prepare_data(vertebrates_taxonomy, vertebrate_subclustered, vertebrates_sizes, "Vertebrates")
-
-merge_clean %>% filter(rnahub %in% TRUE) %>% nrow()
 
 
