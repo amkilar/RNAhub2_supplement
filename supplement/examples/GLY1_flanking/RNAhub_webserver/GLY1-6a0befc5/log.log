@@ -1,0 +1,11 @@
+2024-10-11 02:54:14,986 - rnahub - INFO - start
+2024-10-11 02:54:14,986 - rnahub - INFO - Namespace(cpus=16, db='/home/rnahub/db/1409_Acomycota_genomes-may19.fa', dev_skip_cmcalibrate=False, dev_skip_infernal=False, dev_skip_nhmmer0=False, dev_skip_nhmmer123=False, dev_skip_rscape=False, dry=False, evalue='1e-10', evalue_final='1e-5', fasta=['/home/rnahub/rnahub-web/media/jobs//GLY1-6a0befc5/seq.fa'], flanked=True, iteractions=3, job_name='', rscape=False, slurm=False, verbose=False)
+2024-10-10 21:30:39,201 - rnahub - INFO - start
+2024-10-10 21:30:39,201 - rnahub - INFO - Namespace(cpus=16, db='/home/rnahub/db/1409_Acomycota_genomes-may19.fa', dev_skip_cmcalibrate=False, dev_skip_infernal=False, dev_skip_nhmmer0=False, dev_skip_nhmmer123=False, dev_skip_rscape=False, dry=False, evalue='1e-10', evalue_final='1e-5', fasta=['/home/rnahub/rnahub-web/media/jobs//GLY1-6a0befc5/seq.fa'], flanked=True, iteractions=3, job_name='', rscape=False, slurm=False, verbose=False)
+2024-10-11 03:24:59,773 - rnahub - INFO - done
+2024-12-15 22:38:10,847 - rnahub - INFO - start
+2024-12-15 22:38:10,848 - rnahub - INFO - Namespace(cpus=16, db=['/home/rnahub/db/1409_Acomycota_genomes-may19.fa'], dev_skip_infernal=False, dev_skip_nhmmer0=False, dev_skip_nhmmer123=False, dev_skip_rscape=False, dev_skip_search=True, dry=False, evalue='1e-10', evalue_final='1e-5', fasta=['/home/rnahub/rnahub-web/media/jobs//GLY1-6a0befc5/seq.fa'], flanked=None, flanks_end=None, flanks_in_header=False, flanks_start=None, iteractions=3, job_folder='', job_name='', lmin=50, repeatmasker=True, rscape=False, slurm=False, verbose=False)
+2024-12-15 22:40:43,656 - rnahub - INFO - Normal termination of rnahub
+2024-12-15 22:42:23,709 - rnahub - INFO - start
+2024-12-15 22:42:23,709 - rnahub - INFO - Namespace(cpus=16, db=['/home/rnahub/db/1409_Acomycota_genomes-may19.fa'], dev_skip_infernal=False, dev_skip_nhmmer0=False, dev_skip_nhmmer123=False, dev_skip_rscape=False, dev_skip_search=True, dry=False, evalue='1e-10', evalue_final='1e-5', fasta=['/home/rnahub/rnahub-web/media/jobs//GLY1-6a0befc5/seq.fa'], flanked=None, flanks_end=None, flanks_in_header=False, flanks_start=None, iteractions=3, job_folder='', job_name='', lmin=50, repeatmasker=True, rscape=False, slurm=False, verbose=False)
+2024-12-15 22:44:17,482 - rnahub - INFO - Normal termination of rnahub

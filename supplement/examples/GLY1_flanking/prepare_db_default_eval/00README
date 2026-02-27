@@ -1,0 +1,9 @@
+
+
+### Download the experiment from RNAhub webserver
+
+```bash
+scp -r akilar@45.79.157.184:/home/akilar/GLY1_example .
+```
+
+
