@@ -1,0 +1,1 @@
+/home/rnahub/rnahub/rnahub.py --utot --repeatmasker --cpu 2 --evalue 1e-10 --evalue-final 1e-05 --input /home/rnahub/rnahub-web/media/jobs//TR_vert-90c56e6a/seq.fa --db /mnt/disk/dbs/Vertebrate_genome_db.fa

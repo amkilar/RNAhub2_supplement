@@ -1,0 +1,7 @@
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05           [-9.95,50.10]    [0 | 1 165 1 | 0.61 100.00 1.20] 
+#
+# in_CaCoFold in_given  left_pos      right_pos  score            E-value       pvalue       substitutions    power
+#------------------------------------------------------------------------------------------------------------------------
+*	~	       180	       238	50.09840	0.000999554	1.12523e-08	24		0.69

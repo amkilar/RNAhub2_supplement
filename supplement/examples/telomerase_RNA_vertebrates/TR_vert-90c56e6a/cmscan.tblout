@@ -1,0 +1,12 @@
+#target name         accession query name                                                accession mdl mdl from   mdl to seq from   seq to strand trunc pass   gc  bias  score   E-value inc description of target
+#------------------- --------- --------------------------------------------------------- --------- --- -------- -------- -------- -------- ------ ----- ---- ---- ----- ------ --------- --- ---------------------
+Telomerase-vert      RF00024   Vertebrate_telomerase_RNA_URS00004A7003_9606_Homo_sapiens -          cm        1      436       14      451      +    no    1 0.67  23.1  306.9   3.2e-80 !   Vertebrate telomerase RNA
+snoU82P              RF01151   Vertebrate_telomerase_RNA_URS00004A7003_9606_Homo_sapiens -         hmm       10       34      358      334      -     -    6 0.72   0.2   12.5      0.21 ?   Small nucleolar RNA U82P
+#
+# Program:         cmscan
+# Version:         1.1.4 (Dec 2020)
+# Pipeline mode:   SCAN
+# Query file:      /home/rnahub/rnahub-web/media/jobs//TR_vert-90c56e6a/seq.fa
+# Target file:     /home/rnahub/db/rfam/Rfam.cm
+# Option settings: /usr/lib/infernal/cmscan -o /home/rnahub/rnahub-web/media/jobs//TR_vert-90c56e6a/cmscan.out --tblout /home/rnahub/rnahub-web/media/jobs//TR_vert-90c56e6a/cmscan.tblout --acc --noali /home/rnahub/db/rfam/Rfam.cm /home/rnahub/rnahub-web/media/jobs//TR_vert-90c56e6a/seq.fa 
+# [ok]

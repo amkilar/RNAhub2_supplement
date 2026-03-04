@@ -1,0 +1,27 @@
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+     *    296		396		108		0.99
+     *    338		393		121		1.00
+          340		392		63		0.90
+          342		389		22		0.66
+          343		388		7		0.24
+          344		387		2		0.00
+     *    1038		1096		44		0.85
+          1040		1095		30		0.76
+     *    1045		1091		156		1.00
+          1046		1090		40		0.83
+          1105		1120		0		0.00
+          1106		1119		1		0.00
+     *    1107		1118		7		0.24
+          1108		1117		0		0.00
+          1362		1442		78		0.93
+#
+# BPAIRS 15
+# avg substitutions per BP  45.3
+# BPAIRS expected to covary 8.4 +/- 1.1
+# BPAIRS observed to covary 5
+#

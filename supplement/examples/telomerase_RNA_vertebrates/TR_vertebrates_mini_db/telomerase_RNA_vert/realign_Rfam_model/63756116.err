@@ -1,0 +1,10 @@
+
+Error: CM file /n/eddy_lab/users/akilar/telomerase_RNA/check/RF00024.cm not found (nor an .i1m binary of it)
+
+Error: CM file /n/eddy_lab/users/akilar/telomerase_RNA/check/RF00024.cm not found (nor an .i1m binary of it)
+Alignment input open failed.
+   can't guess alignment input format: empty file/no data
+   while reading file /n/eddy_lab/users/akilar/telomerase_RNA_vert/realign_Rfam_model/realignment.sto
+Alignment input open failed.
+   can't guess alignment input format: empty file/no data
+   while reading file /n/eddy_lab/users/akilar/telomerase_RNA_vert/realign_Rfam_model/realignment.sto
