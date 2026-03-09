@@ -1,0 +1,2 @@
+db,selected_threshold,selected_number_of_genomes,selected_total_size_MB,selected_total_size_GB,target_MB,target_GB,new_threshold
+Fungi,0.7,3087,34283,33.4794921875,131072,128,0.9

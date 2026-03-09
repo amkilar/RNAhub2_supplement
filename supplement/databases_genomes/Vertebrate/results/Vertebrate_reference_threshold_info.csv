@@ -1,0 +1,2 @@
+db,selected_threshold,selected_number_of_genomes,selected_total_size_MB,selected_total_size_GB,target_MB,target_GB,new_threshold
+Vertebrate,0.8,150,47898,46.775390625,338944,331,0.9
