@@ -1,0 +1,1 @@
+/home/akilar/rnahub/rnahub//rnahub.py --cpus 2 --input /home/akilar/GLY1_example/GLY1_query.fa --db /mnt/disk/dbs/Fungi_genome_db.fa --flanked /home/akilar/GLY1_example/GLY1_query_flanked.fa --job-folder /home/akilar/GLY_example_rnahub/rnahub

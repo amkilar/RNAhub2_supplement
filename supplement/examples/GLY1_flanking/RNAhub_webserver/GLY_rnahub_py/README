@@ -1,0 +1,20 @@
+
+
+### Aim
+I run this to see whether there is any difference between analysis I do through webserver or rnahub.py
+
+### Run
+
+QUERY="/home/akilar/GLY1_example/GLY1_query.fa"
+FLANKED="/home/akilar/GLY1_example/GLY1_query_flanked.fa"
+RNAHUB="/home/akilar/rnahub/rnahub/"
+RESULTS="/home/akilar/GLY_example_rnahub/rnahub"
+DB="/mnt/disk/dbs/Fungi_genome_db.fa"
+
+mkdir -p $RESULTS
+python "$RNAHUB/rnahub.py" --cpus 2 --input "$QUERY" --db "$DB" --flanked "$FLANKED" --job-folder "$RESULTS" > "$RESULTS/rnahub.log"
+
+
+
+
+
