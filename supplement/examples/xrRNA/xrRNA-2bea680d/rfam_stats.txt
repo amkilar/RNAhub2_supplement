@@ -1,0 +1,10 @@
+Alignment number:    1
+Format:              Stockholm
+Number of sequences: 45
+Alignment length:    228
+Total # residues:    2683
+Smallest:            51
+Largest:             199
+Average length:      59.6
+Average identity:    56%
+//

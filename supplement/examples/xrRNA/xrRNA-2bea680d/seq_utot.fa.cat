@@ -1,0 +1,7 @@
+## Total Sequences: 1
+## Total Length: 199
+## Total NonMask ( excluding >20bp runs of N/X bases ): 199
+## Total NonSub ( excluding all non ACGT bases ):199
+RepeatMasker version 4.1.7-p1 , default mode
+run with nhmmscan version 3.4 (Aug 2023)
+RM Library: HMM-Dfam_3.8
