@@ -1,0 +1,1 @@
+/home/akilar/rnahub/rnahub//rnahub.py --cpus 2 --input /home/akilar/rnahub_examples/CWC15/CWC15.fa --db /home/akilar/rnahub_examples/CWC15/Fungi.fasta

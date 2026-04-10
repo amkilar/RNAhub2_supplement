@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      CWC15
+Format:              Stockholm
+Number of sequences: 2009
+Alignment length:    5445
+Total # residues:    441695
+Smallest:            50
+Largest:             1488
+Average length:      219.9
+Average identity:    60%
+//
