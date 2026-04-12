@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      HOTAIR_D1:Homo_sapiens/1-526
+Format:              Stockholm
+Number of sequences: 9
+Alignment length:    571
+Total # residues:    1159
+Smallest:            90
+Largest:             194
+Average length:      128.8
+Average identity:    65%
+//

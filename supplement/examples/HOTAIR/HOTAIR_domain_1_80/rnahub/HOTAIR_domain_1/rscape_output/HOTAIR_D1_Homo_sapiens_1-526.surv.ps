@@ -1,0 +1,5695 @@
+%!PS-Adobe-2.0
+%%Title: /home/akilar/rnahub_examples/HOTAIR_domain_1_80/rnahub/HOTAIR_domain_1/rscape_output/HOTAIR_D1_Homo_sapiens_1-526.surv.ps
+%%Creator: gnuplot 5.4 patchlevel 2
+%%CreationDate: Sun Apr 12 17:14:17 2026
+%%DocumentFonts: (atend)
+%%BoundingBox: 50 50 554 770
+%%Orientation: Landscape
+%%Pages: (atend)
+%%EndComments
+%%BeginProlog
+/gnudict 256 dict def
+gnudict begin
+%
+% The following true/false flags may be edited by hand if desired.
+% The unit line width and grayscale image gamma correction may also be changed.
+%
+/Color true def
+/Blacktext false def
+/Solid false def
+/Dashlength 1 def
+/Landscape true def
+/Level1 false def
+/Level3 false def
+/Rounded false def
+/ClipToBoundingBox false def
+/SuppressPDFMark false def
+/TransparentPatterns false def
+/gnulinewidth 5.000 def
+/userlinewidth gnulinewidth def
+/Gamma 1.0 def
+/BackgroundColor {-1.000 -1.000 -1.000} def
+%
+/vshift -46 def
+/dl1 {
+  10.0 Dashlength userlinewidth gnulinewidth div mul mul mul
+  Rounded { currentlinewidth 0.75 mul sub dup 0 le { pop 0.01 } if } if
+} def
+/dl2 {
+  10.0 Dashlength userlinewidth gnulinewidth div mul mul mul
+  Rounded { currentlinewidth 0.75 mul add } if
+} def
+/hpt_ 31.5 def
+/vpt_ 31.5 def
+/hpt hpt_ def
+/vpt vpt_ def
+/doclip {
+  ClipToBoundingBox {
+    newpath 50 50 moveto 554 50 lineto 554 770 lineto 50 770 lineto closepath
+    clip
+  } if
+} def
+%
+% Gnuplot Prolog Version 5.2 (Dec 2017)
+%
+%/SuppressPDFMark true def
+%
+/M {moveto} bind def
+/L {lineto} bind def
+/R {rmoveto} bind def
+/V {rlineto} bind def
+/N {newpath moveto} bind def
+/Z {closepath} bind def
+/C {setrgbcolor} bind def
+/f {rlineto fill} bind def
+/g {setgray} bind def
+/Gshow {show} def   % May be redefined later in the file to support UTF-8
+/vpt2 vpt 2 mul def
+/hpt2 hpt 2 mul def
+/Lshow {currentpoint stroke M 0 vshift R 
+	Blacktext {gsave 0 setgray textshow grestore} {textshow} ifelse} def
+/Rshow {currentpoint stroke M dup stringwidth pop neg vshift R
+	Blacktext {gsave 0 setgray textshow grestore} {textshow} ifelse} def
+/Cshow {currentpoint stroke M dup stringwidth pop -2 div vshift R 
+	Blacktext {gsave 0 setgray textshow grestore} {textshow} ifelse} def
+/UP {dup vpt_ mul /vpt exch def hpt_ mul /hpt exch def
+  /hpt2 hpt 2 mul def /vpt2 vpt 2 mul def} def
+/DL {Color {setrgbcolor Solid {pop []} if 0 setdash}
+ {pop pop pop 0 setgray Solid {pop []} if 0 setdash} ifelse} def
+/BL {stroke userlinewidth 2 mul setlinewidth
+	Rounded {1 setlinejoin 1 setlinecap} if} def
+/AL {stroke userlinewidth 2 div setlinewidth
+	Rounded {1 setlinejoin 1 setlinecap} if} def
+/UL {dup gnulinewidth mul /userlinewidth exch def
+	dup 1 lt {pop 1} if 10 mul /udl exch def} def
+/PL {stroke userlinewidth setlinewidth
+	Rounded {1 setlinejoin 1 setlinecap} if} def
+3.8 setmiterlimit
+% Classic Line colors (version 5.0)
+/LCw {1 1 1} def
+/LCb {0 0 0} def
+/LCa {0 0 0} def
+/LC0 {1 0 0} def
+/LC1 {0 1 0} def
+/LC2 {0 0 1} def
+/LC3 {1 0 1} def
+/LC4 {0 1 1} def
+/LC5 {1 1 0} def
+/LC6 {0 0 0} def
+/LC7 {1 0.3 0} def
+/LC8 {0.5 0.5 0.5} def
+% Default dash patterns (version 5.0)
+/LTB {BL [] LCb DL} def
+/LTw {PL [] 1 setgray} def
+/LTb {PL [] LCb DL} def
+/LTa {AL [1 udl mul 2 udl mul] 0 setdash LCa setrgbcolor} def
+/LT0 {PL [] LC0 DL} def
+/LT1 {PL [2 dl1 3 dl2] LC1 DL} def
+/LT2 {PL [1 dl1 1.5 dl2] LC2 DL} def
+/LT3 {PL [6 dl1 2 dl2 1 dl1 2 dl2] LC3 DL} def
+/LT4 {PL [1 dl1 2 dl2 6 dl1 2 dl2 1 dl1 2 dl2] LC4 DL} def
+/LT5 {PL [4 dl1 2 dl2] LC5 DL} def
+/LT6 {PL [1.5 dl1 1.5 dl2 1.5 dl1 1.5 dl2 1.5 dl1 6 dl2] LC6 DL} def
+/LT7 {PL [3 dl1 3 dl2 1 dl1 3 dl2] LC7 DL} def
+/LT8 {PL [2 dl1 2 dl2 2 dl1 6 dl2] LC8 DL} def
+/SL {[] 0 setdash} def
+/Pnt {stroke [] 0 setdash gsave 1 setlinecap M 0 0 V stroke grestore} def
+/Dia {stroke [] 0 setdash 2 copy vpt add M
+  hpt neg vpt neg V hpt vpt neg V
+  hpt vpt V hpt neg vpt V closepath stroke
+  Pnt} def
+/Pls {stroke [] 0 setdash vpt sub M 0 vpt2 V
+  currentpoint stroke M
+  hpt neg vpt neg R hpt2 0 V stroke
+ } def
+/Box {stroke [] 0 setdash 2 copy exch hpt sub exch vpt add M
+  0 vpt2 neg V hpt2 0 V 0 vpt2 V
+  hpt2 neg 0 V closepath stroke
+  Pnt} def
+/Crs {stroke [] 0 setdash exch hpt sub exch vpt add M
+  hpt2 vpt2 neg V currentpoint stroke M
+  hpt2 neg 0 R hpt2 vpt2 V stroke} def
+/TriU {stroke [] 0 setdash 2 copy vpt 1.12 mul add M
+  hpt neg vpt -1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt 1.62 mul V closepath stroke
+  Pnt} def
+/Star {2 copy Pls Crs} def
+/BoxF {stroke [] 0 setdash exch hpt sub exch vpt add M
+  0 vpt2 neg V hpt2 0 V 0 vpt2 V
+  hpt2 neg 0 V closepath fill} def
+/TriUF {stroke [] 0 setdash vpt 1.12 mul add M
+  hpt neg vpt -1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt 1.62 mul V closepath fill} def
+/TriD {stroke [] 0 setdash 2 copy vpt 1.12 mul sub M
+  hpt neg vpt 1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt -1.62 mul V closepath stroke
+  Pnt} def
+/TriDF {stroke [] 0 setdash vpt 1.12 mul sub M
+  hpt neg vpt 1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt -1.62 mul V closepath fill} def
+/DiaF {stroke [] 0 setdash vpt add M
+  hpt neg vpt neg V hpt vpt neg V
+  hpt vpt V hpt neg vpt V closepath fill} def
+/Pent {stroke [] 0 setdash 2 copy gsave
+  translate 0 hpt M 4 {72 rotate 0 hpt L} repeat
+  closepath stroke grestore Pnt} def
+/PentF {stroke [] 0 setdash gsave
+  translate 0 hpt M 4 {72 rotate 0 hpt L} repeat
+  closepath fill grestore} def
+/Circle {stroke [] 0 setdash 2 copy
+  hpt 0 360 arc stroke Pnt} def
+/CircleF {stroke [] 0 setdash hpt 0 360 arc fill} def
+/C0 {BL [] 0 setdash 2 copy moveto vpt 90 450 arc} bind def
+/C1 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 0 90 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C2 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 90 180 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C3 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 0 180 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C4 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 180 270 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C5 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 0 90 arc
+	2 copy moveto
+	2 copy vpt 180 270 arc closepath fill
+	vpt 0 360 arc} bind def
+/C6 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 90 270 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C7 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 0 270 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C8 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 270 360 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C9 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 270 450 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C10 {BL [] 0 setdash 2 copy 2 copy moveto vpt 270 360 arc closepath fill
+	2 copy moveto
+	2 copy vpt 90 180 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C11 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 0 180 arc closepath fill
+	2 copy moveto
+	2 copy vpt 270 360 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C12 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 180 360 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C13 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 0 90 arc closepath fill
+	2 copy moveto
+	2 copy vpt 180 360 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/C14 {BL [] 0 setdash 2 copy moveto
+	2 copy vpt 90 360 arc closepath fill
+	vpt 0 360 arc} bind def
+/C15 {BL [] 0 setdash 2 copy vpt 0 360 arc closepath fill
+	vpt 0 360 arc closepath} bind def
+/Rec {newpath 4 2 roll moveto 1 index 0 rlineto 0 exch rlineto
+	neg 0 rlineto closepath} bind def
+/Square {dup Rec} bind def
+/Bsquare {vpt sub exch vpt sub exch vpt2 Square} bind def
+/S0 {BL [] 0 setdash 2 copy moveto 0 vpt rlineto BL Bsquare} bind def
+/S1 {BL [] 0 setdash 2 copy vpt Square fill Bsquare} bind def
+/S2 {BL [] 0 setdash 2 copy exch vpt sub exch vpt Square fill Bsquare} bind def
+/S3 {BL [] 0 setdash 2 copy exch vpt sub exch vpt2 vpt Rec fill Bsquare} bind def
+/S4 {BL [] 0 setdash 2 copy exch vpt sub exch vpt sub vpt Square fill Bsquare} bind def
+/S5 {BL [] 0 setdash 2 copy 2 copy vpt Square fill
+	exch vpt sub exch vpt sub vpt Square fill Bsquare} bind def
+/S6 {BL [] 0 setdash 2 copy exch vpt sub exch vpt sub vpt vpt2 Rec fill Bsquare} bind def
+/S7 {BL [] 0 setdash 2 copy exch vpt sub exch vpt sub vpt vpt2 Rec fill
+	2 copy vpt Square fill Bsquare} bind def
+/S8 {BL [] 0 setdash 2 copy vpt sub vpt Square fill Bsquare} bind def
+/S9 {BL [] 0 setdash 2 copy vpt sub vpt vpt2 Rec fill Bsquare} bind def
+/S10 {BL [] 0 setdash 2 copy vpt sub vpt Square fill 2 copy exch vpt sub exch vpt Square fill
+	Bsquare} bind def
+/S11 {BL [] 0 setdash 2 copy vpt sub vpt Square fill 2 copy exch vpt sub exch vpt2 vpt Rec fill
+	Bsquare} bind def
+/S12 {BL [] 0 setdash 2 copy exch vpt sub exch vpt sub vpt2 vpt Rec fill Bsquare} bind def
+/S13 {BL [] 0 setdash 2 copy exch vpt sub exch vpt sub vpt2 vpt Rec fill
+	2 copy vpt Square fill Bsquare} bind def
+/S14 {BL [] 0 setdash 2 copy exch vpt sub exch vpt sub vpt2 vpt Rec fill
+	2 copy exch vpt sub exch vpt Square fill Bsquare} bind def
+/S15 {BL [] 0 setdash 2 copy Bsquare fill Bsquare} bind def
+/D0 {gsave translate 45 rotate 0 0 S0 stroke grestore} bind def
+/D1 {gsave translate 45 rotate 0 0 S1 stroke grestore} bind def
+/D2 {gsave translate 45 rotate 0 0 S2 stroke grestore} bind def
+/D3 {gsave translate 45 rotate 0 0 S3 stroke grestore} bind def
+/D4 {gsave translate 45 rotate 0 0 S4 stroke grestore} bind def
+/D5 {gsave translate 45 rotate 0 0 S5 stroke grestore} bind def
+/D6 {gsave translate 45 rotate 0 0 S6 stroke grestore} bind def
+/D7 {gsave translate 45 rotate 0 0 S7 stroke grestore} bind def
+/D8 {gsave translate 45 rotate 0 0 S8 stroke grestore} bind def
+/D9 {gsave translate 45 rotate 0 0 S9 stroke grestore} bind def
+/D10 {gsave translate 45 rotate 0 0 S10 stroke grestore} bind def
+/D11 {gsave translate 45 rotate 0 0 S11 stroke grestore} bind def
+/D12 {gsave translate 45 rotate 0 0 S12 stroke grestore} bind def
+/D13 {gsave translate 45 rotate 0 0 S13 stroke grestore} bind def
+/D14 {gsave translate 45 rotate 0 0 S14 stroke grestore} bind def
+/D15 {gsave translate 45 rotate 0 0 S15 stroke grestore} bind def
+/DiaE {stroke [] 0 setdash vpt add M
+  hpt neg vpt neg V hpt vpt neg V
+  hpt vpt V hpt neg vpt V closepath stroke} def
+/BoxE {stroke [] 0 setdash exch hpt sub exch vpt add M
+  0 vpt2 neg V hpt2 0 V 0 vpt2 V
+  hpt2 neg 0 V closepath stroke} def
+/TriUE {stroke [] 0 setdash vpt 1.12 mul add M
+  hpt neg vpt -1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt 1.62 mul V closepath stroke} def
+/TriDE {stroke [] 0 setdash vpt 1.12 mul sub M
+  hpt neg vpt 1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt -1.62 mul V closepath stroke} def
+/PentE {stroke [] 0 setdash gsave
+  translate 0 hpt M 4 {72 rotate 0 hpt L} repeat
+  closepath stroke grestore} def
+/CircE {stroke [] 0 setdash 
+  hpt 0 360 arc stroke} def
+/Opaque {gsave closepath 1 setgray fill grestore 0 setgray closepath} def
+/DiaW {stroke [] 0 setdash vpt add M
+  hpt neg vpt neg V hpt vpt neg V
+  hpt vpt V hpt neg vpt V Opaque stroke} def
+/BoxW {stroke [] 0 setdash exch hpt sub exch vpt add M
+  0 vpt2 neg V hpt2 0 V 0 vpt2 V
+  hpt2 neg 0 V Opaque stroke} def
+/TriUW {stroke [] 0 setdash vpt 1.12 mul add M
+  hpt neg vpt -1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt 1.62 mul V Opaque stroke} def
+/TriDW {stroke [] 0 setdash vpt 1.12 mul sub M
+  hpt neg vpt 1.62 mul V
+  hpt 2 mul 0 V
+  hpt neg vpt -1.62 mul V Opaque stroke} def
+/PentW {stroke [] 0 setdash gsave
+  translate 0 hpt M 4 {72 rotate 0 hpt L} repeat
+  Opaque stroke grestore} def
+/CircW {stroke [] 0 setdash 
+  hpt 0 360 arc Opaque stroke} def
+/BoxFill {gsave Rec 1 setgray fill grestore} def
+/Density {
+  /Fillden exch def
+  currentrgbcolor
+  /ColB exch def /ColG exch def /ColR exch def
+  /ColR ColR Fillden mul Fillden sub 1 add def
+  /ColG ColG Fillden mul Fillden sub 1 add def
+  /ColB ColB Fillden mul Fillden sub 1 add def
+  ColR ColG ColB setrgbcolor} def
+/BoxColFill {gsave Rec PolyFill} def
+/PolyFill {gsave Density fill grestore grestore} def
+/h {rlineto rlineto rlineto closepath gsave fill grestore stroke} bind def
+%
+% PostScript Level 1 Pattern Fill routine for rectangles
+% Usage: x y w h s a XX PatternFill
+%	x,y = lower left corner of box to be filled
+%	w,h = width and height of box
+%	  a = angle in degrees between lines and x-axis
+%	 XX = 0/1 for no/yes cross-hatch
+%
+/PatternFill {gsave /PFa [ 9 2 roll ] def
+  PFa 0 get PFa 2 get 2 div add PFa 1 get PFa 3 get 2 div add translate
+  PFa 2 get -2 div PFa 3 get -2 div PFa 2 get PFa 3 get Rec
+  TransparentPatterns {} {gsave 1 setgray fill grestore} ifelse
+  clip
+  currentlinewidth 0.5 mul setlinewidth
+  /PFs PFa 2 get dup mul PFa 3 get dup mul add sqrt def
+  0 0 M PFa 5 get rotate PFs -2 div dup translate
+  0 1 PFs PFa 4 get div 1 add floor cvi
+	{PFa 4 get mul 0 M 0 PFs V} for
+  0 PFa 6 get ne {
+	0 1 PFs PFa 4 get div 1 add floor cvi
+	{PFa 4 get mul 0 2 1 roll M PFs 0 V} for
+ } if
+  stroke grestore} def
+%
+/languagelevel where
+ {pop languagelevel} {1} ifelse
+dup 2 lt
+	{/InterpretLevel1 true def
+	 /InterpretLevel3 false def}
+	{/InterpretLevel1 Level1 def
+	 2 gt
+	    {/InterpretLevel3 Level3 def}
+	    {/InterpretLevel3 false def}
+	 ifelse }
+ ifelse
+%
+% PostScript level 2 pattern fill definitions
+%
+/Level2PatternFill {
+/Tile8x8 {/PaintType 2 /PatternType 1 /TilingType 1 /BBox [0 0 8 8] /XStep 8 /YStep 8}
+	bind def
+/KeepColor {currentrgbcolor [/Pattern /DeviceRGB] setcolorspace} bind def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop 0 0 M 8 8 L 0 8 M 8 0 L stroke} 
+>> matrix makepattern
+/Pat1 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop 0 0 M 8 8 L 0 8 M 8 0 L stroke
+	0 4 M 4 8 L 8 4 L 4 0 L 0 4 L stroke}
+>> matrix makepattern
+/Pat2 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop 0 0 M 0 8 L
+	8 8 L 8 0 L 0 0 L fill}
+>> matrix makepattern
+/Pat3 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop -4 8 M 8 -4 L
+	0 12 M 12 0 L stroke}
+>> matrix makepattern
+/Pat4 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop -4 0 M 8 12 L
+	0 -4 M 12 8 L stroke}
+>> matrix makepattern
+/Pat5 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop -2 8 M 4 -4 L
+	0 12 M 8 -4 L 4 12 M 10 0 L stroke}
+>> matrix makepattern
+/Pat6 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop -2 0 M 4 12 L
+	0 -4 M 8 12 L 4 -4 M 10 8 L stroke}
+>> matrix makepattern
+/Pat7 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop 8 -2 M -4 4 L
+	12 0 M -4 8 L 12 4 M 0 10 L stroke}
+>> matrix makepattern
+/Pat8 exch def
+<< Tile8x8
+ /PaintProc {0.5 setlinewidth pop 0 -2 M 12 4 L
+	-4 0 M 12 8 L -4 4 M 8 10 L stroke}
+>> matrix makepattern
+/Pat9 exch def
+/Pattern1 {PatternBgnd KeepColor Pat1 setpattern} bind def
+/Pattern2 {PatternBgnd KeepColor Pat2 setpattern} bind def
+/Pattern3 {PatternBgnd KeepColor Pat3 setpattern} bind def
+/Pattern4 {PatternBgnd KeepColor Landscape {Pat5} {Pat4} ifelse setpattern} bind def
+/Pattern5 {PatternBgnd KeepColor Landscape {Pat4} {Pat5} ifelse setpattern} bind def
+/Pattern6 {PatternBgnd KeepColor Landscape {Pat9} {Pat6} ifelse setpattern} bind def
+/Pattern7 {PatternBgnd KeepColor Landscape {Pat8} {Pat7} ifelse setpattern} bind def
+} def
+%
+%
+%End of PostScript Level 2 code
+%
+/PatternBgnd {
+  TransparentPatterns {} {gsave 1 setgray fill grestore} ifelse
+} def
+%
+% Substitute for Level 2 pattern fill codes with
+% grayscale if Level 2 support is not selected.
+%
+/Level1PatternFill {
+/Pattern1 {0.250 Density} bind def
+/Pattern2 {0.500 Density} bind def
+/Pattern3 {0.750 Density} bind def
+/Pattern4 {0.125 Density} bind def
+/Pattern5 {0.375 Density} bind def
+/Pattern6 {0.625 Density} bind def
+/Pattern7 {0.875 Density} bind def
+} def
+%
+% Now test for support of Level 2 code
+%
+Level1 {Level1PatternFill} {Level2PatternFill} ifelse
+%
+/Symbol-Oblique /Symbol findfont [1 0 .167 1 0 0] makefont
+dup length dict begin {1 index /FID eq {pop pop} {def} ifelse} forall
+currentdict end definefont pop
+%
+/Metrics {ExtendTextBox Gswidth} def
+/Lwidth {currentpoint stroke M 0 vshift R Metrics} def
+/Rwidth {currentpoint stroke M dup stringwidth pop neg vshift R Metrics} def
+/Cwidth {currentpoint stroke M dup stringwidth pop -2 div vshift R Metrics} def
+/GLwidth {currentpoint stroke M 0 vshift R {ExtendTextBox} forall} def
+/GRwidth {currentpoint stroke M dup Gwidth vshift R {ExtendTextBox} forall} def
+/GCwidth {currentpoint stroke M dup Gwidth 2 div vshift R {ExtendTextBox} forall} def
+/GLwidth2 {0 Gwidth AddGlyphWidth} def
+/GRwidth2 {Gwidth -1 mul 0 AddGlyphWidth} def
+/GCwidth2 {Gwidth 2 div dup -1 mul AddGlyphWidth} def
+/AddGlyphWidth { dup TBx2 gt {userdict /TBx2 3 -1 roll put} {pop} ifelse
+                 dup TBx1 lt {userdict /TBx1 3 -1 roll put} {pop} ifelse } def
+/MFshow {
+   { dup 5 get 3 ge
+     { 5 get 3 eq {gsave} {grestore} ifelse }
+     {dup dup 0 get findfont exch 1 get scalefont setfont
+     [ currentpoint ] exch dup 2 get 0 exch R dup 5 get 2 ne {dup dup 6
+     get exch 4 get {textshow} {Metrics pop 0 R} ifelse }if dup 5 get 0 eq
+     {dup 3 get {2 get neg 0 exch R pop} {pop aload pop M} ifelse} {dup 5
+     get 1 eq {dup 2 get exch dup 3 get exch 6 get Gswidth pop -2 div
+     dup 0 R} {dup 6 get Gswidth pop -2 div 0 R 6 get
+     textshow 2 index {aload pop M neg 3 -1 roll neg R pop pop} {pop pop pop
+     pop aload pop M} ifelse }ifelse }ifelse }
+     ifelse }
+   forall} def
+/Gswidth {dup type /stringtype eq {stringwidth} {pop (n) stringwidth} ifelse} def
+/MFwidth {0 exch { dup 5 get 3 ge { 5 get 3 eq { 0 } { pop } ifelse }
+ {dup 3 get{dup dup 0 get findfont exch 1 get scalefont setfont
+     6 get Gswidth pop add} {pop} ifelse} ifelse} forall} def
+/MLshow { currentpoint stroke M
+  0 exch R
+  Blacktext {gsave 0 setgray MFshow grestore} {MFshow} ifelse } bind def
+/MRshow { currentpoint stroke M
+  exch dup MFwidth neg 3 -1 roll R
+  Blacktext {gsave 0 setgray MFshow grestore} {MFshow} ifelse } bind def
+/MCshow { currentpoint stroke M
+  exch dup MFwidth -2 div 3 -1 roll R
+  Blacktext {gsave 0 setgray MFshow grestore} {MFshow} ifelse } bind def
+/XYsave    { [( ) 1 2 true false 3 ()] } bind def
+/XYrestore { [( ) 1 2 true false 4 ()] } bind def
+Level1 SuppressPDFMark or 
+{} {
+/SDict 10 dict def
+systemdict /pdfmark known not {
+  userdict /pdfmark systemdict /cleartomark get put
+} if
+SDict begin [
+  /Title (/home/akilar/rnahub_examples/HOTAIR_domain_1_80/rnahub/HOTAIR_domain_1/rscape_output/HOTAIR_D1_Homo_sapiens_1-526.surv.ps)
+  /Subject (gnuplot plot)
+  /Creator (gnuplot 5.4 patchlevel 2)
+%  /Producer (gnuplot)
+%  /Keywords ()
+  /CreationDate (Sun Apr 12 17:14:17 2026)
+  /DOCINFO pdfmark
+end
+} ifelse
+%
+% Support for boxed text - Ethan A Merritt Sep 2016
+%
+/InitTextBox { userdict /TBy2 3 -1 roll put userdict /TBx2 3 -1 roll put
+           userdict /TBy1 3 -1 roll put userdict /TBx1 3 -1 roll put
+	   /Boxing true def } def
+/ExtendTextBox { dup type /stringtype eq
+    { Boxing { gsave dup false charpath pathbbox
+      dup TBy2 gt {userdict /TBy2 3 -1 roll put} {pop} ifelse
+      dup TBx2 gt {userdict /TBx2 3 -1 roll put} {pop} ifelse
+      dup TBy1 lt {userdict /TBy1 3 -1 roll put} {pop} ifelse
+      dup TBx1 lt {userdict /TBx1 3 -1 roll put} {pop} ifelse
+      grestore } if }
+    {} ifelse} def
+/PopTextBox { newpath TBx1 TBxmargin sub TBy1 TBymargin sub M
+               TBx1 TBxmargin sub TBy2 TBymargin add L
+	       TBx2 TBxmargin add TBy2 TBymargin add L
+	       TBx2 TBxmargin add TBy1 TBymargin sub L closepath } def
+/DrawTextBox { PL PopTextBox stroke /Boxing false def} def
+/FillTextBox { gsave PopTextBox fill grestore /Boxing false def} def
+0 0 0 0 InitTextBox
+/TBxmargin 20 def
+/TBymargin 20 def
+/Boxing false def
+/textshow { ExtendTextBox Gshow } def
+%
+end
+%%EndProlog
+%%Page: 1 1
+gnudict begin
+gsave
+doclip
+50 50 translate
+0.100 0.100 scale
+90 rotate
+0 -5040 translate
+0 setgray
+newpath
+(Helvetica) findfont 140 scalefont setfont
+BackgroundColor 0 lt 3 1 roll 0 lt exch 0 lt or or not {gsave BackgroundColor C clippath fill grestore} if
+1.000 UL
+LTb
+LCb setrgbcolor
+420 140 M
+63 0 V
+stroke
+336 140 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-8)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+/vshift -46 def
+1.000 UL
+LTb
+LCb setrgbcolor
+420 314 M
+31 0 V
+420 416 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 718 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-7)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 892 M
+31 0 V
+420 994 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 1296 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-6)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 1470 M
+31 0 V
+-31 102 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 1875 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-5)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2049 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 38 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 2453 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-4)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2627 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3031 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-3)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3205 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3609 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-2)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3783 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4188 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-1)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 4362 M
+31 0 V
+-31 101 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4766 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (0)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+789 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+789 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 (-5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1642 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+1642 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 0)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+2496 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+2496 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+3350 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+3350 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 10)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+4204 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+4204 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 15)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5058 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5058 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 20)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5911 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5911 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 25)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+0.00 0.00 1.00 C
+4764 2520 M
+[ [(Helvetica) 140.0 0.0 true true 0 (E 0.050)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+-133 2519 M
+currentpoint gsave translate -270 rotate 0 0 moveto
+[ [(Helvetica) 140.0 0.0 true true 0 (Distribution of pairs with covariation score > t)]
+] -46.7 MCshow
+grestore
+/Helvetica findfont 140 scalefont setfont
+LTb
+LCb setrgbcolor
+3557 -210 M
+[ [(Helvetica) 140.0 0.0 true true 0 (covariation score t)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+LTb
+% Begin plot #1
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+4650 1242 M
+0 1795 V
+% End plot #1
+stroke
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+3557 5109 M
+(HOTAIR_D1_Homo_sapiens_1-526 \(seqs 9 alen 128 avgid 73 bpairs 0\)) Cshow
+LTb
+1.000 UL
+LTb
+LCb setrgbcolor
+420 140 M
+63 0 V
+stroke
+336 140 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-8)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 314 M
+31 0 V
+420 416 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 718 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-7)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 892 M
+31 0 V
+420 994 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 1296 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-6)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 1470 M
+31 0 V
+-31 102 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 1875 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-5)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2049 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 38 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 2453 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-4)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2627 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3031 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-3)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3205 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3609 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-2)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3783 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4188 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-1)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 4362 M
+31 0 V
+-31 101 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4766 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (0)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+789 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+789 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 (-5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1642 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+1642 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 0)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+2496 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+2496 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+3350 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+3350 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 10)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+4204 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+4204 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 15)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5058 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5058 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 20)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5911 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5911 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 25)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+0.00 0.00 1.00 C
+4764 2520 M
+[ [(Helvetica) 140.0 0.0 true true 0 (E 0.050)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+-133 2519 M
+currentpoint gsave translate -270 rotate 0 0 moveto
+[ [(Helvetica) 140.0 0.0 true true 0 (Distribution of pairs with covariation score > t)]
+] -46.7 MCshow
+grestore
+/Helvetica findfont 140 scalefont setfont
+LTb
+LCb setrgbcolor
+3557 -210 M
+[ [(Helvetica) 140.0 0.0 true true 0 (covariation score t)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+LTb
+% Begin plot #1
+2.000 UL
+LTb
+LT2
+0.00 0.00 1.00 C
+4568 1755 M
+2127 0 V
+% End plot #1
+stroke
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+3557 5109 M
+(HOTAIR_D1_Homo_sapiens_1-526 \(seqs 9 alen 128 avgid 73 bpairs 0\)) Cshow
+LTb
+1.000 UL
+LTb
+LCb setrgbcolor
+420 140 M
+63 0 V
+stroke
+336 140 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-8)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 314 M
+31 0 V
+420 416 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 718 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-7)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 892 M
+31 0 V
+420 994 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 1296 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-6)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 1470 M
+31 0 V
+-31 102 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 1875 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-5)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2049 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 38 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 2453 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-4)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2627 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3031 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-3)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3205 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3609 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-2)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3783 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4188 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-1)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 4362 M
+31 0 V
+-31 101 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4766 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (0)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+789 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+789 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 (-5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1642 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+1642 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 0)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+2496 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+2496 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+3350 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+3350 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 10)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+4204 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+4204 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 15)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5058 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5058 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 20)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5911 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5911 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 25)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+0.00 0.00 0.00 C
+1675 416 M
+[ [(Helvetica) 140.0 0.0 true true 0 (null distribution)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+-133 2519 M
+currentpoint gsave translate -270 rotate 0 0 moveto
+[ [(Helvetica) 140.0 0.0 true true 0 (Distribution of pairs with covariation score > t)]
+] -46.7 MCshow
+grestore
+/Helvetica findfont 140 scalefont setfont
+LTb
+LCb setrgbcolor
+3557 -210 M
+[ [(Helvetica) 140.0 0.0 true true 0 (covariation score t)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+LTb
+% Begin plot #1
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 0.00 C
+4195 1753 CircE
+3697 1927 CircE
+3690 2029 CircE
+3665 2101 CircE
+3615 2157 CircE
+3608 2241 CircE
+3602 2275 CircE
+3596 2304 CircE
+3558 2331 CircE
+3520 2355 CircE
+3507 2415 CircE
+3501 2449 CircE
+3419 2464 CircE
+3387 2492 CircE
+3368 2505 CircE
+3286 2517 CircE
+3167 2529 CircE
+3072 2551 CircE
+3053 2561 CircE
+2952 2571 CircE
+2781 2580 CircE
+2775 2589 CircE
+2763 2598 CircE
+2699 2607 CircE
+2680 2623 CircE
+2636 2631 CircE
+2611 2638 CircE
+2573 2659 CircE
+2567 2685 CircE
+2554 2691 CircE
+2548 2709 CircE
+2542 2719 CircE
+2535 2730 CircE
+2529 2805 CircE
+2523 2809 CircE
+2516 2823 CircE
+2510 2827 CircE
+2504 2847 CircE
+2497 2859 CircE
+2491 2891 CircE
+2485 2914 CircE
+2479 2938 CircE
+2472 2944 CircE
+2466 2981 CircE
+2460 3001 CircE
+2453 3029 CircE
+2447 3044 CircE
+2441 3068 CircE
+2434 3086 CircE
+2428 3088 CircE
+2422 3106 CircE
+2415 3127 CircE
+2409 3163 CircE
+2403 3183 CircE
+2396 3197 CircE
+2390 3210 CircE
+2384 3225 CircE
+2378 3231 CircE
+2371 3242 CircE
+2365 3262 CircE
+2359 3269 CircE
+2352 3279 CircE
+2346 3298 CircE
+2340 3322 CircE
+2333 3340 CircE
+2327 3355 CircE
+2321 3365 CircE
+2314 3380 CircE
+2308 3387 CircE
+2302 3397 CircE
+2295 3407 CircE
+2289 3425 CircE
+2283 3438 CircE
+2277 3456 CircE
+2270 3468 CircE
+2264 3482 CircE
+2258 3489 CircE
+2251 3503 CircE
+2245 3521 CircE
+2239 3548 CircE
+2232 3567 CircE
+2226 3580 CircE
+2220 3592 CircE
+2213 3598 CircE
+2207 3609 CircE
+2201 3623 CircE
+2194 3630 CircE
+2188 3640 CircE
+2182 3651 CircE
+2176 3656 CircE
+2169 3661 CircE
+2163 3679 CircE
+2157 3690 CircE
+2150 3695 CircE
+2144 3711 CircE
+2138 3718 CircE
+2131 3726 CircE
+2125 3731 CircE
+2119 3733 CircE
+2112 3741 CircE
+2106 3743 CircE
+2100 3746 CircE
+2093 3750 CircE
+2087 3758 CircE
+2081 3762 CircE
+2075 3765 CircE
+2068 3770 CircE
+2062 3772 CircE
+2056 3775 CircE
+2049 3778 CircE
+2043 3781 CircE
+2037 3785 CircE
+2030 3791 CircE
+2024 3797 CircE
+2018 3801 CircE
+2011 3806 CircE
+2005 3814 CircE
+1999 3819 CircE
+1992 3825 CircE
+1986 3828 CircE
+1980 3831 CircE
+1974 3834 CircE
+1967 3840 CircE
+1961 3844 CircE
+1955 3849 CircE
+1948 3855 CircE
+1942 3859 CircE
+1936 3863 CircE
+1929 3866 CircE
+1923 3870 CircE
+1917 3874 CircE
+1910 3878 CircE
+1904 3882 CircE
+1898 3885 CircE
+1891 3892 CircE
+1885 3899 CircE
+1879 3904 CircE
+1873 3910 CircE
+1866 3918 CircE
+1860 3924 CircE
+1854 3930 CircE
+1847 3941 CircE
+1841 3946 CircE
+1835 3955 CircE
+1828 3983 CircE
+1822 4005 CircE
+1816 4021 CircE
+1809 4031 CircE
+1803 4038 CircE
+1797 4047 CircE
+1791 4051 CircE
+1784 4058 CircE
+1778 4063 CircE
+1772 4068 CircE
+1765 4073 CircE
+1759 4078 CircE
+1753 4083 CircE
+1746 4087 CircE
+1740 4091 CircE
+1734 4096 CircE
+1727 4099 CircE
+1721 4102 CircE
+1715 4106 CircE
+1708 4109 CircE
+1702 4113 CircE
+1696 4118 CircE
+1690 4124 CircE
+1683 4131 CircE
+1677 4137 CircE
+1671 4145 CircE
+1664 4156 CircE
+1658 4189 CircE
+1652 4239 CircE
+1645 4270 CircE
+1639 4653 CircE
+1633 4681 CircE
+1626 4698 CircE
+1620 4711 CircE
+1614 4720 CircE
+1607 4727 CircE
+1601 4731 CircE
+1595 4734 CircE
+1589 4736 CircE
+1582 4738 CircE
+1576 4740 CircE
+1570 4741 CircE
+1563 4743 CircE
+1557 4744 CircE
+1551 4745 CircE
+1544 4746 CircE
+1538 4748 CircE
+1532 4749 CircE
+1525 4750 CircE
+1519 4751 CircE
+1513 4752 CircE
+1506 4753 CircE
+1500 4754 CircE
+1494 4755 CircE
+1488 4755 CircE
+1481 4756 CircE
+1475 4756 CircE
+1469 4757 CircE
+1462 4757 CircE
+1456 4757 CircE
+1450 4758 CircE
+1443 4758 CircE
+1437 4758 CircE
+1431 4759 CircE
+1424 4759 CircE
+1418 4759 CircE
+1412 4760 CircE
+1405 4760 CircE
+1399 4760 CircE
+1393 4760 CircE
+1387 4761 CircE
+1380 4761 CircE
+1374 4762 CircE
+1368 4762 CircE
+1361 4762 CircE
+1355 4762 CircE
+1349 4763 CircE
+1342 4763 CircE
+1336 4763 CircE
+1330 4764 CircE
+1323 4764 CircE
+1317 4764 CircE
+1311 4764 CircE
+1304 4764 CircE
+1298 4765 CircE
+1292 4765 CircE
+1286 4765 CircE
+1279 4765 CircE
+1273 4765 CircE
+1267 4765 CircE
+1260 4765 CircE
+1254 4765 CircE
+1248 4765 CircE
+1241 4765 CircE
+1235 4765 CircE
+1229 4765 CircE
+1222 4765 CircE
+1216 4765 CircE
+1210 4766 CircE
+1203 4766 CircE
+1197 4766 CircE
+1191 4766 CircE
+1185 4766 CircE
+1178 4766 CircE
+1172 4766 CircE
+1166 4766 CircE
+1159 4766 CircE
+1153 4766 CircE
+1147 4766 CircE
+1140 4766 CircE
+1134 4766 CircE
+1128 4766 CircE
+1115 4766 CircE
+1109 4766 CircE
+1103 4766 CircE
+1096 4766 CircE
+1090 4766 CircE
+1084 4766 CircE
+1077 4766 CircE
+1052 4766 CircE
+1027 4766 CircE
+1020 4766 CircE
+1014 4766 CircE
+1008 4766 CircE
+995 4766 CircE
+970 4766 CircE
+951 4766 CircE
+% End plot #1
+2.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+3557 5109 M
+(HOTAIR_D1_Homo_sapiens_1-526 \(seqs 9 alen 128 avgid 73 bpairs 0\)) Cshow
+LTb
+1.000 UL
+LTb
+LCb setrgbcolor
+420 140 M
+63 0 V
+stroke
+336 140 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-8)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 314 M
+31 0 V
+420 416 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 718 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-7)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 892 M
+31 0 V
+420 994 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 1296 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-6)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 1470 M
+31 0 V
+-31 102 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 1875 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-5)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2049 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 38 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 2453 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-4)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2627 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3031 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-3)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3205 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3609 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-2)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3783 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4188 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-1)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 4362 M
+31 0 V
+-31 101 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4766 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (0)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+789 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+789 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 (-5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1642 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+1642 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 0)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+2496 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+2496 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+3350 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+3350 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 10)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+4204 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+4204 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 15)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5058 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5058 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 20)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5911 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5911 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 25)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+0.00 0.00 0.00 C
+1675 416 M
+[ [(Helvetica) 140.0 0.0 true true 0 (null distribution)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+-133 2519 M
+currentpoint gsave translate -270 rotate 0 0 moveto
+[ [(Helvetica) 140.0 0.0 true true 0 (Distribution of pairs with covariation score > t)]
+] -46.7 MCshow
+grestore
+/Helvetica findfont 140 scalefont setfont
+LTb
+LCb setrgbcolor
+3557 -210 M
+[ [(Helvetica) 140.0 0.0 true true 0 (covariation score t)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+LTb
+% Begin plot #1
+2.000 UL
+LTb
+0.00 0.00 0.00 C
+6695 904 M
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+stroke 5123 1554 M
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 3 V
+-7 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 2 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 3 V
+stroke 3552 2238 M
+-7 3 V
+-6 2 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 2 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 4 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 4 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-6 4 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 4 V
+-6 3 V
+-7 3 V
+-6 3 V
+-6 3 V
+-7 4 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 4 V
+-6 3 V
+-6 3 V
+-7 4 V
+-6 3 V
+-6 3 V
+-7 3 V
+-6 4 V
+-6 3 V
+-7 3 V
+-6 4 V
+-6 3 V
+-7 4 V
+-6 3 V
+-6 3 V
+-7 4 V
+-6 3 V
+-6 4 V
+-6 3 V
+-7 3 V
+-6 4 V
+-6 3 V
+-7 4 V
+-6 3 V
+-6 4 V
+-7 3 V
+-6 4 V
+-6 3 V
+-7 4 V
+-6 4 V
+-6 3 V
+-7 4 V
+-6 3 V
+-6 4 V
+-6 4 V
+-7 3 V
+-6 4 V
+-6 4 V
+-7 4 V
+-6 3 V
+-6 4 V
+-7 4 V
+-6 4 V
+-6 4 V
+-7 4 V
+-6 4 V
+-6 4 V
+-7 4 V
+-6 4 V
+-6 4 V
+-6 4 V
+-7 4 V
+-6 4 V
+-6 4 V
+-7 4 V
+-6 5 V
+-6 4 V
+-7 5 V
+-6 4 V
+-6 5 V
+-7 4 V
+-6 5 V
+-6 5 V
+-6 5 V
+-7 5 V
+-6 5 V
+-6 5 V
+-7 5 V
+-6 6 V
+-6 6 V
+-7 6 V
+-6 6 V
+-6 7 V
+-7 7 V
+-6 8 V
+-6 9 V
+-7 11 V
+% End plot #1
+stroke
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+3557 5109 M
+(HOTAIR_D1_Homo_sapiens_1-526 \(seqs 9 alen 128 avgid 73 bpairs 0\)) Cshow
+LTb
+1.000 UL
+LTb
+LCb setrgbcolor
+420 140 M
+63 0 V
+stroke
+336 140 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-8)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 314 M
+31 0 V
+420 416 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 718 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-7)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 892 M
+31 0 V
+420 994 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 1296 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-6)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 1470 M
+31 0 V
+-31 102 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 1875 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-5)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2049 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 38 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 2453 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-4)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2627 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3031 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-3)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3205 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3609 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-2)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3783 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4188 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-1)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 4362 M
+31 0 V
+-31 101 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4766 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (0)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+789 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+789 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 (-5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1642 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+1642 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 0)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+2496 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+2496 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 5)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+3350 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+3350 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 10)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+4204 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+4204 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 15)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5058 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5058 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 20)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+5911 140 M
+0 63 V
+0 4696 R
+0 -63 V
+stroke
+5911 0 M
+[ [(Helvetica) 140.0 0.0 true true 0 ( 25)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+0.00 0.00 1.00 C
+1675 692 M
+[ [(Helvetica) 140.0 0.0 true true 0 (all pairs)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+-133 2519 M
+currentpoint gsave translate -270 rotate 0 0 moveto
+[ [(Helvetica) 140.0 0.0 true true 0 (Distribution of pairs with covariation score > t)]
+] -46.7 MCshow
+grestore
+/Helvetica findfont 140 scalefont setfont
+LTb
+LCb setrgbcolor
+3557 -210 M
+[ [(Helvetica) 140.0 0.0 true true 0 (covariation score t)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+LTb
+% Begin plot #1
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+5628 2505 M
+-19 174 V
+-88 102 V
+-1332 72 V
+-240 56 V
+-113 46 V
+-152 39 V
+-31 33 V
+-165 30 V
+-120 26 V
+-18 24 V
+-57 22 V
+-57 20 V
+-57 52 V
+-69 15 V
+-32 41 V
+-25 35 V
+-76 11 V
+-271 10 V
+-63 10 V
+-82 10 V
+-38 9 V
+-114 48 V
+-13 8 V
+-50 63 V
+-19 11 V
+-6 73 V
+-13 4 V
+-6 12 V
+-13 4 V
+-6 3 V
+-13 7 V
+-44 57 V
+-25 22 V
+-7 7 V
+-6 3 V
+-6 5 V
+-6 9 V
+-7 14 V
+-12 2 V
+-7 11 V
+-6 4 V
+-13 2 V
+-12 6 V
+-32 4 V
+-12 18 V
+-7 9 V
+-6 7 V
+-13 21 V
+-6 8 V
+-6 6 V
+-13 3 V
+-6 9 V
+-7 6 V
+-12 2 V
+-13 7 V
+-25 11 V
+-13 5 V
+-6 5 V
+-6 4 V
+-7 10 V
+-6 14 V
+-6 1 V
+-7 6 V
+-6 5 V
+-6 4 V
+-13 1 V
+-6 2 V
+-6 5 V
+-7 4 V
+-6 10 V
+-6 3 V
+-7 2 V
+-6 5 V
+-6 1 V
+-7 11 V
+-6 39 V
+-6 1 V
+-7 6 V
+-6 10 V
+-6 15 V
+-6 1 V
+-7 6 V
+-6 0 V
+-6 4 V
+-7 3 V
+-6 5 V
+-6 2 V
+-7 1 V
+-6 2 V
+-6 3 V
+-7 1 V
+-6 6 V
+-6 5 V
+-7 6 V
+-6 3 V
+-6 12 V
+-6 3 V
+-7 4 V
+-6 39 V
+-6 27 V
+-7 3 V
+-6 28 V
+-6 124 V
+-7 2 V
+-6 358 V
+-6 73 V
+-7 3 V
+-6 6 V
+-6 5 V
+-7 3 V
+-6 2 V
+-6 1 V
+-6 1 V
+-7 1 V
+-6 1 V
+-6 1 V
+-7 1 V
+-6 2 V
+-6 1 V
+-7 0 V
+-6 1 V
+-6 1 V
+-7 1 V
+-6 1 V
+-6 0 V
+-7 1 V
+-6 1 V
+-6 1 V
+-6 0 V
+-7 0 V
+-6 1 V
+-6 0 V
+-7 1 V
+-6 1 V
+-6 0 V
+-7 0 V
+-6 0 V
+-6 2 V
+-7 1 V
+-6 0 V
+-6 0 V
+-7 0 V
+-6 1 V
+-6 0 V
+-6 0 V
+-7 0 V
+-6 0 V
+-13 1 V
+-6 0 V
+-6 0 V
+-7 0 V
+-6 0 V
+-13 0 V
+-6 0 V
+-6 0 V
+-7 1 V
+-6 0 V
+-6 0 V
+-6 0 V
+-7 0 V
+-6 0 V
+-6 0 V
+-13 1 V
+-6 0 V
+-7 0 V
+-6 0 V
+-6 0 V
+-7 0 V
+-6 0 V
+-6 0 V
+-7 0 V
+-6 1 V
+-6 0 V
+-6 0 V
+-7 0 V
+-6 0 V
+-6 0 V
+-13 0 V
+-6 0 V
+-26 1 V
+-6 0 V
+-6 0 V
+-13 0 V
+-38 0 V
+-12 0 V
+-13 0 V
+-6 0 V
+-7 0 V
+-12 0 V
+-51 0 V
+-6 0 V
+-6 0 V
+-26 0 V
+-31 0 V
+-19 0 V
+-13 0 V
+-19 1 V
+-12 0 V
+-51 0 V
+-25 0 V
+-19 0 V
+-63 0 V
+stroke
+LCw setrgbcolor
+1.000 UP
+5628 2505 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+5628 2505 CircE
+LCw setrgbcolor
+1.000 UP
+5609 2679 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+5609 2679 CircE
+LCw setrgbcolor
+1.000 UP
+5521 2781 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+5521 2781 CircE
+LCw setrgbcolor
+1.000 UP
+4189 2853 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+4189 2853 CircE
+LCw setrgbcolor
+1.000 UP
+3949 2909 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3949 2909 CircE
+LCw setrgbcolor
+1.000 UP
+3836 2955 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3836 2955 CircE
+LCw setrgbcolor
+1.000 UP
+3684 2994 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3684 2994 CircE
+LCw setrgbcolor
+1.000 UP
+3653 3027 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3653 3027 CircE
+LCw setrgbcolor
+1.000 UP
+3488 3057 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3488 3057 CircE
+LCw setrgbcolor
+1.000 UP
+3368 3083 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3368 3083 CircE
+LCw setrgbcolor
+1.000 UP
+3350 3107 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3350 3107 CircE
+LCw setrgbcolor
+1.000 UP
+3293 3129 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3293 3129 CircE
+LCw setrgbcolor
+1.000 UP
+3236 3149 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3236 3149 CircE
+LCw setrgbcolor
+1.000 UP
+3179 3201 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3179 3201 CircE
+LCw setrgbcolor
+1.000 UP
+3110 3216 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3110 3216 CircE
+LCw setrgbcolor
+1.000 UP
+3078 3257 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3078 3257 CircE
+LCw setrgbcolor
+1.000 UP
+3053 3292 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+3053 3292 CircE
+LCw setrgbcolor
+1.000 UP
+2977 3303 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2977 3303 CircE
+LCw setrgbcolor
+1.000 UP
+2706 3313 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2706 3313 CircE
+LCw setrgbcolor
+1.000 UP
+2643 3323 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2643 3323 CircE
+LCw setrgbcolor
+1.000 UP
+2561 3333 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2561 3333 CircE
+LCw setrgbcolor
+1.000 UP
+2523 3342 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2523 3342 CircE
+LCw setrgbcolor
+1.000 UP
+2409 3390 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2409 3390 CircE
+LCw setrgbcolor
+1.000 UP
+2396 3398 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2396 3398 CircE
+LCw setrgbcolor
+1.000 UP
+2346 3461 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2346 3461 CircE
+LCw setrgbcolor
+1.000 UP
+2327 3472 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2327 3472 CircE
+LCw setrgbcolor
+1.000 UP
+2321 3545 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2321 3545 CircE
+LCw setrgbcolor
+1.000 UP
+2308 3549 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2308 3549 CircE
+LCw setrgbcolor
+1.000 UP
+2302 3561 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2302 3561 CircE
+LCw setrgbcolor
+1.000 UP
+2289 3565 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2289 3565 CircE
+LCw setrgbcolor
+1.000 UP
+2283 3568 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2283 3568 CircE
+LCw setrgbcolor
+1.000 UP
+2270 3575 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2270 3575 CircE
+LCw setrgbcolor
+1.000 UP
+2226 3632 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2226 3632 CircE
+LCw setrgbcolor
+1.000 UP
+2201 3654 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2201 3654 CircE
+LCw setrgbcolor
+1.000 UP
+2194 3661 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2194 3661 CircE
+LCw setrgbcolor
+1.000 UP
+2188 3664 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2188 3664 CircE
+LCw setrgbcolor
+1.000 UP
+2182 3669 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2182 3669 CircE
+LCw setrgbcolor
+1.000 UP
+2176 3678 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2176 3678 CircE
+LCw setrgbcolor
+1.000 UP
+2169 3692 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2169 3692 CircE
+LCw setrgbcolor
+1.000 UP
+2157 3694 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2157 3694 CircE
+LCw setrgbcolor
+1.000 UP
+2150 3705 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2150 3705 CircE
+LCw setrgbcolor
+1.000 UP
+2144 3709 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2144 3709 CircE
+LCw setrgbcolor
+1.000 UP
+2131 3711 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2131 3711 CircE
+LCw setrgbcolor
+1.000 UP
+2119 3717 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2119 3717 CircE
+LCw setrgbcolor
+1.000 UP
+2087 3721 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2087 3721 CircE
+LCw setrgbcolor
+1.000 UP
+2075 3739 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2075 3739 CircE
+LCw setrgbcolor
+1.000 UP
+2068 3748 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2068 3748 CircE
+LCw setrgbcolor
+1.000 UP
+2062 3755 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2062 3755 CircE
+LCw setrgbcolor
+1.000 UP
+2049 3776 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2049 3776 CircE
+LCw setrgbcolor
+1.000 UP
+2043 3784 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2043 3784 CircE
+LCw setrgbcolor
+1.000 UP
+2037 3790 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2037 3790 CircE
+LCw setrgbcolor
+1.000 UP
+2024 3793 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2024 3793 CircE
+LCw setrgbcolor
+1.000 UP
+2018 3802 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2018 3802 CircE
+LCw setrgbcolor
+1.000 UP
+2011 3808 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+2011 3808 CircE
+LCw setrgbcolor
+1.000 UP
+1999 3810 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1999 3810 CircE
+LCw setrgbcolor
+1.000 UP
+1986 3817 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1986 3817 CircE
+LCw setrgbcolor
+1.000 UP
+1961 3828 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1961 3828 CircE
+LCw setrgbcolor
+1.000 UP
+1948 3833 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1948 3833 CircE
+LCw setrgbcolor
+1.000 UP
+1942 3838 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1942 3838 CircE
+LCw setrgbcolor
+1.000 UP
+1936 3842 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1936 3842 CircE
+LCw setrgbcolor
+1.000 UP
+1929 3852 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1929 3852 CircE
+LCw setrgbcolor
+1.000 UP
+1923 3866 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1923 3866 CircE
+LCw setrgbcolor
+1.000 UP
+1917 3867 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1917 3867 CircE
+LCw setrgbcolor
+1.000 UP
+1910 3873 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1910 3873 CircE
+LCw setrgbcolor
+1.000 UP
+1904 3878 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1904 3878 CircE
+LCw setrgbcolor
+1.000 UP
+1898 3882 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1898 3882 CircE
+LCw setrgbcolor
+1.000 UP
+1885 3883 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1885 3883 CircE
+LCw setrgbcolor
+1.000 UP
+1879 3885 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1879 3885 CircE
+LCw setrgbcolor
+1.000 UP
+1873 3890 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1873 3890 CircE
+LCw setrgbcolor
+1.000 UP
+1866 3894 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1866 3894 CircE
+LCw setrgbcolor
+1.000 UP
+1860 3904 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1860 3904 CircE
+LCw setrgbcolor
+1.000 UP
+1854 3907 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1854 3907 CircE
+LCw setrgbcolor
+1.000 UP
+1847 3909 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1847 3909 CircE
+LCw setrgbcolor
+1.000 UP
+1841 3914 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1841 3914 CircE
+LCw setrgbcolor
+1.000 UP
+1835 3915 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1835 3915 CircE
+LCw setrgbcolor
+1.000 UP
+1828 3926 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1828 3926 CircE
+LCw setrgbcolor
+1.000 UP
+1822 3965 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1822 3965 CircE
+LCw setrgbcolor
+1.000 UP
+1816 3966 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1816 3966 CircE
+LCw setrgbcolor
+1.000 UP
+1809 3972 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1809 3972 CircE
+LCw setrgbcolor
+1.000 UP
+1803 3982 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1803 3982 CircE
+LCw setrgbcolor
+1.000 UP
+1797 3997 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1797 3997 CircE
+LCw setrgbcolor
+1.000 UP
+1791 3998 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1791 3998 CircE
+LCw setrgbcolor
+1.000 UP
+1784 4004 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1784 4004 CircE
+LCw setrgbcolor
+1.000 UP
+1778 4004 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1778 4004 CircE
+LCw setrgbcolor
+1.000 UP
+1772 4008 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1772 4008 CircE
+LCw setrgbcolor
+1.000 UP
+1765 4011 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1765 4011 CircE
+LCw setrgbcolor
+1.000 UP
+1759 4016 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1759 4016 CircE
+LCw setrgbcolor
+1.000 UP
+1753 4018 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1753 4018 CircE
+LCw setrgbcolor
+1.000 UP
+1746 4019 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1746 4019 CircE
+LCw setrgbcolor
+1.000 UP
+1740 4021 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1740 4021 CircE
+LCw setrgbcolor
+1.000 UP
+1734 4024 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1734 4024 CircE
+LCw setrgbcolor
+1.000 UP
+1727 4025 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1727 4025 CircE
+LCw setrgbcolor
+1.000 UP
+1721 4031 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1721 4031 CircE
+LCw setrgbcolor
+1.000 UP
+1715 4036 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1715 4036 CircE
+LCw setrgbcolor
+1.000 UP
+1708 4042 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1708 4042 CircE
+LCw setrgbcolor
+1.000 UP
+1702 4045 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1702 4045 CircE
+LCw setrgbcolor
+1.000 UP
+1696 4057 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1696 4057 CircE
+LCw setrgbcolor
+1.000 UP
+1690 4060 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1690 4060 CircE
+LCw setrgbcolor
+1.000 UP
+1683 4064 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1683 4064 CircE
+LCw setrgbcolor
+1.000 UP
+1677 4103 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1677 4103 CircE
+LCw setrgbcolor
+1.000 UP
+1671 4130 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1671 4130 CircE
+LCw setrgbcolor
+1.000 UP
+1664 4133 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1664 4133 CircE
+LCw setrgbcolor
+1.000 UP
+1658 4161 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1658 4161 CircE
+LCw setrgbcolor
+1.000 UP
+1652 4285 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1652 4285 CircE
+LCw setrgbcolor
+1.000 UP
+1645 4287 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1645 4287 CircE
+LCw setrgbcolor
+1.000 UP
+1639 4645 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1639 4645 CircE
+LCw setrgbcolor
+1.000 UP
+1633 4718 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1633 4718 CircE
+LCw setrgbcolor
+1.000 UP
+1626 4721 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1626 4721 CircE
+LCw setrgbcolor
+1.000 UP
+1620 4727 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1620 4727 CircE
+LCw setrgbcolor
+1.000 UP
+1614 4732 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1614 4732 CircE
+LCw setrgbcolor
+1.000 UP
+1607 4735 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1607 4735 CircE
+LCw setrgbcolor
+1.000 UP
+1601 4737 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1601 4737 CircE
+LCw setrgbcolor
+1.000 UP
+1595 4738 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1595 4738 CircE
+LCw setrgbcolor
+1.000 UP
+1589 4739 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1589 4739 CircE
+LCw setrgbcolor
+1.000 UP
+1582 4740 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1582 4740 CircE
+LCw setrgbcolor
+1.000 UP
+1576 4741 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1576 4741 CircE
+LCw setrgbcolor
+1.000 UP
+1570 4742 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1570 4742 CircE
+LCw setrgbcolor
+1.000 UP
+1563 4743 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1563 4743 CircE
+LCw setrgbcolor
+1.000 UP
+1557 4745 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1557 4745 CircE
+LCw setrgbcolor
+1.000 UP
+1551 4746 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1551 4746 CircE
+LCw setrgbcolor
+1.000 UP
+1544 4746 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1544 4746 CircE
+LCw setrgbcolor
+1.000 UP
+1538 4747 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1538 4747 CircE
+LCw setrgbcolor
+1.000 UP
+1532 4748 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1532 4748 CircE
+LCw setrgbcolor
+1.000 UP
+1525 4749 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1525 4749 CircE
+LCw setrgbcolor
+1.000 UP
+1519 4750 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1519 4750 CircE
+LCw setrgbcolor
+1.000 UP
+1513 4750 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1513 4750 CircE
+LCw setrgbcolor
+1.000 UP
+1506 4751 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1506 4751 CircE
+LCw setrgbcolor
+1.000 UP
+1500 4752 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1500 4752 CircE
+LCw setrgbcolor
+1.000 UP
+1494 4753 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1494 4753 CircE
+LCw setrgbcolor
+1.000 UP
+1488 4753 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1488 4753 CircE
+LCw setrgbcolor
+1.000 UP
+1481 4753 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1481 4753 CircE
+LCw setrgbcolor
+1.000 UP
+1475 4754 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1475 4754 CircE
+LCw setrgbcolor
+1.000 UP
+1469 4754 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1469 4754 CircE
+LCw setrgbcolor
+1.000 UP
+1462 4755 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1462 4755 CircE
+LCw setrgbcolor
+1.000 UP
+1456 4756 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1456 4756 CircE
+LCw setrgbcolor
+1.000 UP
+1450 4756 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1450 4756 CircE
+LCw setrgbcolor
+1.000 UP
+1443 4756 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1443 4756 CircE
+LCw setrgbcolor
+1.000 UP
+1437 4756 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1437 4756 CircE
+LCw setrgbcolor
+1.000 UP
+1431 4758 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1431 4758 CircE
+LCw setrgbcolor
+1.000 UP
+1424 4759 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1424 4759 CircE
+LCw setrgbcolor
+1.000 UP
+1418 4759 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1418 4759 CircE
+LCw setrgbcolor
+1.000 UP
+1412 4759 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1412 4759 CircE
+LCw setrgbcolor
+1.000 UP
+1405 4759 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1405 4759 CircE
+LCw setrgbcolor
+1.000 UP
+1399 4760 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1399 4760 CircE
+LCw setrgbcolor
+1.000 UP
+1393 4760 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1393 4760 CircE
+LCw setrgbcolor
+1.000 UP
+1387 4760 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1387 4760 CircE
+LCw setrgbcolor
+1.000 UP
+1380 4760 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1380 4760 CircE
+LCw setrgbcolor
+1.000 UP
+1374 4760 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1374 4760 CircE
+LCw setrgbcolor
+1.000 UP
+1361 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1361 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1355 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1355 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1349 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1349 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1342 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1342 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1336 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1336 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1323 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1323 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1317 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1317 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1311 4761 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1311 4761 CircE
+LCw setrgbcolor
+1.000 UP
+1304 4762 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1304 4762 CircE
+LCw setrgbcolor
+1.000 UP
+1298 4762 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1298 4762 CircE
+LCw setrgbcolor
+1.000 UP
+1292 4762 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1292 4762 CircE
+LCw setrgbcolor
+1.000 UP
+1286 4762 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1286 4762 CircE
+LCw setrgbcolor
+1.000 UP
+1279 4762 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1279 4762 CircE
+LCw setrgbcolor
+1.000 UP
+1273 4762 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1273 4762 CircE
+LCw setrgbcolor
+1.000 UP
+1267 4762 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1267 4762 CircE
+LCw setrgbcolor
+1.000 UP
+1254 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1254 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1248 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1248 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1241 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1241 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1235 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1235 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1229 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1229 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1222 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1222 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1216 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1216 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1210 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1210 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1203 4763 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1203 4763 CircE
+LCw setrgbcolor
+1.000 UP
+1197 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1197 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1191 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1191 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1185 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1185 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1178 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1178 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1172 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1172 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1166 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1166 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1153 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1153 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1147 4764 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1147 4764 CircE
+LCw setrgbcolor
+1.000 UP
+1121 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1121 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1115 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1115 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1109 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1109 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1096 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1096 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1058 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1058 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1046 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1046 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1033 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1033 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1027 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1027 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1020 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1020 4765 CircE
+LCw setrgbcolor
+1.000 UP
+1008 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+1008 4765 CircE
+LCw setrgbcolor
+1.000 UP
+957 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+957 4765 CircE
+LCw setrgbcolor
+1.000 UP
+951 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+951 4765 CircE
+LCw setrgbcolor
+1.000 UP
+945 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+945 4765 CircE
+LCw setrgbcolor
+1.000 UP
+919 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+919 4765 CircE
+LCw setrgbcolor
+1.000 UP
+888 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+888 4765 CircE
+LCw setrgbcolor
+1.000 UP
+869 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+869 4765 CircE
+LCw setrgbcolor
+1.000 UP
+856 4765 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+856 4765 CircE
+LCw setrgbcolor
+1.000 UP
+837 4766 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+837 4766 CircE
+LCw setrgbcolor
+1.000 UP
+825 4766 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+825 4766 CircE
+LCw setrgbcolor
+1.000 UP
+774 4766 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+774 4766 CircE
+LCw setrgbcolor
+1.000 UP
+749 4766 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+749 4766 CircE
+LCw setrgbcolor
+1.000 UP
+730 4766 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+730 4766 CircE
+LCw setrgbcolor
+1.000 UP
+667 4766 CircleF
+0.700 UP
+2.000 UL
+LTb
+0.00 0.00 1.00 C
+667 4766 CircE
+% End plot #1
+2.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+3557 5109 M
+(HOTAIR_D1_Homo_sapiens_1-526 \(seqs 9 alen 128 avgid 73 bpairs 0\)) Cshow
+LTb
+1.000 UL
+LTb
+LCb setrgbcolor
+420 140 M
+63 0 V
+stroke
+336 140 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-8)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 314 M
+31 0 V
+420 416 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 718 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-7)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 892 M
+31 0 V
+420 994 M
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 1296 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-6)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 1470 M
+31 0 V
+-31 102 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 1875 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-5)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2049 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 38 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 2453 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-4)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 2627 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3031 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-3)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3205 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 26 R
+63 0 V
+stroke
+336 3609 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-2)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 3783 M
+31 0 V
+-31 102 R
+31 0 V
+-31 72 R
+31 0 V
+-31 56 R
+31 0 V
+-31 46 R
+31 0 V
+-31 39 R
+31 0 V
+-31 33 R
+31 0 V
+-31 30 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4188 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-1)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+420 4362 M
+31 0 V
+-31 101 R
+31 0 V
+-31 73 R
+31 0 V
+-31 56 R
+31 0 V
+-31 45 R
+31 0 V
+-31 39 R
+31 0 V
+-31 34 R
+31 0 V
+-31 29 R
+31 0 V
+-31 27 R
+63 0 V
+stroke
+336 4766 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (0)]
+] -60.7 MRshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 136 M
+-31 0 V
+31 30 R
+-31 0 V
+31 26 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 192 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-4)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 366 M
+-31 0 V
+31 102 R
+-31 0 V
+31 72 R
+-31 0 V
+31 56 R
+-31 0 V
+31 46 R
+-31 0 V
+31 39 R
+-31 0 V
+31 33 R
+-31 0 V
+31 30 R
+-31 0 V
+31 26 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 770 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-3)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 944 M
+-31 0 V
+31 102 R
+-31 0 V
+31 72 R
+-31 0 V
+31 56 R
+-31 0 V
+31 46 R
+-31 0 V
+31 39 R
+-31 0 V
+31 33 R
+-31 0 V
+31 30 R
+-31 0 V
+31 26 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 1348 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-2)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 1523 M
+-31 0 V
+31 101 R
+-31 0 V
+31 73 R
+-31 0 V
+31 56 R
+-31 0 V
+31 45 R
+-31 0 V
+31 39 R
+-31 0 V
+31 34 R
+-31 0 V
+31 29 R
+-31 0 V
+31 27 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 1927 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (-1)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 2101 M
+-31 0 V
+31 102 R
+-31 0 V
+31 72 R
+-31 0 V
+31 56 R
+-31 0 V
+31 46 R
+-31 0 V
+31 38 R
+-31 0 V
+31 34 R
+-31 0 V
+31 29 R
+-31 0 V
+31 27 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 2505 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (0)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 2679 M
+-31 0 V
+31 102 R
+-31 0 V
+31 72 R
+-31 0 V
+31 56 R
+-31 0 V
+31 46 R
+-31 0 V
+31 39 R
+-31 0 V
+31 33 R
+-31 0 V
+31 30 R
+-31 0 V
+31 26 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 3083 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (1)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 3257 M
+-31 0 V
+31 102 R
+-31 0 V
+31 72 R
+-31 0 V
+31 56 R
+-31 0 V
+31 46 R
+-31 0 V
+31 39 R
+-31 0 V
+31 33 R
+-31 0 V
+31 30 R
+-31 0 V
+31 26 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 3661 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (2)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 3835 M
+-31 0 V
+31 102 R
+-31 0 V
+31 72 R
+-31 0 V
+31 57 R
+-31 0 V
+31 45 R
+-31 0 V
+31 39 R
+-31 0 V
+31 34 R
+-31 0 V
+31 29 R
+-31 0 V
+31 27 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 4240 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (3)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+6695 4414 M
+-31 0 V
+31 101 R
+-31 0 V
+31 73 R
+-31 0 V
+31 56 R
+-31 0 V
+31 46 R
+-31 0 V
+31 38 R
+-31 0 V
+31 34 R
+-31 0 V
+31 29 R
+-31 0 V
+31 27 R
+-63 0 V
+stroke
+0.00 0.00 1.00 C
+6359 4818 M
+[ [(Helvetica) 140.0 0.0 true true 0 (10)]
+[(Helvetica) 112.0 70.0 true true 0 (4)]
+] -60.7 MLshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+0.00 0.00 1.00 C
+1675 692 M
+[ [(Helvetica) 140.0 0.0 true true 0 (all pairs)]
+] -46.7 MCshow
+/Helvetica findfont 140 scalefont setfont
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+-133 2519 M
+currentpoint gsave translate -270 rotate 0 0 moveto
+[ [(Helvetica) 140.0 0.0 true true 0 (Distribution of pairs with covariation score > t)]
+] -46.7 MCshow
+grestore
+/Helvetica findfont 140 scalefont setfont
+LTb
+0.00 0.00 1.00 C
+6933 2519 M
+currentpoint gsave translate -270 rotate 0 0 moveto
+[ [(Helvetica) 140.0 0.0 true true 0 (Expected # pairs with score > t)]
+] -46.7 MCshow
+grestore
+/Helvetica findfont 140 scalefont setfont
+LTb
+% Begin plot #1
+1.000 UL
+LTb
+0.58 0.00 0.83 C
+% End plot #1
+2.000 UL
+LTb
+LCb setrgbcolor
+1.000 UL
+LTB
+LCb setrgbcolor
+420 4899 N
+420 140 L
+6275 0 V
+0 4759 V
+-6275 0 V
+Z stroke
+1.000 UP
+1.000 UL
+LTb
+LCb setrgbcolor
+LCb setrgbcolor
+3557 5109 M
+(HOTAIR_D1_Homo_sapiens_1-526 \(seqs 9 alen 128 avgid 73 bpairs 0\)) Cshow
+LTb
+stroke
+grestore
+end
+showpage
+%%Trailer
+%%DocumentFonts: Helvetica
+%%Pages: 1
