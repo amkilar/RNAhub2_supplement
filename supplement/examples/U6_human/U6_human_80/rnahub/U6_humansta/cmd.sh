@@ -1,0 +1,1 @@
+/home/akilar/rnahub/rnahub//rnahub.py --cpus 2 --input /home/akilar/rnahub_examples/U6_human_80/U6_human.fasta --db /home/akilar/rnahub_examples/U6_human_80/Vertebrates_80.fasta --job-folder /home/akilar/rnahub_examples/U6_human_80/rnahub

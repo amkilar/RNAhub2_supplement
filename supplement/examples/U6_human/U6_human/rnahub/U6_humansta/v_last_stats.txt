@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      u6_human
+Format:              Stockholm
+Number of sequences: 770
+Alignment length:    2020
+Total # residues:    78200
+Smallest:            63
+Largest:             109
+Average length:      101.6
+Average identity:    96%
+//
