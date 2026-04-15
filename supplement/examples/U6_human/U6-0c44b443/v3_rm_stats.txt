@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      u6
+Format:              Stockholm
+Number of sequences: 178
+Alignment length:    1238
+Total # residues:    18148
+Smallest:            62
+Largest:             106
+Average length:      102.0
+Average identity:    94%
+//

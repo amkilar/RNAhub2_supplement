@@ -1,0 +1,31 @@
+
+# Power analysis of CaCoFold structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+          1		51		33		0.77
+     *    2		50		49		0.86
+     *    3		49		59		0.89
+          4		46		51		0.87
+     *    5		45		56		0.88
+          91		190		17		0.52
+          92		189		19		0.57
+          93		188		16		0.50
+          94		187		23		0.64
+          152		186		18		0.55
+          153		185		18		0.55
+          154		181		17		0.52
+          155		180		12		0.39
+          156		179		12		0.39
+          157		178		13		0.42
+          158		177		12		0.39
+          159		176		6		0.16
+          161		173		5		0.11
+          162		172		5		0.11
+#
+# BPAIRS 19
+# avg substitutions per BP  23.2
+# BPAIRS expected to covary 10.1 +/- 1.9
+# BPAIRS observed to covary 3
+#

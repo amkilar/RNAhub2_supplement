@@ -2,3 +2,12 @@
 # Large generated outputs
 *.sto
 *.log
+
+# large generated logs
+supplement/examples/**/log.txt
+
+# generated logs
+supplement/examples/**/log.txt
+
+# generated logs
+supplement/examples/**/log.txt

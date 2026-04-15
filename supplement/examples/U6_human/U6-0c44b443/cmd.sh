@@ -1,0 +1,1 @@
+/home/rnahub/rnahub/rnahub.py --repeatmasker --flanks-start 1 --flanks-end 830 --cpu 16 --evalue 1e-10 --evalue-final 1e-05 --fasta /home/rnahub/rnahub-web/media/jobs//U6-0c44b443/seq.fa --db /home/rnahub/db/Metazoa_genome_db/RNaseP_vert_invert.txt_genome_db.fa /home/rnahub/db/IMGVR-2022-12-19_7/IMGVR_all_nucleotides.fna
