@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      GLY1
+Format:              Stockholm
+Number of sequences: 51
+Alignment length:    1730
+Total # residues:    14933
+Smallest:            61
+Largest:             837
+Average length:      292.8
+Average identity:    42%
+//
