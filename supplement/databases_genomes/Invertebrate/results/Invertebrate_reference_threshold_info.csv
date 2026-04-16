@@ -1,2 +1,2 @@
 db,selected_threshold,selected_number_of_genomes,selected_total_size_MB,selected_total_size_GB,target_MB,target_GB,new_threshold
-Invertebrate,0.6,164,22080,21.5625,96256,94,0.9
+Invertebrate,0.6,164,22080,21.5625,96256,94,0.8

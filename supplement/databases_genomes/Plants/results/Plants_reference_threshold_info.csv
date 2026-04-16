@@ -1,2 +1,2 @@
 db,selected_threshold,selected_number_of_genomes,selected_total_size_MB,selected_total_size_GB,target_MB,target_GB,new_threshold
-Plants,0.6,75,33779,32.9873046875,147456,144,0.9
+Plants,0.6,75,33779,32.9873046875,147456,144,0.8

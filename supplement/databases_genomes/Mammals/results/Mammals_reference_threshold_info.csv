@@ -1,2 +1,2 @@
 db,selected_threshold,selected_number_of_genomes,selected_total_size_MB,selected_total_size_GB,target_MB,target_GB,new_threshold
-Mammals,0.825,91,65042,63.517578125,284672,278,0.9
+Mammals,0.825,91,65042,63.517578125,284672,278,0.95
