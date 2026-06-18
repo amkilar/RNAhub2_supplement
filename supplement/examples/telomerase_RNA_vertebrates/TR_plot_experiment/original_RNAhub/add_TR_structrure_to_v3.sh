@@ -16,25 +16,21 @@ esl-reformat fasta "$V3" > vertebrates_sequences.fa
 
 cmalign --outformat Stockholm \
         "$RFAM" \
-        /Users/agata/Desktop/RNAhub_extension/supplement/examples/telomerase_RNA_vertebrates/TR_plot_experiment/original_RNAhub/human_from_v3.fa \
+        /Users/agata/Desktop/RNAhub_extension/supplement/examples/telomerase_RNA_vertebrates/TR_plot_experiment/mini_db/human_from_v3.fa \
         > human_seq_on_Rfam.sto
 
 
-### Build model from human sequence and TR structure
+esl-reformat pfam human_seq_on_Rfam.sto > human_seq_on_Rfam_one_line.sto
 
-cmbuild human_Rfam.cm human_seq_on_Rfam.sto
+esl-reformat pfam $V3 > ${V3}_one_line.sto
 
-### Align the V3 sequences to the human_Rfam.cm model
+### Adjust manually
 
-cmalign \
-    --outformat Stockholm \
-    -o structured_alignment_v3.sto \
-    human_Rfam.cm $V3
 
 
 mkdir -p R-scape_out_-s
-R-scape -s --outdir R-scape_out_-s structured_alignment_v3.sto
+R-scape -s --outdir R-scape_out_-s v3_rm_struct_by_hand.sto
 
 mkdir -p R-scape_out
-R-scape --outdir R-scape_out structured_alignment_v3.sto
+R-scape --outdir R-scape_out v3_rm_struct_by_hand.sto
 
