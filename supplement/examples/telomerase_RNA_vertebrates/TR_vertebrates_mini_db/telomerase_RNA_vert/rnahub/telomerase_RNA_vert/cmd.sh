@@ -1,1 +1,0 @@
-/n/eddy_lab/users/akilar/rnahub/rnahub/rnahub.py --cpus 4 --input /n/eddy_lab/users/akilar/telomerase_RNA_vert/telomerase_RNA_vert.fa --db /n/eddy_lab/users/akilar/telomerase_RNA_vert/Vertebrates.fasta --job-folder /n/eddy_lab/users/akilar/telomerase_RNA_vert/rnahub
