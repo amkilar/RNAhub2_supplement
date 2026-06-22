@@ -27,11 +27,20 @@ esl-reformat pfam $V3 > ${V3}_one_line.sto
 ### Adjust manually
 
 
-
 mkdir -p R-scape_out_-s
 R-scape -s --outdir R-scape_out_-s v3_rm_stru_by_hand.sto
 
 mkdir -p R-scape_out
 R-scape --outdir R-scape_out v3_rm_stru_by_hand.sto
+
+
+
+mkdir -p R-scape_pseudoknot_out_-s
+/Users/agata/Downloads/rscape_v2.6.8/bin/R-scape -s --outdir R-scape_pseudoknot_out_-s /Users/agata/Desktop/RNAhub_extension/supplement/examples/telomerase_RNA_vertebrates/TR_plot_experiment/mini_db/v3_rm_str_by_hand_pseudoknot.sto
+
+mkdir -p R-scape_pseudoknot_out
+/Users/agata/Downloads/rscape_v2.6.8/bin/R-scape --outdir R-scape_pseudoknot_out /Users/agata/Desktop/RNAhub_extension/supplement/examples/telomerase_RNA_vertebrates/TR_plot_experiment/mini_db/v3_rm_str_by_hand_pseudoknot.sto
+
+
 
 
