@@ -1,0 +1,42 @@
+sequence															RNAhub			RNAhub2														
+5.8S_IV:7256588..7256463__elegans__5_8S.fasta						submitted		finished								
+BX284601.5--11158627-11158697__elegans__tRNA.fasta					submitted		RepeatMasker									
+BX284601.5--13463958-13464204__elegans__RNaseP_nuc.fasta			submitted		finished											
+BX284601.5--14468491-14468383__elegans__miRNA.fasta					finished		finished									
+BX284601.5--15060218-15061149__elegans__LSU.fasta					finished		finished									
+BX284601.5--15062084-15063836__elegans__SSU.fasta					submitted		SSU-130e2245									
+BX284602.5--9774835-9774762__elegans__CD-box.fasta					submitted		finished									
+BX284603.4--10432343-10432476__elegans__HACA-box.fasta				submitted		finished										
+BX284603.4--5211220-5211517__elegans__SRP.fasta						submitted		RepeatMasker								
+BX284603.4--9717384-9717456__elegans__CD-box.fasta					submitted		finished									
+BX284604.4--11474189-11474059__elegans__HACA-box.fasta				finished		finished										
+BX284604.4--624269-624079__elegans__U2.fasta						submitted		RepeatMasker								
+BX284604.4--8999925-8999805__elegans__U5.fasta						submitted		RepeatMasker								
+BX284604.4--9511469-9511393__elegans__SmY.fasta						finished		finished								
+BX284604.4--9682875-9682983__elegans__SL2.fasta						finished		finished								
+BX284605.5--10967491-10967616__elegans__HACA-box.fasta				submitted		finished										
+BX284605.5--11175713-11175529__elegans__CD-box.fasta				submitted		finished										
+BX284605.5--7142858-7142720__elegans__U4.fasta						submitted		RepeatMasker								
+BX284605.5--859091-859192__elegans__U6.fasta						submitted		RepeatMasker								
+BX284605.5--9091623-9091454__elegans__U1.fasta						submitted		RepeatMasker								
+BX284606.5--11004746-11004806__elegans__miRNA.fasta					submitted		finished									
+BX284606.5--11051235-11051317__elegans__miRNA.fasta					submitted		finished									
+BX284606.5--12889940-12890021__elegans__tRNA.fasta					submitted		finished									
+BX284606.5--14136690-14136761__elegans__tRNA.fasta					submitted		finished									
+SL1_V:17120733..17120830__elegans__SL1.fasta						finished		finished								
+U15_III:7337814..7337924__elegans__snoRNA.fasta						submitted		snoRNA-19a6ed5e								
+pre-mir-229_III:2172447..2172549__elegans__CRISPR-DR58.fasta		finished		finished												
+sn3159_II:11224088..11224164__elegans__snoRNA.fasta					finished		finished									
+
+
+
+akilar@fas.harvard.edu
+
+
+
+
+RepeatMasker: The pipeline was stopped after RepeatMasker.
+<RNA>-<job id>: Unicode error - 
+https://rnahub.org/rnahub/jobs/SSU-130e2245
+https://rnahub.org/rnahub/jobs/CD-box-3d4381c7
+https://rnahub.org/rnahub/jobs/snoRNA-19a6ed5e
