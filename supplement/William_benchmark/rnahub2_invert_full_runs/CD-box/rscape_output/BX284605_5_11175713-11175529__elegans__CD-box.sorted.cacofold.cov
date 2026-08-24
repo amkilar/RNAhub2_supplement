@@ -1,0 +1,14 @@
+
+# The predicted CaCoFold structure
+# BPAIRS observed to covary 4
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,1144.31]     [0 | 4 9 4 | 44.44 100.00 61.54] 
+#
+# in_fold in_given   left_pos       right_pos      score           E-value    pvalue       substitutions      power
+#-----------------------------------------------------------------------------------------------------------------------
+*	~	        24	        50	1144.30932	6.60464e-13	8.52212e-17	47		0.86
+*	~	         7	        74	708.22453	3.35369e-06	4.32734e-10	117		1.00
+*	~	        15	        17	618.73851	7.88735e-05	1.01772e-08	49		0.87
+*	~	         5	        74	466.65922	0.0164548	2.12321e-06	118		1.00

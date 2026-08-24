@@ -1,0 +1,317 @@
+         ▌     ▌  
+▙▀▖▛▀▖▝▀▖▛▀▖▌ ▌▛▀▖
+▌  ▌ ▌▞▀▌▌ ▌▌ ▌▌ ▌
+▘  ▘ ▘▝▀▘▘ ▘▝▀▘▀▀ 
+2026-08-12 18:46:12.078824
+version: 2.0-12-g2ced3b7
+cmd: /home/rnahub/rnahub/rnahub.py --utot --cpu 8 --evalue 1e-05 --evalue-final 1e-02 --input chosen_sequences/BX284606.5--3994608-3994666__elegans__tRNA.fasta --db /mnt/disk/dbs/invertebrates_60.fna --job-folder Agata_sequences/rnahub1_invert60_runs/tRNA
+Agata_sequences/rnahub1_invert60_runs/tRNA
+Agata_sequences/rnahub1_invert60_runs/tRNA  Agata_sequences/rnahub1_invert60_runs/tRNA
+Namespace(db=['/mnt/disk/dbs/invertebrates_60.fna'], job_name='', verbose=False, version=False, slurm=False, evalue='1e-05', evalue_for_flanking_search=None, lmin=50, evalue_final='1e-02', iteractions=3, cpus=8, dry=False, repeatmasker=False, repeatmasker_n_threshold=0.8, utot=True, job_folder='Agata_sequences/rnahub1_invert60_runs/tRNA', dev_skip_search=False, dev_skip_nhmmer0=False, dev_skip_nhmmer123=False, dev_skip_rscape=False, dev_skip_infernal=False, rscape_path=None, rscape=False, input=['chosen_sequences/BX284606.5--3994608-3994666__elegans__tRNA.fasta'], flanked=None, flanks_in_header=False, flanks_start=None, flanks_end=None, minidb_evalue='10', minidb=False, minidb_jobs=7, minidb_verbose=False, minidb_evalue_filter=None, minidb_force=False, dev_skip_minidb=False)
+Agata_sequences/rnahub1_invert60_runs/tRNA/BX284606.5--3994608-3994666__elegans__tRNA.fasta Agata_sequences/rnahub1_invert60_runs/tRNA/BX284606.5--3994608-3994666__elegans__tRNA_utot.fasta .fasta
+Agata_sequences/rnahub1_invert60_runs/tRNA/BX284606.5--3994608-3994666__elegans__tRNAsta_flanked.fa
+query: Agata_sequences/rnahub1_invert60_runs/tRNA/BX284606.5--3994608-3994666__elegans__tRNA_utot.fasta
+query file contents:
+>BX284606.5/3994608-3994666__elegans__tRNA
+GTGGTGTAATGGTCGGCATGGATGCCTTCCAAGCATTCGACGGGGGTTCGATTCCCCCC
+cmd:  time cat Agata_sequences/rnahub1_invert60_runs/tRNA/BX284606.5--3994608-3994666__elegans__tRNA_utot.fasta /mnt/disk/dbs/invertebrates_60.fna | /usr/local/bin/nhmmer --dna --noali --cpu 8 --incE 1e-05 -A Agata_sequences/rnahub1_invert60_runs/tRNA/v1.sto -o Agata_sequences/rnahub1_invert60_runs/tRNA/v1.out Agata_sequences/rnahub1_invert60_runs/tRNA/BX284606.5--3994608-3994666__elegans__tRNA_utot.fasta - 
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      Agata_sequences/rnahub1_invert60_runs/tRNA/BX284606.5--3994608-3994666__elegans__tRNA_utot.fasta
+# target sequence database:        -
+# output directed to file:         Agata_sequences/rnahub1_invert60_runs/tRNA/v1.out
+# MSA of all hits saved to file:   Agata_sequences/rnahub1_invert60_runs/tRNA/v1.sto
+# show alignments in output:       no
+...
+Residues passing SSV filter:      1354963608  (0.00871); expected (0.02)
+Residues passing bias filter:     1337607085  (0.0086); expected (0.02)
+Residues passing Vit filter:       112477244  (0.000723); expected (0.003)
+Residues passing Fwd filter:         7226225  (4.65e-05); expected (3e-05)
+Total number of hits:                   5565  (1.99e-06)
+# CPU time: 1609.96u 85.06s 00:28:15.02 Elapsed: 00:29:23.40
+# Mc/sec: 5203.86
+//
+# Alignment of 143 hits satisfying inclusion thresholds saved to: Agata_sequences/rnahub1_invert60_runs/tRNA/v1.sto
+[ok]
+143
+cmd:  time cat /mnt/disk/dbs/invertebrates_60.fna | /usr/local/bin/nhmmer --dna --noali --cpu 8 --incE 1e-05 -A Agata_sequences/rnahub1_invert60_runs/tRNA/v2.sto -o Agata_sequences/rnahub1_invert60_runs/tRNA/v2.out Agata_sequences/rnahub1_invert60_runs/tRNA/v1.sto - 
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      Agata_sequences/rnahub1_invert60_runs/tRNA/v1.sto
+# target sequence database:        -
+# output directed to file:         Agata_sequences/rnahub1_invert60_runs/tRNA/v2.out
+# MSA of all hits saved to file:   Agata_sequences/rnahub1_invert60_runs/tRNA/v2.sto
+# show alignments in output:       no
+...
+Residues passing SSV filter:      2194842923  (0.0141); expected (0.02)
+Residues passing bias filter:     2142618930  (0.0138); expected (0.02)
+Residues passing Vit filter:       420259389  (0.0027); expected (0.003)
+Residues passing Fwd filter:        24839563  (0.00016); expected (3e-05)
+Total number of hits:                  11966  (4.22e-06)
+# CPU time: 1762.81u 62.22s 00:30:25.03 Elapsed: 00:27:17.69
+# Mc/sec: 5508.34
+//
+# Alignment of 3888 hits satisfying inclusion thresholds saved to: Agata_sequences/rnahub1_invert60_runs/tRNA/v2.sto
+[ok]
+cmd:  time cat /mnt/disk/dbs/invertebrates_60.fna | /usr/local/bin/nhmmer --dna --noali --cpu 8 --incE 1e-02 -A Agata_sequences/rnahub1_invert60_runs/tRNA/v3.sto -o Agata_sequences/rnahub1_invert60_runs/tRNA/v3.out Agata_sequences/rnahub1_invert60_runs/tRNA/v2.sto - 
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      Agata_sequences/rnahub1_invert60_runs/tRNA/v2.sto
+# target sequence database:        -
+# output directed to file:         Agata_sequences/rnahub1_invert60_runs/tRNA/v3.out
+# MSA of all hits saved to file:   Agata_sequences/rnahub1_invert60_runs/tRNA/v3.sto
+# show alignments in output:       no
+...
+Residues passing SSV filter:      1592148932  (0.0102); expected (0.02)
+Residues passing bias filter:     1589170511  (0.0102); expected (0.02)
+Residues passing Vit filter:       497499895  (0.0032); expected (0.003)
+Residues passing Fwd filter:        82159769  (0.000528); expected (3e-05)
+Total number of hits:                  38081  (1.33e-05)
+# CPU time: 1843.07u 67.50s 00:31:50.57 Elapsed: 00:27:31.35
+# Mc/sec: 5462.77
+//
+# Alignment of 14033 hits satisfying inclusion thresholds saved to: Agata_sequences/rnahub1_invert60_runs/tRNA/v3.sto
+[ok]
+Agata_sequences/rnahub1_invert60_runs/tRNA/v3.sto
+Schistocercagregaria NC_064922.1/930928301-930928248
+Accessions to keep have been written to accessions_to_keep.txt.
+/usr/local/bin//esl-alimanip --seq-k Agata_sequences/rnahub1_invert60_runs/tRNA/accessions_to_keep.txt Agata_sequences/rnahub1_invert60_runs/tRNA/v3.sto > Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.sto
+cmd: /usr/local/bin//esl-alimanip --seq-k Agata_sequences/rnahub1_invert60_runs/tRNA/accessions_to_keep.txt Agata_sequences/rnahub1_invert60_runs/tRNA/v3.sto > Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.sto
+cmd: /usr/local/bin//esl-alistat Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.sto > Agata_sequences/rnahub1_invert60_runs/tRNA/v_last_stats.txt
+cmd: /home/rnahub/opt/rscape_v2.6.4.d/bin/R-scape --outdir Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output --cacofold  --outtree  Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.sto | tee Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_results.txt
+# R-scape :: RNA Structural Covariation Above Phylogenetic Expectation
+# R-scape 2.6.4.d (December 2025)
+# Copyright (C) 2017-2025 Elena Rivas, Harvard University.
+# Freely distributed under the GNU General Public License (GPLv3).
+#-------------------------------------------------------------------------------------------------------
+# MSA BX284606_5_3994608-3994666__elegans__tRNA nseq 154 (154) alen 56 (289) avgid 89.49 (89.49) nbpairs 0 (0)
+# One-set statistical test (all pairs are tested as equivalent) 
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,223.62]     [2 | 0 0 2 | 0.00 0.00 0.00] 
+#
+#       left_pos       right_pos        score          E-value           pvalue       substitutions      power
+#--------------------------------------------------------------------------------------------------------------
+~	      97	     232	223.61711	1.19377e-13	7.75174e-17	12		0.42
+~	     104	     226	210.05383	8.78864e-12	5.70691e-15	24		0.69
+
+# The given structure
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+#
+# BPAIRS 0
+# avg substitutions per BP  0.0
+# BPAIRS expected to covary 0.0 +/- 0.0
+# BPAIRS observed to covary 0
+#
+# RMs = 0 L = 288
+# Number of covarying pairs = 2
+
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,223.62]     [0 | 2 9 2 | 22.22 100.00 36.36] 
+#
+# in_fold in_given   left_pos       right_pos      score           E-value    pvalue       substitutions      power
+#-----------------------------------------------------------------------------------------------------------------------
+*	~	        97	       232	223.61711	1.19377e-13	7.75174e-17	12		0.42
+*	~	       104	       226	210.05383	8.78864e-12	5.70691e-15	24		0.69
+
+# The predicted CaCoFold structure
+
+# Power analysis of CaCoFold structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+     *    97		232		12		0.42
+          102		229		6		0.19
+     *    104		226		24		0.69
+          110		221		8		0.28
+          120		198		1		0.00
+          125		195		4		0.10
+          261		288		4		0.10
+          266		287		3		0.04
+          268		286		2		0.00
+#
+# BPAIRS 9
+# avg substitutions per BP  7.1
+# BPAIRS expected to covary 1.8 +/- 1.0
+# BPAIRS observed to covary 2
+#
+# RMs = 2 L = 288
+
+# RM_HELIX NESTED 97-125 195-232, nbp = 6 nbp_cov = 2
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::<<<<<<_______>>>>>>::::::::::::::::::
+        :::::::::::::::::::<-<_____________>->::::::::::::::::::
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<----<-<-----<---------<----<_____________________________________________________________________>-->---------------------->---->-->-->:::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<------<_________________________________________________________________________________________________________________________>----->:::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 261-268 286-56, nbp = 3 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::::::::::::::::::<<<_______>>>
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<----<-<_________________>>>:
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+# MSA BX284606_5_3994608-3994666__elegans__tRNA alen=56 nseq=154 time=0.35 secs
+
+Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.helixcov
+Found .helixcov file: Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.helixcov
+[2, 0]
+Total nbp_covs: 2
+Found .cocofold file: Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.sto
+/home/rnahub/opt/infernal/infernal-1.1.5/src/cmbuild -F Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.cm Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.sto
+cmd: /home/rnahub/opt/infernal/infernal-1.1.5/src/cmbuild -F Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.cm Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.sto
+# cmbuild :: covariance model construction from multiple sequence alignments
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# CM file:                                            Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.cm
+# alignment file:                                     Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.sto
+# overwrite CM file if necessary:                     yes
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+#                                                                      rel entropy
+#                                                                      -----------
+# idx    name                     nseq eff_nseq   alen  clen  bps bifs    CM   HMM description
+# ------ -------------------- -------- -------- ------ ----- ---- ---- ----- ----- -----------
+       1 BX284606_5_3994608-3994666__elegans__tRNA      154     3.04    289    56    9    1 0.994 0.873 
+#
+# CPU time: 0.07u 0.00s 00:00:00.07 Elapsed: 00:00:00.08
+/usr/local/bin//esl-reformat fasta Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.sto > Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.fa
+cmd: /usr/local/bin//esl-reformat fasta Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.sto > Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.fa
+/home/rnahub/opt/infernal/infernal-1.1.5/src/cmalign Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.cm Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.fa > Agata_sequences/rnahub1_invert60_runs/tRNA/infernal.sto
+cmd: /home/rnahub/opt/infernal/infernal-1.1.5/src/cmalign Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_output/BX284606_5_3994608-3994666__elegans__tRNA.cacofold.cm Agata_sequences/rnahub1_invert60_runs/tRNA/v3_rm.fa > Agata_sequences/rnahub1_invert60_runs/tRNA/infernal.sto
+cmd: /home/rnahub/opt/rscape_v2.6.4.d/bin/R-scape -s --outdir Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_infernal --cacofold --outtree Agata_sequences/rnahub1_invert60_runs/tRNA/infernal.sto | tee Agata_sequences/rnahub1_invert60_runs/tRNA/rscape_infernal_results.txt
+# R-scape :: RNA Structural Covariation Above Phylogenetic Expectation
+# R-scape 2.6.4.d (December 2025)
+# Copyright (C) 2017-2025 Elena Rivas, Harvard University.
+# Freely distributed under the GNU General Public License (GPLv3).
+#-------------------------------------------------------------------------------------------------------
+# MSA infernal_1 nseq 154 (154) alen 56 (58) avgid 89.48 (89.48) nbpairs 9 (9)
+# Two-set statistical test (one test for annotated basepairs, another for all other pairs)
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,220.49]     [0 | 5 9 5 | 55.56 100.00 71.43] 
+#
+#       left_pos       right_pos        score          E-value           pvalue       substitutions      power
+#--------------------------------------------------------------------------------------------------------------
+*	      20	      38	220.49254	8.75606e-06	9.72895e-07	12		0.42
+*	      22	      36	208.42431	1.67277e-05	1.85863e-06	25		0.70
+*	      23	      35	98.15302	0.00672078	0.000746753	8		0.28
+*	      21	      37	74.79999	0.0248377	0.00275974	6		0.19
+*	      25	      33	74.77268	0.0248377	0.00275974	4		0.10
+
+# The given structure
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+     *    20		38		12		0.42
+     *    21		37		6		0.19
+     *    22		36		25		0.70
+     *    23		35		8		0.28
+          24		34		1		0.00
+     *    25		33		4		0.10
+          44		57		3		0.04
+          45		55		3		0.04
+          46		54		2		0.00
+#
+# BPAIRS 9
+# avg substitutions per BP  7.1
+# BPAIRS expected to covary 1.8 +/- 1.0
+# BPAIRS observed to covary 5
+#
+# RMs = 2 L = 57
+
+# RM_HELIX NESTED 20-25 33-38, nbp = 6 nbp_cov = 5
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::<<<<<<_______>>>>>>::::::::::::::::::
+        :::::::::::::::::::<<<<-<_______>->>>>::::::::::::::::::
+NESTED  :::::::::::::::::::<<<<<<_______>>>>>>::::::::::::::::::::
+        :::::::::::::::::::<<<<-<_______>->>>>::::::::::::::::::::
+
+# RM_HELIX NESTED 44-46 54-56, nbp = 3 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::::::::::::::::::<<<_______>>>
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  :::::::::::::::::::::::::::::::::::::::::::<<<_______>>->:
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+# Number of covarying pairs = 5
+
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,220.49]     [0 | 5 9 5 | 55.56 100.00 71.43] 
+#
+# in_fold in_given   left_pos       right_pos      score           E-value    pvalue       substitutions      power
+#-----------------------------------------------------------------------------------------------------------------------
+*	*	        20	        38	220.49254	8.75606e-06	9.72895e-07	12		0.42
+*	*	        22	        36	208.42431	1.67277e-05	1.85863e-06	25		0.70
+*	*	        23	        35	98.15302	0.00672078	0.000746753	8		0.28
+*	*	        21	        37	74.79999	0.0248377	0.00275974	6		0.19
+*	*	        25	        33	74.77268	0.0248377	0.00275974	4		0.10
+
+# The predicted CaCoFold structure
+
+# Power analysis of CaCoFold structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+     *    20		38		12		0.42
+     *    21		37		6		0.19
+     *    22		36		25		0.70
+     *    23		35		8		0.28
+          24		34		1		0.00
+     *    25		33		4		0.10
+          44		57		3		0.04
+          45		55		3		0.04
+          46		54		2		0.00
+#
+# BPAIRS 9
+# avg substitutions per BP  7.1
+# BPAIRS expected to covary 1.8 +/- 1.0
+# BPAIRS observed to covary 5
+#
+# RMs = 2 L = 57
+
+# RM_HELIX NESTED 20-25 33-38, nbp = 6 nbp_cov = 5
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::<<<<<<_______>>>>>>::::::::::::::::::
+        :::::::::::::::::::<<<<-<_______>->>>>::::::::::::::::::
+NESTED  :::::::::::::::::::<<<<<<_______>>>>>>::::::::::::::::::::
+        :::::::::::::::::::<<<<-<_______>->>>>::::::::::::::::::::
+
+# RM_HELIX NESTED 44-46 54-56, nbp = 3 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::::::::::::::::::<<<_______>>>
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  :::::::::::::::::::::::::::::::::::::::::::<<<_______>>->:
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+# MSA infernal_1 alen=56 nseq=154 time=0.33 secs
+
+Normal termination of rnahub
+2026-08-12 20:10:28.513631

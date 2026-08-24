@@ -1,0 +1,13 @@
+#target name                              accession query name           accession mdl mdl from   mdl to seq from   seq to strand trunc pass   gc  bias  score   E-value inc description of target
+#---------------------------------------- --------- -------------------- --------- --- -------- -------- -------- -------- ------ ----- ---- ---- ----- ------ --------- --- ---------------------
+BX284605.5/11391214-11391076__elegans__U4 -         U4                   RF00015    cm        1      138        1      139      +    no    1 0.53   0.0  120.0   4.9e-33 !   -
+#
+# Program:         cmsearch
+# Version:         1.1.5 (Sep 2023)
+# Pipeline mode:   SEARCH
+# Query file:      RF00015.cm
+# Target file:     /Users/agata/Desktop/RNAhub_extension/supplement/William_benchmark/chosen_sequences/BX284605.5--11391214-11391076__elegans__U4.fasta
+# Option settings: cmsearch -o elegans_vs_RF00015.out -A elegans_vs_RF00015.sto --tblout elegans_vs_RF00015.tbl RF00015.cm /Users/agata/Desktop/RNAhub_extension/supplement/William_benchmark/chosen_sequences/BX284605.5--11391214-11391076__elegans__U4.fasta 
+# Current dir:     /Users/agata/Desktop/RNAhub_extension/supplement/William_benchmark/U4
+# Date:            Mon Aug 24 15:23:28 2026
+# [ok]

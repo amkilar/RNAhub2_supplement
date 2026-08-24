@@ -1,3 +1,3 @@
 [submodule "RNAhub_v2.0_manuscript"]
 	path = RNAhub_v2.0_manuscript
-	url = https://git@git.overleaf.com/6a2bf63a4467837f0cc84d2e
+	url = git@github.com:amkilar/RNAhub2_manuscript.git

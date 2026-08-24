@@ -1,0 +1,1 @@
+/home/rnahub/rnahub/rnahub.py --utot --minidb --cpu 8 --evalue 1e-10 --evalue-final 1e-05 --input chosen_sequences/BX284601.5--13463958-13464204__elegans__RNaseP_nuc.fasta --db /mnt/db2/dbs/invertebrates/ --job-folder rnahub2_invert_full_runs//RNaseP_nuc

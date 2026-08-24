@@ -1,0 +1,71 @@
+# cmsearch :: search CM(s) against a sequence database
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query CM file:                         RF00004.cm
+# target sequence database:              /Users/agata/Desktop/RNAhub_extension/supplement/William_benchmark/chosen_sequences/BX284602.5--6716354-6716168__elegans__U2.fasta
+# output directed to file:               elegans_vs_RF00004.out
+# MSA of significant hits saved to file: elegans_vs_RF00004.sto
+# tabular output of hits:                elegans_vs_RF00004.tbl
+# number of worker threads:              4
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       U2  [CLEN=192]
+Accession:   RF00004
+Description: U2 spliceosomal RNA
+Hit scores:
+ rank     E-value  score  bias  sequence                                 start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  --------------------------------------- ------ ------   --- ----- ----  -----------
+  (1) !   1.5e-23   93.6   0.0  BX284602.5/6716354-6716168__elegans__U2      1    187 +  cm    no 0.49  -
+
+
+Hit alignments:
+>> BX284602.5/6716354-6716168__elegans__U2  
+ rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ ----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (1) !   1.5e-23   93.6   0.0  cm        1      192 []           1         187 + [] 0.93    no 0.49
+
+                                                     v                 v                      v                  v   NC
+                                              ::::::<<<.-<<<<____>>>>->>>,,,,.,,,,,,,,,,,,,,,,<<<<<<________>>>>>>,< CS
+                                       U2   1 AUagCUUCu.cgGCcUUUUgGCuaaGAUCAA.GUGUAGUAUCUGUUCUuauCAGUUUAAuAuCUGauaug 68 
+                                              AU+GCUU U CGGC:U UU:GCUAA AUCAA GUGUAG  UCUGUUCU A:C:   UAA+ U :G:U U:
+  BX284602.5/6716354-6716168__elegans__U2   1 AUCGCUUCUuCGGCUUAUUAGCUAAUAUCAAaGUGUAG--UCUGUUCUCAUCGUACUAACCUACGGUAUA 68 
+                                              ******9888***************************9..5***************************99 PP
+
+                                               vv         vv                                     v         v  v      NC
+                                              <<<<<<___>>>>>>>,,,.,,,,,,,,,,,,,,,,,,,,,,,,,<<<<<<<<----<<<<<__>>>>>- CS
+                                       U2  69 gcccccAuugggggccaau.uauaUUAaauuaAUUUUUggaacuaGggggggcaauuggaGCUUGCuccu 137
+                                              :  :C A+  G:  ::AAU +A  UUA AU A UUUU G+A CUAGGG::G C++  GG:G UU C:CC 
+  BX284602.5/6716354-6716168__elegans__U2  69 CAGUCGAA-UGGGCGUAAUaAAGGUUAUAUGAUUUUUGGAACCUAGGGAAGACUC--GGGGCUUUCUCC- 134
+                                              99******.555558888868888888888888888888888888****999998..************. PP
+
+                                               v                                                      NC
+                                              >>>>>>>>,,<<<<<<-<<<<<<___________>>>>>>-->>>>>>::::::: CS
+                                       U2 138 gccccccCacgggucgaccuggcaUUgCAcUaccgccagguucggcccAcccuuu 192
+                                              G C::CCCA GGGUCG+CC  GCAUU CACU C+GC  GG  CGGCCCA +C+ +
+  BX284602.5/6716354-6716168__elegans__U2 135 GACUUCCCAAGGGUCGUCCUGGCAUUUCACUGCUGCUGGG--CGGCCCAGUCCCC 187
+                                              9999********************************9998..************* PP
+
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (192 consensus positions)
+Target sequences:                                                1  (374 residues searched)
+Target sequences re-searched for truncated hits:                 1  (1122 residues re-searched)
+Windows   passing  local HMM SSV           filter:               4  (0.5); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:                  (off)
+Windows   passing  local HMM Viterbi  bias filter:                  (off)
+Windows   passing  local HMM Forward       filter:               4  (0.5); expected (0.02)
+Windows   passing  local HMM Forward  bias filter:               4  (0.5); expected (0.02)
+Windows   passing glocal HMM Forward       filter:               4  (0.5); expected (0.02)
+Windows   passing glocal HMM Forward  bias filter:               4  (0.5); expected (0.02)
+Envelopes passing glocal HMM envelope defn filter:               4  (0.5); expected (0.02)
+Envelopes passing  local CM  CYK           filter:               4  (0.5); expected (0.0001)
+Total CM hits reported:                                          1  (0.125); includes 0 truncated hit(s)
+
+# CPU time: 0.06u 0.00s 00:00:00.06 Elapsed: 00:00:00.07
+# Alignment of 1 hits satisfying inclusion thresholds saved to: elegans_vs_RF00004.sto
+//
+[ok]

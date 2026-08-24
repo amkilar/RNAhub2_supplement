@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      BX284605.5/17118958-17118837__elegans__5S
+Format:              Stockholm
+Number of sequences: 152
+Alignment length:    1441
+Total # residues:    15934
+Smallest:            99
+Largest:             106
+Average length:      104.8
+Average identity:    82%
+//

@@ -1,0 +1,1 @@
+/home/rnahub/rnahub/rnahub.py --utot --minidb --cpu 8 --evalue 1e-10 --evalue-final 1e-05 --input chosen_sequences/BX284605.5--17118958-17118837__elegans__5S.fasta --db /mnt/db2/dbs/invertebrates/ --job-folder rnahub2_invert_full_runs//5S

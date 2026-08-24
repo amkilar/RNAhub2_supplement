@@ -1,0 +1,110 @@
+# R-scape :: RNA Structural Covariation Above Phylogenetic Expectation
+# R-scape 2.6.4.d (December 2025)
+# Copyright (C) 2017-2025 Elena Rivas, Harvard University.
+# Freely distributed under the GNU General Public License (GPLv3).
+#-------------------------------------------------------------------------------------------------------
+# MSA infernal_1 nseq 1872 (1872) alen 56 (77) avgid 93.40 (93.38) nbpairs 9 (9)
+# Two-set statistical test (one test for annotated basepairs, another for all other pairs)
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,2618.17]     [0 | 3 9 3 | 33.33 100.00 50.00] 
+#
+#       left_pos       right_pos        score          E-value           pvalue       substitutions      power
+#--------------------------------------------------------------------------------------------------------------
+*	      21	      58	2618.17433	4.93086e-11	5.47873e-12	29		0.75
+*	      23	      56	1339.04997	0.000122931	1.3659e-05	59		0.89
+*	      24	      55	749.78174	0.0160714	0.00178571	14		0.48
+
+# The given structure
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+     *    21		58		29		0.75
+          22		57		17		0.56
+     *    23		56		59		0.89
+     *    24		55		14		0.48
+          25		54		1		0.00
+          26		53		7		0.24
+          64		76		5		0.15
+          65		75		12		0.42
+          66		74		4		0.10
+#
+# BPAIRS 9
+# avg substitutions per BP  16.4
+# BPAIRS expected to covary 3.6 +/- 1.2
+# BPAIRS observed to covary 3
+#
+# RMs = 2 L = 76
+
+# RM_HELIX NESTED 21-26 53-58, nbp = 6 nbp_cov = 3
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::<<<<<<_______>>>>>>::::::::::::::::::
+        :::::::::::::::::::<-<<___________>>->::::::::::::::::::
+NESTED  ::::::::::::::::::::<<<<<<__________________________>>>>>>:::::::::::::::::::
+        ::::::::::::::::::::<-<<______________________________>>->:::::::::::::::::::
+
+# RM_HELIX NESTED 64-66 74-56, nbp = 3 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::::::::::::::::::<<<_______>>>
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<_______>>>:
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+# Number of covarying pairs = 3
+
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,2618.17]     [0 | 3 9 3 | 33.33 100.00 50.00] 
+#
+# in_fold in_given   left_pos       right_pos      score           E-value    pvalue       substitutions      power
+#-----------------------------------------------------------------------------------------------------------------------
+*	*	        21	        58	2618.17433	4.93086e-11	5.47873e-12	29		0.75
+*	*	        23	        56	1339.04997	0.000122931	1.3659e-05	59		0.89
+*	*	        24	        55	749.78174	0.0160714	0.00178571	14		0.48
+
+# The predicted CaCoFold structure
+
+# Power analysis of CaCoFold structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+     *    21		58		29		0.75
+          22		57		17		0.56
+     *    23		56		59		0.89
+     *    24		55		14		0.48
+          25		54		1		0.00
+          26		53		7		0.24
+          64		76		5		0.15
+          65		75		12		0.42
+          66		74		4		0.10
+#
+# BPAIRS 9
+# avg substitutions per BP  16.4
+# BPAIRS expected to covary 3.6 +/- 1.2
+# BPAIRS observed to covary 3
+#
+# RMs = 2 L = 76
+
+# RM_HELIX NESTED 21-26 53-58, nbp = 6 nbp_cov = 3
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::<<<<<<_______>>>>>>::::::::::::::::::
+        :::::::::::::::::::<-<<___________>>->::::::::::::::::::
+NESTED  ::::::::::::::::::::<<<<<<__________________________>>>>>>:::::::::::::::::::
+        ::::::::::::::::::::<-<<______________________________>>->:::::::::::::::::::
+
+# RM_HELIX NESTED 64-66 74-56, nbp = 3 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::::::::::::::::::<<<_______>>>
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<_______>>>:
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+# MSA infernal_1 alen=56 nseq=1872 time=1.24 secs
+

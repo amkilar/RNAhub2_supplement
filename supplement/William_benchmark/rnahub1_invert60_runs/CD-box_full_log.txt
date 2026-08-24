@@ -1,0 +1,255 @@
+         ▌     ▌  
+▙▀▖▛▀▖▝▀▖▛▀▖▌ ▌▛▀▖
+▌  ▌ ▌▞▀▌▌ ▌▌ ▌▌ ▌
+▘  ▘ ▘▝▀▘▘ ▘▝▀▘▀▀ 
+2026-08-12 08:43:01.172911
+version: 2.0-12-g2ced3b7
+cmd: /home/rnahub/rnahub/rnahub.py --utot --cpu 8 --evalue 1e-10 --evalue-final 1e-05 --input chosen_sequences/BX284605.5--11175713-11175529__elegans__CD-box.fasta --db /mnt/disk/dbs/invertebrates_60.fna --job-folder rnahub1_invert60_runs/CD-box
+rnahub1_invert60_runs/CD-box
+rnahub1_invert60_runs/CD-box  rnahub1_invert60_runs/CD-box
+Namespace(db=['/mnt/disk/dbs/invertebrates_60.fna'], job_name='', verbose=False, version=False, slurm=False, evalue='1e-10', evalue_for_flanking_search=None, lmin=50, evalue_final='1e-05', iteractions=3, cpus=8, dry=False, repeatmasker=False, repeatmasker_n_threshold=0.8, utot=True, job_folder='rnahub1_invert60_runs/CD-box', dev_skip_search=False, dev_skip_nhmmer0=False, dev_skip_nhmmer123=False, dev_skip_rscape=False, dev_skip_infernal=False, rscape_path=None, rscape=False, input=['chosen_sequences/BX284605.5--11175713-11175529__elegans__CD-box.fasta'], flanked=None, flanks_in_header=False, flanks_start=None, flanks_end=None, minidb_evalue='10', minidb=False, minidb_jobs=7, minidb_verbose=False, minidb_evalue_filter=None, minidb_force=False, dev_skip_minidb=False)
+rnahub1_invert60_runs/CD-box/BX284605.5--11175713-11175529__elegans__CD-box.fasta rnahub1_invert60_runs/CD-box/BX284605.5--11175713-11175529__elegans__CD-box_utot.fasta .fasta
+rnahub1_invert60_runs/CD-box/BX284605.5--11175713-11175529__elegans__CD-boxsta_flanked.fa
+query: rnahub1_invert60_runs/CD-box/BX284605.5--11175713-11175529__elegans__CD-box_utot.fasta
+query file contents:
+>BX284605.5/11175713-11175529__elegans__CD-box
+GAGACCATACTATACAGAATCATTTCTGCAGTATGTATCTCGTAATTCCCATCAAATTGGTAGAGATGCCATCCGCGATGAGTGGGAGACGGGCGAGCCGCGAGCGTGAAACAGTTCTTCGGAACTTGATGACCGCACGGAGCCGATGAATTTTGGAGCCGTAGTGGCTTGCTCTTCTGAGCGGA
+cmd:  time cat rnahub1_invert60_runs/CD-box/BX284605.5--11175713-11175529__elegans__CD-box_utot.fasta /mnt/disk/dbs/invertebrates_60.fna | /usr/local/bin/nhmmer --dna --noali --cpu 8 --incE 1e-10 -A rnahub1_invert60_runs/CD-box/v1.sto -o rnahub1_invert60_runs/CD-box/v1.out rnahub1_invert60_runs/CD-box/BX284605.5--11175713-11175529__elegans__CD-box_utot.fasta - 
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      rnahub1_invert60_runs/CD-box/BX284605.5--11175713-11175529__elegans__CD-box_utot.fasta
+# target sequence database:        -
+# output directed to file:         rnahub1_invert60_runs/CD-box/v1.out
+# MSA of all hits saved to file:   rnahub1_invert60_runs/CD-box/v1.sto
+# show alignments in output:       no
+...
+Residues passing SSV filter:      4024396122  (0.0259); expected (0.02)
+Residues passing bias filter:     4010758465  (0.0258); expected (0.02)
+Residues passing Vit filter:       106093971  (0.000682); expected (0.003)
+Residues passing Fwd filter:         3276196  (2.11e-05); expected (3e-05)
+Total number of hits:                    305  (2.59e-07)
+# CPU time: 2815.51u 65.78s 00:48:01.29 Elapsed: 00:26:40.40
+# Mc/sec: 17979.03
+//
+# Alignment of 17 hits satisfying inclusion thresholds saved to: rnahub1_invert60_runs/CD-box/v1.sto
+[ok]
+17
+cmd:  time cat /mnt/disk/dbs/invertebrates_60.fna | /usr/local/bin/nhmmer --dna --noali --cpu 8 --incE 1e-10 -A rnahub1_invert60_runs/CD-box/v2.sto -o rnahub1_invert60_runs/CD-box/v2.out rnahub1_invert60_runs/CD-box/v1.sto - 
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      rnahub1_invert60_runs/CD-box/v1.sto
+# target sequence database:        -
+# output directed to file:         rnahub1_invert60_runs/CD-box/v2.out
+# MSA of all hits saved to file:   rnahub1_invert60_runs/CD-box/v2.sto
+# show alignments in output:       no
+...
+Residues passing SSV filter:      3082689632  (0.0198); expected (0.02)
+Residues passing bias filter:     3039663831  (0.0195); expected (0.02)
+Residues passing Vit filter:       369371672  (0.00237); expected (0.003)
+Residues passing Fwd filter:        11361627  (7.3e-05); expected (3e-05)
+Total number of hits:                    578  (4.74e-07)
+# CPU time: 2881.87u 63.07s 00:49:04.94 Elapsed: 00:26:53.85
+# Mc/sec: 17829.22
+//
+# Alignment of 16 hits satisfying inclusion thresholds saved to: rnahub1_invert60_runs/CD-box/v2.sto
+[ok]
+cmd:  time cat /mnt/disk/dbs/invertebrates_60.fna | /usr/local/bin/nhmmer --dna --noali --cpu 8 --incE 1e-05 -A rnahub1_invert60_runs/CD-box/v3.sto -o rnahub1_invert60_runs/CD-box/v3.out rnahub1_invert60_runs/CD-box/v2.sto - 
+# nhmmer :: search a DNA model, alignment, or sequence against a DNA database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query file:                      rnahub1_invert60_runs/CD-box/v2.sto
+# target sequence database:        -
+# output directed to file:         rnahub1_invert60_runs/CD-box/v3.out
+# MSA of all hits saved to file:   rnahub1_invert60_runs/CD-box/v3.sto
+# show alignments in output:       no
+...
+Residues passing SSV filter:      3032212174  (0.0195); expected (0.02)
+Residues passing bias filter:     2991237055  (0.0192); expected (0.02)
+Residues passing Vit filter:       367005645  (0.00236); expected (0.003)
+Residues passing Fwd filter:        11566679  (7.44e-05); expected (3e-05)
+Total number of hits:                    581  (4.76e-07)
+# CPU time: 2851.72u 66.16s 00:48:37.87 Elapsed: 00:26:18.34
+# Mc/sec: 18131.72
+//
+# Alignment of 16 hits satisfying inclusion thresholds saved to: rnahub1_invert60_runs/CD-box/v3.sto
+[ok]
+rnahub1_invert60_runs/CD-box/v3.sto
+Caenorhabditisbriggsae NC_013489.2/8141575-8141392
+Accessions to keep have been written to accessions_to_keep.txt.
+/usr/local/bin//esl-alimanip --seq-k rnahub1_invert60_runs/CD-box/accessions_to_keep.txt rnahub1_invert60_runs/CD-box/v3.sto > rnahub1_invert60_runs/CD-box/v3_rm.sto
+cmd: /usr/local/bin//esl-alimanip --seq-k rnahub1_invert60_runs/CD-box/accessions_to_keep.txt rnahub1_invert60_runs/CD-box/v3.sto > rnahub1_invert60_runs/CD-box/v3_rm.sto
+cmd: /usr/local/bin//esl-alistat rnahub1_invert60_runs/CD-box/v3_rm.sto > rnahub1_invert60_runs/CD-box/v_last_stats.txt
+cmd: /home/rnahub/opt/rscape_v2.6.4.d/bin/R-scape --outdir rnahub1_invert60_runs/CD-box/rscape_output --cacofold  --outtree  rnahub1_invert60_runs/CD-box/v3_rm.sto | tee rnahub1_invert60_runs/CD-box/rscape_results.txt
+# R-scape :: RNA Structural Covariation Above Phylogenetic Expectation
+# R-scape 2.6.4.d (December 2025)
+# Copyright (C) 2017-2025 Elena Rivas, Harvard University.
+# Freely distributed under the GNU General Public License (GPLv3).
+#-------------------------------------------------------------------------------------------------------
+# MSA BX284605_5_11175713-11175529__elegans__CD-box nseq 3 (3) alen 184 (187) avgid 94.57 (94.57) nbpairs 0 (0)
+# One-set statistical test (all pairs are tested as equivalent) 
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-0.93,2.75]     [0 | 0 0 0 | 0.00 0.00 0.00] 
+#
+#       left_pos       right_pos        score          E-value           pvalue       substitutions      power
+#--------------------------------------------------------------------------------------------------------------
+no significant pairs
+
+# The given structure
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+#
+# BPAIRS 0
+# avg substitutions per BP  0.0
+# BPAIRS expected to covary 0.0 +/- 0.0
+# BPAIRS observed to covary 0
+#
+# RMs = 0 L = 187
+# Number of covarying pairs = 0
+
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-0.93,2.75]     [0 | 0 42 0 | 0.00 0.00 0.00] 
+#
+
+# The predicted CaCoFold structure
+
+# Power analysis of CaCoFold structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+          15		182		0		0.00
+          16		181		0		0.00
+          17		180		0		0.00
+          18		179		0		0.00
+          19		178		0		0.00
+          28		76		0		0.00
+          29		75		0		0.00
+          30		74		1		0.00
+          31		73		0		0.00
+          35		69		0		0.00
+          36		68		0		0.00
+          37		67		0		0.00
+          38		66		0		0.00
+          39		65		0		0.00
+          40		64		0		0.00
+          41		63		0		0.00
+          91		177		0		0.00
+          92		176		0		0.00
+          93		175		0		0.00
+          94		174		0		0.00
+          95		173		1		0.00
+          96		172		1		0.00
+          97		171		1		0.00
+          98		170		0		0.00
+          99		169		0		0.00
+          100		168		0		0.00
+          101		167		0		0.00
+          104		138		0		0.00
+          105		137		0		0.00
+          106		136		0		0.00
+          112		130		0		0.00
+          113		129		0		0.00
+          114		127		0		0.00
+          115		126		0		0.00
+          116		125		2		0.00
+          117		124		0		0.00
+          139		165		0		0.00
+          140		164		0		0.00
+          141		163		0		0.00
+          142		162		0		0.00
+          145		159		0		0.00
+          146		158		0		0.00
+#
+# BPAIRS 42
+# avg substitutions per BP  0.1
+# BPAIRS expected to covary 0.0 +/- 0.0
+# BPAIRS observed to covary 0
+#
+# RMs = 8 L = 187
+
+# RM_HELIX NESTED 35-41 63-69, nbp = 7 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  ::::::::::::::::::::::::::::::::::<<<<<<<_____________________>>>>>>>:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  ::::::::::::::::::::::::::::::::::<<<<<<<_____________________>>>>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 28-31 73-76, nbp = 4 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::<<<<_________________________________________>>>>::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  :::::::::::::::::::::::::::<<<<_________________________________________>>>>:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 112-117 124-130, nbp = 6 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<<<<____>>>>->>::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<<<<______>>>>->>:::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 104-106 136-138, nbp = 3 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<___________________________>>>::::::::::::::::::::::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<_____________________________>>>:::::::::::::::::::::::::::::::::::::::::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 145-146 158-159, nbp = 2 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<__________>>::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<___________>>::::::::::::::::::::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 139-142 162-165, nbp = 4 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<<__________________>>>>::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<<___________________>>>>::::::::::::::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 91-101 167-177, nbp = 11 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<<<<<<<<<______________________________________________________________>>>>>>>>>>>::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<<<<<<<<<<<_________________________________________________________________>>>>>>>>>>>::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+# RM_HELIX NESTED 15-19 178-182, nbp = 5 nbp_cov = 0
+# aggregated NONE
+n/a
+NESTED  ::::::::::::::<<<<<___________________________________________________________________________________________________________________________________________________________>>>>>:::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+NESTED  ::::::::::::::<<<<<______________________________________________________________________________________________________________________________________________________________>>>>>:::::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+# MSA BX284605_5_11175713-11175529__elegans__CD-box alen=184 nseq=3 time=9.29 secs
+
+rnahub1_invert60_runs/CD-box/rscape_output/BX284605_5_11175713-11175529__elegans__CD-box.cacofold.helixcov
+Found .helixcov file: rnahub1_invert60_runs/CD-box/rscape_output/BX284605_5_11175713-11175529__elegans__CD-box.cacofold.helixcov
+[0, 0, 0, 0, 0, 0, 0, 0]
+Total nbp_covs: 0
+Normal termination of rnahub
+2026-08-12 10:03:04.092100

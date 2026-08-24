@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      BX284601.5/13463958-13464204__elegans__RNaseP_nuc
+Format:              Stockholm
+Number of sequences: 465
+Alignment length:    851
+Total # residues:    87919
+Smallest:            55
+Largest:             318
+Average length:      189.1
+Average identity:    53%
+//

@@ -1,0 +1,11 @@
+Alignment number:    1
+Alignment name:      BX284602.5/6716354-6716168__elegans__U2
+Format:              Stockholm
+Number of sequences: 1854
+Alignment length:    1713
+Total # residues:    335871
+Smallest:            39
+Largest:             196
+Average length:      181.2
+Average identity:    78%
+//
