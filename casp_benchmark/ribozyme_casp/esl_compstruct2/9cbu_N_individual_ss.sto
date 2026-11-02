@@ -1,0 +1,18 @@
+# STOCKHOLM 1.0
+#=GF ID 9cbu_N
+#=GF DE Tetrahymena ribozyme with consensus water and magnesium ions
+#=GF DR PDB; 9cbu;
+#=GF CC Base-pair annotations exported from RNA3DB (https://rna3db.org).
+#=GF CC Annotation rows: WWc (1-387, 137 bp), RF00028 (6-312, 49 bp).
+#=GF SQ 1
+
+9cbu_N/1-387               GGAGGGAAAAGUUAUCAGGCAUGCACCUGGUAGCUAGUCUUUAAACCAAUAGAUUGCAUCGGUUUAAAAGGCAAGACCGUCAAAUUGCGGGAAAGGGGUCAACAGCCGUUCAGUACCAAGUCUCAGGGGAAACUUUGAGAUGGCCUUGCAAAGGGUAUGGUAAUAAGCUGACGGACAUGGUCCUAACCACGCAGCCAAGU
+#=GR 9cbu_N/1-387 SS       .........<<<<<<<<<<..AAA.>>>>>>>>>>.<<<<<<<<<<<....<.BBBBBB>>>>>>>.>>>>>..[[[[[[[....((((((...((((((....((((.((((.(((..<<<<<<<<<....>>>>>>>>>..<<<.aa.a>>>....)))......))))))))...))))))..)).))))<<...<<
+#=GC SS_cons               .........<<<<<<<<<<..AAA.>>>>>>>>>>.<<<<<<<<<<<....<.BBBBBB>>>>>>>.>>>>>..[[[[[[[....((((((...((((((....((((.((((.(((..<<<<<<<<<....>>>>>>>>>..<<<.aa.a>>>....)))......))))))))...))))))..)).))))<<...<<
+#=GC SS_cons_RF00028/6-312 ..........................................................................(((((.((...<<<<<<....<<<<<..............................................................................>>>>>...>>.>>>><<...<<
+
+9cbu_N/1-387               CCUAAGUCAACAGAUCUUCUGUUGAUAUGGAUGCAGUUCACAGACUAAAUGUCGGUCGGGGAAGAUGUAUUCUUCUCAUAAGAUAUAGUCGGACCUCUCCUUAAUGGGAGCUAGCGGAUGAAGUGAUGCAACACUGGAGCCGCUGGGAACUAAUUUGUAUGCGAAAGUAUAUUGAUUAGUUUUGGAG
+#=GR 9cbu_N/1-387 SS       <<..<<<<<<<<<<...>>>>>>>>>.>>>>>...>>...A.AAAAA...]]]]]]]<<<<<<<<<...>>>>>>>>>.......aaaaaa..(((<<<<<....>>>>><<<<<<<<...<<<<bbbbbb>>>>...>>>>>>>>.<<<<<<<<.<.<<<<....>>>>.>.>>>>>>>>)))...
+#=GC SS_cons               <<..<<<<<<<<<<...>>>>>>>>>.>>>>>...>>...A.AAAAA...]]]]]]]<<<<<<<<<...>>>>>>>>>.......aaaaaa..(((<<<<<....>>>>><<<<<<<<...<<<<bbbbbb>>>>...>>>>>>>>.<<<<<<<<.<.<<<<....>>>>.>.>>>>>>>>)))...
+#=GC SS_cons_RF00028/6-312 <<....<<<<<.........>>>>>...>>>>...>>...A.AAAAA..)).))))).<<<<<<<<<.>>>>>>>>>........aaaaaa.....<<<<<....>>>>>.............................................................................
+//
