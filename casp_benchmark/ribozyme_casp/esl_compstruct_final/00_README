@@ -1,0 +1,151 @@
+
+#### 02/11/2026
+
+cd /Users/agata/Desktop/RNAhub_extension/casp_benchmark/ribozyme_casp/esl_compstruct_final
+
+# Question: does the CaCoFold structure from RNAhub2 (with all covariation) agree with the PDB-derived structure?
+
+# RNAhub2 job: R1260-d28e9aec (Tetrahymena group I intron ribozyme, PDB 9cbu chain N)
+# PART 1: sensitivity and PPV over the whole PDB chain
+# PART 2: sensitivity and PPV only in the region covered by the RNAhub2 hits
+
+# folders
+# input/          input files, not changed by the analysis
+# scripts/        scripts used below
+# part1_overall/  outputs of part 1
+# part2_region/   outputs of part 2
+
+# input files
+# input/seq.fa                    query, 387 nt, identical to the PDB chain sequence
+# input/infernal_1.cacofold.sto   CaCoFold structure and 20 hits (copy of ../R1260-d28e9aec/rscape_infernal/infernal_1.cacofold.sto)
+# input/9cbu_N.sto                PDB-derived structure, 137 WWc pairs (copy of ../PDB_structure/9cbu_N.sto)
+
+# all commands are run from this folder
+# native intron position = query position + 21
+
+
+################################################################################
+#### PART 1: OVERALL SENSITIVITY AND PPV
+################################################################################
+
+# the cacofold alignment does not contain the query, and its columns are not query positions
+# so the query is added to the alignment, and the cacofold pairs are transferred to the query by alignment column
+# the query is placed with a sequence-only model (--noss), so the structure being tested does not influence the placement
+# --noss is used for placing the query only: the cacofold pairs are not changed
+# for the structure-aware placement see ../esl_compstruct/00_README: only 21/65 pairs reach the query
+
+
+#### build sequence-only model from the cacofold alignment
+
+cmbuild -F --noss part1_overall/cacofold_noss.cm input/infernal_1.cacofold.sto \
+    > part1_overall/cmbuild.log
+
+
+#### add the query to the cacofold alignment
+
+cmalign --noss --mapali input/infernal_1.cacofold.sto \
+    -o part1_overall/query_noss.sto \
+    part1_overall/cacofold_noss.cm input/seq.fa \
+    > part1_overall/cmalign.log
+
+
+#### project the cacofold structure onto the query
+# cmalign does not allow --mapstr with --noss, so the structure is transferred with project_ss.py
+# project_ss.py reads the main SS_cons only: 59/72 pairs reach the query
+# the other 13 pairs are not scored: the query has a gap in at least one of their columns
+
+python3 scripts/project_ss.py input/infernal_1.cacofold.sto part1_overall/query_noss.sto '9cbu_N/1-387' \
+    > part1_overall/test_cacofold.sto
+
+
+#### put the PDB structure in individual SS format
+
+esl-alimanip --sindi input/9cbu_N.sto \
+    > part1_overall/trusted_pdb.sto
+
+
+#### check with esl-compstruct
+# -p counts pseudoknotted pairs, -m allows +/-1 slip
+
+esl-compstruct -p part1_overall/trusted_pdb.sto part1_overall/test_cacofold.sto \
+    > part1_overall/esl_compstruct_p.txt
+
+esl-compstruct -p -m part1_overall/trusted_pdb.sto part1_overall/test_cacofold.sto \
+    > part1_overall/esl_compstruct_p_m.txt
+
+
+#### results of part 1, whole chain (137 trusted pairs from PDB)
+
+# flags     sensitivity        PPV
+# -p        45/137 (32.85%)    45/59 (76.27%)
+# -p -m     50/137 (36.50%)    50/59 (84.75%)
+
+# not scored by esl-compstruct: SS_cons_1 and SS_cons_2, 2 extra cacofold pairs that share a residue with a pair in SS_cons
+# on the query they are 233-235 and 241-242, neither is in PDB
+
+
+################################################################################
+#### PART 2: SENSITIVITY AND PPV ONLY IN THE REGION COVERED BY THE HITS
+################################################################################
+
+# many PDB pairs lie where no hit reaches, so they could not be predicted from this alignment
+# here the PDB structure is restricted to the region covered by the hits, and the comparison is repeated
+# region: min and max coordinates of the hits aligned to the PDB model
+# the PDB model is used only to define the region: the cacofold pairs are the same as in part 1
+
+
+#### build the PDB model and align the hits to it
+
+cmbuild -F part2_region/9cbu_N.cm input/9cbu_N.sto \
+    > part2_region/cmbuild.log
+
+esl-reformat fasta input/infernal_1.cacofold.sto \
+    > part2_region/hits.fasta
+
+cmalign --sfile part2_region/hits_on_pdb.scores.txt \
+    -o part2_region/hits_on_pdb.sto \
+    part2_region/9cbu_N.cm part2_region/hits.fasta \
+    > part2_region/cmalign.log
+
+
+#### get the region from the coordinates of the hits
+
+START=$(grep -v '^#' part2_region/hits_on_pdb.scores.txt | awk '{print $4}' | sort -n | head -1)
+END=$(grep -v '^#' part2_region/hits_on_pdb.scores.txt | awk '{print $5}' | sort -n | tail -1)
+
+echo $START $END > part2_region/region.txt
+
+# region: 69-309
+
+
+#### restrict the PDB and the cacofold structures to the region
+# a pair is kept only if both residues are in the region
+
+python3 scripts/restrict_region.py part1_overall/trusted_pdb.sto $START $END \
+    > part2_region/trusted_region.sto
+
+python3 scripts/restrict_region.py part1_overall/test_cacofold.sto $START $END \
+    > part2_region/test_region.sto
+
+# PDB pairs kept: 77/137
+# of the 60 removed: 49 have both residues outside the region, 11 have one residue outside
+# cacofold pairs kept: 59/59
+
+
+#### check with esl-compstruct
+
+esl-compstruct -p part2_region/trusted_region.sto part2_region/test_region.sto \
+    > part2_region/esl_compstruct_p.txt
+
+esl-compstruct -p -m part2_region/trusted_region.sto part2_region/test_region.sto \
+    > part2_region/esl_compstruct_p_m.txt
+
+
+#### results of part 2, region 69-309 (77 trusted pairs from PDB)
+
+# flags     sensitivity       PPV
+# -p        45/77 (58.44%)    45/59 (76.27%)
+# -p -m     50/77 (64.94%)    50/59 (84.75%)
+
+# PPV is the same as in part 1: all 59 scored cacofold pairs are already in the region
+# only sensitivity changes, from 45/137 (32.85%) to 45/77 (58.44%)
