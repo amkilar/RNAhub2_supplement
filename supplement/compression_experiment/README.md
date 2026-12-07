@@ -17,7 +17,7 @@ We stored each genome in six forms: uncompressed `fna`, `gzip` (level 5, written
 
 We report two metrics:
 - **Compression ratio:** `fna` size divided by the compressed size.
-- **Runtime multiplier:** the time to <TODO: what was timed, e.g. run X on the file> divided by the same time for `fna`.
+- **Runtime multiplier:** the time to uncompress the genome and search with `nhmmer` divided by the same time for running `nhmmer` with `fna` file.
 
 ## Files
 
@@ -31,9 +31,10 @@ We report two metrics:
 
 ## Reproduce
 
-```r
-# requires: tidyverse
-source("compression_experiment.R")
+Requires R with the tidyverse package. Run it from this folder:
+
+```bash
+Rscript compression_experiment.R
 ```
 
-The script also reads `genome_info_with_sizes.csv` (genome accession, organism name and assembly size). That file is not included here. Set the input paths at the top of the script before you run it.
+This rewrites `compression_ratio_plot.pdf` and `runtime_plot.pdf` and prints summary tables, both per format and per genome group.
