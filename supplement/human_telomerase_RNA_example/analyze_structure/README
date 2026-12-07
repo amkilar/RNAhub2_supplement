@@ -1,0 +1,55 @@
+
+
+cd /Users/agata/Desktop/RNAhub_extension/supplement/examples/telomerase_RNA_vertebrates/Elena_TR_example
+
+
+# RNAhub
+esl-reformat fasta inputs/RNAhub_v3_rm.sto > RNAhub_vertebrates_sequences.fa
+
+### Extract the sequence of human (top one)
+
+
+cmalign --outformat Stockholm \
+        RF00024.cm \
+        inputs/RNAhub_human_from_v3.fa \
+        > RNAhub_human_seq_on_Rfam.sto
+
+
+esl-reformat pfam RNAhub_human_seq_on_Rfam.sto > RNAhub_human_seq_on_Rfam_one_line.sto
+
+esl-reformat pfam inputs/RNAhub_v3_rm.sto > RNAhub_v3_rm_one_line.sto
+
+### Adjust manually (transfer the structure)
+
+mkdir -p R-scape_out_-s
+R-scape -s --outdir R-scape_out_-s RNAhub_v3_rm_struct_by_hand_pseudoknot.sto
+
+mkdir -p R-scape_out
+R-scape --outdir R-scape_out RNAhub_v3_rm_struct_by_hand_pseudoknot.sto
+
+
+# RNAhub2
+
+esl-reformat fasta inputs/RNAhub_v2.0_v3_rm.sto > RNAhub_v2_vertebrates_sequences.fa
+
+### Extract the sequence of human (top one)
+
+
+cmalign --outformat Stockholm \
+        RF00024.cm \
+        inputs/RNAhub_v2_human_from_v3.fa \
+        > RNAhub_v2_human_seq_on_Rfam.sto
+
+
+esl-reformat pfam RNAhub_v2_human_seq_on_Rfam.sto > RNAhub_v2_human_seq_on_Rfam_one_line.sto
+
+esl-reformat pfam inputs/RNAhub_v2.0_v3_rm.sto > RNAhub_v2.0_v3_rm_one_line.sto
+
+### Adjust manually (transfer the structure)
+
+mkdir -p R-scape_out_-s
+R-scape -s --outdir R-scape_out_-s RNAhub_v2.0_v3_rm_struct_by_hand_pseudoknot.sto
+
+mkdir -p R-scape_out
+R-scape --outdir R-scape_out RNAhub_v2.0_v3_rm_struct_by_hand_pseudoknot.sto
+
