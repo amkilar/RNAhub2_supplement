@@ -61,24 +61,3 @@ Target groups (visualized separately)
 
 The script produces visualization(s) showing taxonomic representation at each cutoff level and for each target group.
 
-
----
-
-```bash
-# Download input files for plots reproducing - 01_input_data
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.60_plants.csv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/Plants_taxonomy_table.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/plant_genome_sizes_naf.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.80.csv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/Vertebrates_taxonomy_table.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/vertebrate_genome_sizes_naf.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.60.csv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/Invertebrate_taxonomy_table.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/invertebrate_genome_sizes_naf.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.70.csv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/Fungi_taxonomy_table.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/fungi_genome_sizes_naf.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/RNaseMRP_one_per_cluster_0.825.csv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/Mammals_taxonomy_table.tsv .
-scp -r ody:/n/eddy_lab/users/akilar/RNAhub_genomes_selection/mammalian_genome_sizes_naf.tsv .
-```
