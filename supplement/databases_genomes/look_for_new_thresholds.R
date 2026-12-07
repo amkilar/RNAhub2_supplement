@@ -448,7 +448,7 @@ mammals_cfg <- list(
   selected_threshold = "0.825",
   new_threshold = "0.95",
   plot_color = "#54494b",
-  rank_cols = c("class", "family"),
+  rank_cols = c("class", "order", "family"),
   plot_formats = c("pdf"),
   overview_formats = c("pdf")
 )
