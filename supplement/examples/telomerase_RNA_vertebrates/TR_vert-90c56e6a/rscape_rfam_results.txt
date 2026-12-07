@@ -1,5 +1,0 @@
-Incorrect number of command line arguments.
-Usage: esl-alistat [options] <msafile>
-
-To see more help on available options, do esl-alistat -h
-

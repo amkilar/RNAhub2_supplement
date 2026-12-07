@@ -1,1 +1,0 @@
-/home/rnahub/rnahub/rnahub.py --utot --cpu 8 --evalue 1e-10 --evalue-final 1e-05 --input chosen_sequences/BX284601.5--15062084-15063836__elegans__SSU.fasta --db /mnt/disk/dbs/invertebrates_60.fna --job-folder rnahub1_invert60_runs/SSU

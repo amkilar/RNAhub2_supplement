@@ -1,1 +1,0 @@
-/home/rnahub/rnahub/rnahub.py --repeatmasker --cpu 8 --evalue 1e-10 --evalue-final 1e-05 --input /home/rnahub/rnahub-web/media/jobs//HOTAIR-D1-9459c029/seq.fa --db /mnt/disk/dbs/Mammal_genome_db.fa

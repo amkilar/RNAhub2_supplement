@@ -1,1 +1,0 @@
-/home/rnahub/rnahub/rnahub.py --job-folder . --dev-skip-nhmmer123 --rscape-path /home/rnahub/opt/rscape/rscape_v2.5.2/bin/R-scape

@@ -1,9 +1,0 @@
-#
-# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
-# GTp    0.05           [-9.95,47.46]    [0 | 2 51 2 | 3.92 100.00 7.55] 
-#
-# #tests = 0 (base pairs) 68635 (others)
-# in_given  left_pos       right_pos        score      E-value          pvalue      substitutions      power
-#----------------------------------------------------------------------------------------------------------------
-*	        63	       619	47.46490	4.99044e-07	7.27099e-12	17		0.52
-*	       686	       821	34.15724	0.00187183	2.72722e-08	15		0.47

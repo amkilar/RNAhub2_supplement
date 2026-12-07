@@ -1,9 +1,0 @@
-family	sequence_count__RNAhub2	pid__RNAhub2	observed_covarying_bp__RNAhub2	total_basepairs__RNAhub2	expected_covarying_bp__RNAhub2	sequence_count__RNAhub	pid__RNAhub	observed_covarying_bp__RNAhub	total_basepairs__RNAhub	expected_covarying_bp__RNAhub
-5S	1873	85.02	4	14	12	152	82.52	10	28	12.3
-CD box	1320	63.73	3	9	5	3	94.57	0	42	0
-U4	1876	81.97	11	27	20.4	153	77.37	10	30	15.6
-U1	1850	78.37	22	43	37.1	153	72.85	16	43	29.1
-U2	1854	78.68	17	53	37.4	154	74.73	7	45	21.2
-RNase P	465	58.58	24	45	36.4	4	75.73	2	19	0.1
-tRNA	1872	93.39	2	9	3.5	154	89.49	2	9	1.8
-SSU	NA	NA	NA	NA	NA	150	74.71	26	218	76.1

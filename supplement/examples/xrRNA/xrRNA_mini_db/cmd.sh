@@ -1,1 +1,0 @@
-/home/akilar/rnahub/rnahub//rnahub.py --cpus 2 --input /home/akilar/rnahub_examples/xrRNA/xrRNA.fa --db /home/akilar/rnahub_examples/xrRNA/Virus.fasta

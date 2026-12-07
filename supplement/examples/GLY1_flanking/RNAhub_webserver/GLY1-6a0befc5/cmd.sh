@@ -1,1 +1,0 @@
-/home/rnahub/rnahub/rnahub.py --repeatmasker --cpu 16 --evalue 1e-10 --evalue-final 1e-5 --fasta /home/rnahub/rnahub-web/media/jobs//GLY1-6a0befc5/seq.fa --db /home/rnahub/db/1409_Acomycota_genomes-may19.fa --dev-skip-search

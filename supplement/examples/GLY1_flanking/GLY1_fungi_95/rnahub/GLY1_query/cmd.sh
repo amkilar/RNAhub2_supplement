@@ -1,1 +1,0 @@
-/home/akilar/rnahub/rnahub//rnahub.py --cpus 8 --input /home/akilar/GLY1_example/GLY1_query.fa --db /home/akilar/GLY1_fungi_95/Fungi_95.fasta --flanked /home/akilar/GLY1_example/GLY1_query_flanked.fa --job-folder /home/akilar/GLY1_fungi_95/rnahub

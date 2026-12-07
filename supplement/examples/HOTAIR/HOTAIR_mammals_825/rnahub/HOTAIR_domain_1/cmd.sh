@@ -1,1 +1,0 @@
-/home/akilar/rnahub/rnahub//rnahub.py --cpus 2 --input /home/akilar/rnahub_examples/HOTAIR_domain_1/HOTAIR_domain_1.fa --db /home/akilar/rnahub_examples/HOTAIR_mammals_825/Mammals_825.fasta --job-folder /home/akilar/rnahub_examples/HOTAIR_mammals_825/rnahub
