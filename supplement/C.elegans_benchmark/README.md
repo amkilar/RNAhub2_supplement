@@ -1,87 +1,33 @@
-# Reproduce the plot
+# RNAhub runs for the *C. elegans* benchmark
 
-### RNase P
+Each run starts from one *C. elegans* ncRNA locus in [`sequences/`](sequences): 5S, SSU, U1, U2, U4, tRNA, CD-box snoRNA or nuclear RNase P. The run searches an invertebrate genome database and builds a covariation-supported alignment and structure.
 
-Structural agreement between the CaCoFold structure predicted by each RNAhub run and the Rfam consensus structure was assessed for the *C. elegans* nuclear RNase P locus (Rfam RF00009) with `esl-compstruct` (Infernal 1.1.5). Two RNAhub runs were compared, differing only in the sequence-identity clustering threshold of the input invertebrate database:
+| Folder | Pipeline | Database | RNAs |
+|---|---|---|---|
+| `rnahub1_invert60_runs/` | RNAhub | invertebrate genomes clustered at 60% identity (`invertebrates_60.fna`) | all 8 |
+| `rnahub2_invert_60_runs/` | RNAhub2 (`--minidb`) | same 60%-identity clustered database | all 8 |
+| `rnahub2_invert_full_runs/` | RNAhub2 (`--minidb`) | RNAhub2 invertebrate database (80%-identity clustered) | all except SSU |
 
-- **60%-identity clustered database at RNAhub** (`/mnt/disk/dbs/invertebrates_60.fna`) — `$DIR/rnahub1_invert60_runs/RNaseP_nuc/` (4 sequences aligned)
-- **80%-identity clustered database at RNAhub2** (`/mnt/db2/dbs/invertebrates/`) — `$DIR/rnahub2_invert_full_runs/RNaseP_nuc/` (465 sequences aligned)
+All runs used `--utot --evalue 1e-10 --evalue-final 1e-05`. The exact command is in each run's `cmd.sh`.
 
-Both runs started from the same query locus, `$DIR/chosen_sequences/BX284601.5--13463958-13464204__elegans__RNaseP_nuc.fasta`.
+## Files in a run
 
-```bash
-DIR=/Users/agata/Desktop/RNAhub_extension/supplement/William_benchmark
-cd $DIR/RNaseP
-```
+| File | Content |
+|---|---|
+| `v3_rm.sto` | Final alignment: top hit per species after the last iteration |
+| `rscape_output/`, `rscape_results.txt` | R-scape covariation and CaCoFold structure for `v3_rm.sto`, including the `*.power` files |
+| `rscape_infernal/`, `infernal.sto` | The same R-scape analysis on the Infernal realignment |
+| `invertebrates.fasta.gz`, `invertebrates_60.fasta.gz` | The run's mini-database (RNAhub2 only). RNAhub can be rerun on it alone |
+| `v1–v3.sto`, `v1–v3.out` | Alignment and search output for each iteration |
+| `cmd.sh`, `log.log`, `*_full_log.txt`, `v_last_stats.txt` | Command, logs and statistics for the last iteration |
 
-### 1. Get the Rfam RNase P nuclear CM (RF00009)
-```bash
-curl -s -L "https://rfam.org/family/RF00009/cm" -o RF00009.cm
-```
-Written to `$DIR/RNaseP/RF00009.cm`.
+## Compression
 
-### 2. Check the model span covered by the elegans locus
-```bash
-cmsearch --tblout elegans_vs_RF00009.tbl -o elegans_vs_RF00009.out -A elegans_vs_RF00009.sto \
-  RF00009.cm $DIR/chosen_sequences/BX284601.5--13463958-13464204__elegans__RNaseP_nuc.fasta
-```
-Written to `$DIR/RNaseP/elegans_vs_RF00009.{out,tbl,sto}`.
-
-### 3. Build the "trusted" Rfam-consensus structure by aligning the elegans sequence to RF00009.cm
-
-For the **80%-identity clustered database run**, `cmalign` was first tried on the original 247-nt locus fasta (`$DIR/chosen_sequences/BX284601.5--13463958-13464204__elegans__RNaseP_nuc.fasta`), which revealed a 1-nt length mismatch against that sequence's copy in `$DIR/rnahub2_invert_full_runs/RNaseP_nuc/rscape_infernal/infernal_1.cacofold.sto`. So the ungapped 246-nt elegans row was pulled out of that CaCoFold alignment first (reusing `parse_stockholm`/`project_individual` from `make_single_seq_struct.py`, see step 4), then aligned:
-```bash
-python3 - <<EOF
-import sys
-sys.path.insert(0, "$DIR/scripts")
-from make_single_seq_struct import parse_stockholm, project_individual
-
-seq, ss, _ = parse_stockholm(
-    "$DIR/rnahub2_invert_full_runs/RNaseP_nuc/rscape_infernal/infernal_1.cacofold.sto",
-    "NC_003279_8_13463958-13464204_1-246",
-)
-seq_i, _ = project_individual(seq, ss)
-with open("test_seq.fasta", "w") as fh:
-    fh.write(f">elegans_RNaseP\n{seq_i}\n")
-EOF
-
-cmalign -o trusted_full.sto RF00009.cm test_seq.fasta
-```
-Written to `$DIR/RNaseP/test_seq.fasta` and `$DIR/RNaseP/trusted_full.sto`. `cmalign` names the sequence in `trusted_full.sto` after the fasta header, i.e. `elegans_RNaseP` — that's the `trusted_prefix` to use in step 4, not the CaCoFold file's sequence name.
-
-For the **60%-identity clustered database run**, no mismatch was found, so the original 247-nt fasta was used directly:
-```bash
-cmalign -o r1_trusted_full.sto RF00009.cm $DIR/chosen_sequences/BX284601.5--13463958-13464204__elegans__RNaseP_nuc.fasta
-```
-Written to `$DIR/RNaseP/r1_trusted_full.sto`. Here `cmalign` keeps the original fasta header as the sequence name, `BX284601.5/13463958-13464204__elegans__RNaseP_nuc` — that's the `trusted_prefix` to use in step 4 for this run.
-
-### 4. Extract the elegans row + CaCoFold structure from each run, project onto its own ungapped sequence
-`$DIR/scripts/make_single_seq_struct.py` (`parse_stockholm` + `project_individual`) pulls the target sequence's row from a Stockholm alignment, matches WUSS brackets against `SS_cons`, and drops columns that are gapped in that sequence — applied to both the trusted (RF00009-consensus) and test (CaCoFold) alignments in one call. The `trusted_prefix` argument must match the sequence name `cmalign` actually wrote in step 3, which differs between the two runs (see above) — it is **not** the CaCoFold sequence name.
+Each run folder is stored as one archive, `<RNA>.tar.gz`, made with `tar -czf <RNA>.tar.gz <RNA>/`. The mini-database inside it was gzipped separately first (`gzip -9`). To unpack a run:
 
 ```bash
-# 80%-identity clustered database run (465 seqs)
-python3 $DIR/scripts/make_single_seq_struct.py \
-  trusted_full.sto elegans_RNaseP \
-  $DIR/rnahub2_invert_full_runs/RNaseP_nuc/rscape_infernal/infernal_1.cacofold.sto NC_003279_8_13463958-13464204_1-246 \
-  trusted.sto test.sto
-
-# 60%-identity clustered database run (4 seqs)
-python3 $DIR/scripts/make_single_seq_struct.py \
-  r1_trusted_full.sto "BX284601.5/13463958-13464204__elegans__RNaseP_nuc" \
-  $DIR/rnahub1_invert60_runs/RNaseP_nuc/rscape_infernal/infernal_1.cacofold.sto NC_003279_8_13463958-13464204 \
-  r1_trusted.sto r1_test.sto
-```
-Written to `$DIR/RNaseP/{trusted,test,r1_trusted,r1_test}.sto`.
-
-### 5. The actual `esl-compstruct` calls
-```bash
-# 80%-identity clustered database run (465 seqs)
-esl-compstruct trusted.sto test.sto
-# -> 14/47 sensitivity (29.79%), 14/21 PPV (66.67%)
-
-# 60%-identity clustered database run (4 seqs)
-esl-compstruct r1_trusted.sto r1_test.sto
-# -> 7/48 sensitivity (14.58%), 7/26 PPV (26.92%)
+tar -xzf U1.tar.gz
+gunzip U1/invertebrates.fasta.gz   # only needed to rerun
 ```
 
-`esl-compstruct` itself takes exactly two Stockholm files (`trusted`, `test`), each holding one sequence with its own `#=GR <name> SS` structure line — steps 1–4 exist just to build those two single-sequence files from the CaCoFold output of each RNAhub run and from the Rfam RF00009 model, in a common, gap-free coordinate frame.
+**5S in `rnahub2_invert_full_runs/` is incomplete.** We removed the per-iteration files `v1–v3.sto` and `v1–v3.out` (about 9 GB), the uncompressed `invertebrates.fasta` and `v3_rm.fa` before archiving, to keep the archive under GitHub's 100 MB file limit. `v3_rm.sto`, the R-scape results and the mini-database (`invertebrates.fasta.gz`) are kept, so the run can be regenerated with `cmd.sh`.
