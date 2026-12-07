@@ -1,758 +1,843 @@
 accession,tax_id,scientific_name,rank,kingdom,phylum,class,order,family,organism,rnahub,size_MB
-GCA_019843965.1,1217597,Rhynchomys soricoides,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,633
-GCA_043880425.1,2952509,Rhinolophus yonghoiseni,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,624
-GCA_019843855.1,34858,Hylomyscus alleni,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Hylomyscus alleni,TRUE,640
-GCA_007922815.1,9419,Macrotus californicus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,601
-GCA_040437455.1,202457,Plecturocebus cupreus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,791
-GCA_964146895.1,9433,Miniopterus schreibersii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Miniopteridae,NA,NA,520
-GCF_020740685.1,51337,Jaculus jaculus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,NA,804
-GCA_964662115.1,36239,Mustela nivalis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,813
-GCA_963575245.1,78255,Plecturocebus hoffmannsi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,766
-GCF_036850995.1,249018,Saccopteryx leptura,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,NA,719
-GCA_038502695.1,48167,Capra falconeri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,679
-GCA_016696395.1,9283,Antechinus stuartii,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,NA,925
-GCF_027574615.1,29078,Eptesicus fuscus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,579
-GCA_037893015.1,92651,Macrotis lagotis,SPECIES,Metazoa,Chordata,Mammalia,Peramelemorphia,Peramelidae,Macrotis lagotis,TRUE,1003
-GCA_014363405.1,1496133,Pteropus pselaphon,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,570
-GCF_003668045.3,10029,Cricetulus griseus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Cricetulus griseus,TRUE,683
-GCA_004027185.1,41261,Glis glis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Gliridae,NA,NA,696
-GCA_000688575.1,37548,Cavia aperea,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,NA,NA,523
-GCA_040085125.1,9863,Cervus nippon,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,738
-GCF_009762305.2,9704,Zalophus californianus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,687
-GCA_004027915.1,34842,Capromys pilorides,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Capromyidae,NA,NA,869
-GCA_004027165.1,43321,Ctenomys sociabilis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Ctenomyidae,NA,NA,807
-GCA_011680675.1,38618,Gymnobelideus leadbeateri,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Petauridae,NA,NA,988
-GCA_023783455.1,9538,Erythrocebus patas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
-GCA_006410695.1,907741,Philantomba maxwellii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,639
-GCA_028551405.1,36800,Uromys caudimaculatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,748
-GCA_963573925.1,9495,Callimico goeldii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,780
-GCA_004023845.1,210647,Helogale parvula,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Herpestidae,NA,NA,699
-GCF_014108415.1,27622,Molossus molossus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,NA,646
-GCA_010411085.1,84702,Cervus hanglu yarkandensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,Cervus hanglu yarkandensis,TRUE,733
-GCA_951394435.1,9737,Stenella coeruleoalba,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,679
-GCA_047150545.1,742503,Tokudaia muenninki,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,927
-GCF_000260355.1,143302,Condylura cristata,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,492
-GCF_000754665.1,43346,Bison bison bison,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,743
-GCF_003009895.1,95912,Hyaena hyaena,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Hyaenidae,Hyaena hyaena,TRUE,686
-GCA_023170115.1,68741,Speothos venaticus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,675
-GCA_004027695.1,143287,Cavia tschudii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,NA,NA,868
-GCF_018350155.1,46844,Leopardus geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,698
-GCA_005190385.3,40151,Monodon monoceros,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Monodontidae,NA,NA,669
-GCA_006410635.1,129224,Cephalophus harveyi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,770
-GCA_021018665.1,43332,Elaphurus davidianus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,710
-GCA_017311385.1,118798,Platanista gangetica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Platanistidae,NA,NA,659
-GCA_044048945.1,31869,Daubentonia madagascariensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Daubentoniidae,NA,NA,714
-GCA_963573965.1,280163,Chiropotes israelita,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,762
-GCF_029407905.1,3119969,Bubalus kerabau,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,750
-GCA_008750975.1,122231,Microcebus ravelobensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,710
-GCA_029783875.1,358128,Phataginus tricuspis,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,685
-GCA_963575055.1,102108,Cercopithecus pogonias,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,794
-GCA_045298715.1,105296,Apodemus speciosus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,700
-GCA_963574655.1,9472,Perodicticus potto,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,NA,750
-GCA_963574635.1,1812110,Cheracebus regulus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,768
-GCA_004027575.1,10085,Cricetomys gambianus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Nesomyidae,NA,NA,677
-GCA_006461725.1,68412,Moschus chrysogaster,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Moschidae,NA,NA,652
-GCA_963574905.1,2946515,Pithecia chrysocephala,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,769
-GCF_014570535.1,9974,Manis javanica,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,649
-GCA_963574315.1,30601,Propithecus tattersalli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,651
-GCA_039880945.1,2997257,Molossus nigricans,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,NA,689
-GCF_002288925.2,9749,Delphinapterus leucas,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Monodontidae,NA,NA,670
-GCF_037783145.1,9798,Equus przewalskii,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,NA,706
-GCF_000767855.1,9837,Camelus bactrianus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,586
-GCA_041825415.1,188572,Rhinolophus rex,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,611
-GCF_003704035.1,230844,Peromyscus maniculatus bairdii,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Peromyscus maniculatus bairdii,TRUE,700
-GCA_006410515.1,157668,Procapra przewalskii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,736
-GCA_040207655.1,27682,Geomys bursarius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Geomyidae,NA,NA,522
-GCF_017639785.1,10036,Mesocricetus auratus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Mesocricetus auratus,TRUE,684
-GCA_964148845.1,48745,Mesoplodon bidens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,676
-GCA_004027025.1,10157,Myocastor coypus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Myocastoridae,NA,NA,789
-GCF_024166365.1,99487,Elephas maximus indicus,SUBSPECIES,Metazoa,Chordata,Mammalia,Proboscidea,Elephantidae,Elephas maximus indicus,TRUE,920
-GCA_000181375.1,37347,Tupaia belangeri,SPECIES,Metazoa,Chordata,Mammalia,Scandentia,Tupaiidae,NA,NA,613
-GCA_026225945.1,1157628,Cricetomys ansorgei,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Nesomyidae,NA,NA,724
-GCF_034190915.1,10141,Cavia porcellus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,Cavia porcellus,TRUE,810
-GCA_963574245.1,54135,Allenopithecus nigroviridis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,800
-GCA_023783535.1,867370,Cercopithecus albogularis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,793
-GCF_001704415.2,9925,Capra hircus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,789
-GCA_006411685.1,69296,Tragelaphus buxtoni,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,827
-GCA_004024985.1,34875,Saiga tatarica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,785
-GCF_016433145.1,191870,Gracilinanus agilis,SPECIES,Metazoa,Chordata,Mammalia,Didelphimorphia,Didelphidae,NA,NA,983
-GCA_963574605.1,52232,Mico humeralifer,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,782
-GCA_007570785.1,9891,Antilocapra americana,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Antilocapridae,NA,NA,707
-GCF_950295315.1,9365,Erinaceus europaeus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Erinaceidae,Erinaceus europaeus,TRUE,735
-GCF_001595765.1,291302,Miniopterus natalensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Miniopteridae,NA,NA,513
-GCA_963575125.1,34825,Propithecus verreauxi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,657
-GCA_006408615.1,9927,Connochaetes taurinus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,738
-GCA_963575155.1,867377,Hapalemur occidentalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,Hapalemur occidentalis,TRUE,622
-GCA_023783135.1,9468,Loris tardigradus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,Loris tardigradus,TRUE,780
-GCA_008750935.1,143351,Microcebus tavaratra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,758
-GCA_004024745.2,51154,Catagonus wagneri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Tayassuidae,NA,NA,714
-GCA_963574785.1,9505,Aotus trivirgatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,756
-GCA_963575195.1,147650,Allochrocebus solatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCA_006410495.1,66440,Tragelaphus scriptus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,764
-GCA_036325905.1,112018,Lepus oiostolus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,772
-GCA_016801275.1,143286,Hystrix brachyura,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Hystricidae,NA,NA,651
-GCA_006410555.1,72542,Capra ibex,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,753
-GCA_048197345.1,693431,Pusa caspica,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,692
-GCA_902825105.1,9970,Syncerus caffer,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,738
-GCA_004026905.1,10137,Hystrix cristata,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Hystricidae,NA,NA,697
-GCA_963574105.1,9523,Plecturocebus moloch,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,767
-GCA_907169655.1,83527,Acomys percivali,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,652
-GCF_036323735.1,10116,Rattus norvegicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,763
-GCA_004024885.1,9491,Saguinus imperator,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,957
-GCA_963574805.1,591937,Piliocolobus kirkii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,797
-GCA_023764695.1,310352,Pygathrix nigripes,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,815
-GCA_008750895.1,339999,Mirza zaza,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,692
-GCA_006408735.1,119562,Sylvicapra grimmia,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,715
-GCA_029890205.1,10068,Acomys cahirinus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,656
-GCF_003255815.1,9565,Theropithecus gelada,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,812
-GCA_000164785.2,9358,Choloepus hoffmanni,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Megalonychidae,NA,NA,931
-GCA_036417435.1,9725,Inia geoffrensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Iniidae,NA,NA,699
-GCA_030324115.1,395025,Sorex maritimensis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,NA,588
-GCA_963574965.1,13514,Eulemur coronatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,634
-GCA_019455555.1,202257,Galemys pyrenaicus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,528
-GCF_030445035.2,9361,Dasypus novemcinctus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Dasypodidae,NA,NA,1019
-GCF_003369695.1,30522,Bos indicus x Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,742
-GCF_016906955.1,41426,Phacochoerus africanus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,NA,698
-GCA_963575185.1,499232,Gorilla beringei,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,796
-GCF_036850765.1,59482,Saccopteryx bilineata,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,NA,721
-GCA_004024645.1,47180,Mirza coquereli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,672
-GCA_006410795.1,9946,Tragelaphus strepsiceros,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,780
-GCF_002263795.3,9913,Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,756
-GCA_963574285.1,591933,Piliocolobus gordonorum,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,799
-GCA_020276665.1,71854,Muntiacus crinifrons,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,713
-GCA_026956025.1,78449,Macaca cyclopis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,799
-GCA_949782905.1,3082113,Rangifer tarandus platyrhynchus,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,749
-GCF_009764315.1,54180,Trachypithecus francoisi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,813
-GCF_003254725.2,286419,Canis lupus dingo,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,677
-GCF_030020395.1,143292,Manis pentadactyla,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,724
-GCA_028646355.1,161921,Arctocephalus townsendi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,686
-GCA_025583905.1,360967,Ia io,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Ia io,TRUE,600
-GCF_000696425.1,482537,Galeopterus variegatus,SPECIES,Metazoa,Chordata,Mammalia,Dermoptera,Cynocephalidae,NA,NA,819
-GCF_902729225.1,132908,Pteropus vampyrus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,578
-GCF_036321535.1,9838,Camelus dromedarius,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,617
-GCF_009761245.1,9515,Sapajus apella,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,Sapajus apella,TRUE,775
-GCA_021498465.1,9589,Hylobates pileatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,789
-GCA_042027585.1,9981,Lepus capensis,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,784
-GCA_019206885.2,111840,Microtus richardsoni,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,604
-GCF_030222135.1,37293,Aotus nancymaae,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,785
-GCA_004024845.1,2683044,Tonatia bakeri,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,615
-GCF_016509475.1,37029,Prionailurus bengalensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,700
-GCA_963573465.1,30591,Aotus azarai,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,756
-GCA_033118175.2,30532,Dama dama,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,764
-GCF_004785775.1,491861,Grammomys surdaster,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Grammomys surdaster,TRUE,692
-GCA_902168405.1,57100,Peromyscus aztecus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,707
-GCF_008728515.1,9555,Papio anubis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,822
-GCA_963574045.1,122765,Trachypithecus cristatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,798
-GCA_023065765.1,56798,Hexaprotodon liberiensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Hippopotamidae,NA,NA,686
-GCF_963930625.1,9886,Muntiacus reevesi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,731
-GCF_007474595.2,61383,Lynx canadensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,693
-GCA_963574175.1,3134011,Chiropotes sagulatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,Chiropotes sagulatus,TRUE,766
-GCA_963981305.1,34869,Rupicapra rupicapra,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,732
-GCF_963259705.1,98922,Myotis daubentonii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Myotis daubentonii,TRUE,588
-GCF_022682495.2,9430,Desmodus rotundus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,593
-GCA_039655065.1,2994998,Glossophaga mutica,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,619
-GCA_036184795.1,742508,Tokudaia tokunoshimensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,697
-GCA_028646535.1,9654,Procyon lotor,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Procyonidae,NA,NA,724
-GCA_023101885.1,687455,Typhlomys cinereus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Platacanthomyidae,Typhlomys cinereus,TRUE,744
-GCA_963575225.1,9535,Cercopithecus cephus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,792
-GCA_963573795.1,535897,Cacajao hosomi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,763
-GCF_000247695.1,10181,Heterocephalus glaber,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Bathyergidae,NA,NA,679
-GCA_963573405.1,208091,Papio kindae,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,802
-GCA_004024945.1,182669,Uropsilus gracilis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,Uropsilus gracilis,TRUE,609
-GCA_963575025.1,2826950,Cebuella niveiventris,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,780
-GCA_007922755.1,10023,Pedetes capensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Pedetidae,Pedetes capensis,TRUE,802
-GCA_047496735.1,170207,Simias concolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,773
-GCA_963574645.1,30592,Cheracebus torquatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,765
-GCA_964194185.1,77218,Rhinolophus hipposideros,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,613
-GCA_963574005.1,2946519,Pithecia vanzolinii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,767
-GCA_963573735.1,9548,Macaca radiata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,796
-GCA_963574985.1,54137,Trachypithecus vetulus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,794
-GCF_004664715.2,10041,Peromyscus leucopus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,719
-GCA_963575305.1,2946518,Pithecia pissinatti,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,769
-GCF_000151885.1,10020,Dipodomys ordii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,575
-GCA_044509165.1,187003,Taphozous melanopogon,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,NA,624
-GCA_004027775.1,9355,Bradypus variegatus,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Bradypodidae,NA,NA,423
-GCF_004115265.2,59479,Rhinolophus ferrumequinum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,604
-GCF_041296235.1,9793,Equus asinus,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,NA,735
-GCA_030247045.1,33548,Colobus guereza,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,821
-GCA_963575085.1,543559,Propithecus edwardsi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,651
-GCF_000165445.2,30608,Microcebus murinus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,693
-GCF_027475565.1,32536,Acinonyx jubatus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,691
-GCA_004024605.1,9672,Pteronura brasiliensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,741
-GCA_019843815.1,3371118,Montemys delectorum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Praomys delectorum,TRUE,697
-GCA_028627145.1,58063,Eidolon dupreanum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,665
-GCA_047655295.1,88029,Semnopithecus entellus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,788
-GCA_028451465.1,34844,Erethizon dorsatum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Erethizontidae,NA,NA,702
-GCA_963573345.1,9521,Saimiri sciureus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,750
-GCA_030674055.1,121573,Rhabdomys pumilio,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,674
-GCA_907164435.1,60744,Acomys dimidiatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,661
-GCA_963573675.1,554167,Varecia rubra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,629
-GCA_963574715.1,9556,Papio cynocephalus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,798
-GCA_963573385.1,70825,Cacajao melanocephalus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,764
-GCF_963455315.2,9731,Globicephala melas,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,677
-GCF_008632895.1,35658,Mastomys coucha,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Mastomys coucha,TRUE,674
-GCF_029378745.1,9915,Bos indicus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,736
-GCF_011064425.1,10117,Rattus rattus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,689
-GCA_004026545.1,118852,Mormoops blainvillei,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Mormoopidae,Mormoops blainvillei,TRUE,624
-GCA_013265495.1,273917,Vicugna vicugna mensalis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,595
-GCF_021218885.2,9995,Marmota monax,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,756
-GCF_014885135.2,100897,Alexandromys fortis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,616
-GCA_902806775.1,29092,Microtus agrestis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,654
-GCF_022079265.1,61384,Lynx rufus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,700
-GCA_004024765.1,160400,Zapus hudsonius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,Zapus hudsonius,TRUE,744
-GCF_001984765.1,51338,Castor canadensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Castoridae,Castor canadensis,TRUE,727
-GCA_009493645.1,331036,Bos grunniens x Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,739
-GCA_004363575.1,79805,Solenodon paradoxus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Solenodontidae,NA,NA,618
-GCA_963574095.1,9579,Hylobates agilis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,777
-GCF_902806735.1,447135,Myodes glareolus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,672
-GCA_023762245.1,272121,Trachypithecus phayrei crepuscula,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,808
-GCA_008728515.2,9555,Papio anubis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,822
-GCA_023779675.1,43777,Pithecia pithecia,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,786
-GCF_000151845.1,132908,Pteropus vampyrus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,589
-GCA_032201145.1,302418,Smutsia temminckii,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,651
-GCA_965115925.1,109480,Myotis emarginatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,580
-GCA_028646515.1,65629,Pseudochirops corinnae,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Pseudocheiridae,NA,NA,1017
-GCA_019843835.1,491754,Grammomys dolichurus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Grammomys dolichurus,TRUE,615
-GCA_024510155.1,2888765,Gulo gulo luscus,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,691
-GCA_023783575.1,9514,Cebus albifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,797
-GCA_032313775.1,55040,Urocyon cinereoargenteus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,710
-GCA_928851695.1,54600,Macaca nigra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,803
-GCA_047496705.1,1046098,Presbytis potenziani,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,777
-GCA_028533165.1,30588,Leontopithecus rosalia,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,820
-GCA_039877825.1,9887,Muntiacus vaginalis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,732
-GCF_000442215.2,118797,Lipotes vexillifer,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Lipotidae,NA,NA,686
-GCA_020226025.1,145526,Muntiacus gongshanensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,710
-GCA_032458615.1,61379,Felis nigripes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,696
-GCA_009793145.1,58060,Cynopterus brachyotis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,501
-GCA_963574135.1,9530,Cercocebus torquatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,805
-GCA_032199065.1,1559511,Smutsia gigantea,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,679
-GCA_030848825.1,9438,Tadarida brasiliensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,NA,643
-GCF_000327345.1,225400,Myotis davidii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Myotis davidii,TRUE,554
-GCA_020662805.1,64683,Glaucomys volans,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,739
-GCF_030435805.1,9666,Mustela lutreola,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,716
-GCF_015220235.1,27675,Choloepus didactylus,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Megalonychidae,NA,NA,888
-GCA_963573775.1,57176,Aotus vociferans,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,758
-GCA_005887515.3,30521,Bos grunniens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,757
-GCF_023091745.1,37181,Budorcas taxicolor,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,745
-GCF_028023285.1,2746895,Balaenoptera ricei,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,688
-GCA_047047975.1,271260,Trachypithecus germaini,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,821
-GCA_963573825.1,90387,Macaca leonina,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCF_949987535.1,9767,Balaenoptera acutorostrata,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,701
-GCA_963574665.1,475619,Propithecus deckenii coronatus,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,655
-GCA_963574975.1,2946517,Pithecia mittermeieri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,769
-GCF_001458135.2,9994,Marmota marmota marmota,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,704
-GCA_026230045.1,124745,Corynorhinus townsendii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,561
-GCA_019844195.1,996586,Rhabdomys dilectus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,643
-GCA_963573475.1,465719,Trachypithecus poliocephalus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,798
-GCA_021464545.1,867831,Hipposideros pendleburyi,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,NA,622
-GCA_040207635.1,2983910,Thomomys bottae limpiae,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Geomyidae,Thomomys bottae limpiae,TRUE,526
-GCA_004024825.1,54133,Pygathrix nemaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,881
-GCF_900497805.2,29139,Vombatus ursinus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Vombatidae,NA,NA,1016
-GCF_003265705.1,34884,Callorhinus ursinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,Callorhinus ursinus,TRUE,765
-GCA_028885655.3,9601,Pongo abelii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,865
-GCF_019320065.1,1574408,Cervus canadensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,717
-GCA_002007465.1,424585,Ailurus styani,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ailuridae,NA,NA,672
-GCA_004027375.1,326083,Macroglossus sobrinus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,554
-GCF_029281585.2,9595,Gorilla gorilla gorilla,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,864
-GCF_000325575.1,9402,Pteropus alecto,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,575
-GCA_964094495.2,109479,Myotis mystacinus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,586
-GCA_921997135.2,10096,Mus spretus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Mus spretus,TRUE,710
-GCA_018403415.1,37030,Prionailurus iriomotensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,697
-GCA_006408675.1,66434,Madoqua kirkii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,748
-GCA_963575205.1,2905217,Alouatta discolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,768
-GCF_903992535.2,1047088,Arvicola amphibius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Arvicola amphibius,TRUE,665
-GCA_016801355.1,61394,Caracal caracal,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,678
-GCA_902168415.1,246392,Peromyscus melanophrys,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,695
-GCA_963455305.1,61862,Plecotus auritus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,608
-GCA_963573705.1,122225,Eulemur sanfordi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,Eulemur sanfordi,TRUE,636
-GCA_963573805.1,164651,Trachypithecus pileatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,793
-GCF_018167655.1,111838,Microtus oregoni,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,781
-GCA_040207255.1,93167,Marmota vancouverensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,713
-GCA_043880595.1,9414,Megaderma spasma,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Megadermatidae,NA,NA,596
-GCA_963573905.1,78452,Presbytis comata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,795
-GCA_003258685.1,1328070,Prolemur simus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,654
-GCA_004026765.1,148065,Micronycteris hirsuta,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,666
-GCA_963575295.1,9502,Alouatta caraya,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,772
-GCF_002099425.1,38626,Phascolarctos cinereus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Phascolarctidae,NA,NA,933
-GCF_009834535.1,419612,Camelus ferus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,595
-GCF_922984935.1,9662,Meles meles,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,Meles meles,TRUE,751
-GCF_021234165.1,1884717,Pteronotus mesoamericanus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Mormoopidae,NA,NA,607
-GCF_000951035.1,336983,Colobus angolensis palliatus,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,777
-GCA_963574405.1,630277,Tarsius lariang,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,Tarsius lariang,TRUE,819
-GCA_947044825.1,248495,Pusa hispida saimensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,679
-GCA_004027735.1,40233,Carollia perspicillata,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,770
-GCA_044665705.1,47230,Microtus arvalis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,573
-GCA_009660055.1,441215,Ursus thibetanus thibetanus,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,688
-GCA_013496395.1,439328,Giraffa tippelskirchi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Giraffidae,NA,NA,691
-GCF_000956105.1,379532,Propithecus coquereli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,616
-GCA_013239625.1,273908,Lama guanicoe cacsilensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,602
-GCA_036346955.1,73863,Dipus sagitta,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,NA,795
-GCA_963574535.1,210166,Cheracebus lugens,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,766
-GCA_014182915.2,9904,Bos gaurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,753
-GCA_004365215.1,108852,Cuniculus paca,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cuniculidae,NA,NA,926
-GCA_023548195.1,881300,Bettongia penicillata ogilbyi,SUBSPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Potoroidae,NA,NA,978
-GCA_963573505.1,2946522,Saimiri macrodon,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,749
-GCA_028533335.1,68728,Chrysocyon brachyurus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,679
-GCA_001685095.1,329620,Ellobius talpinus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Ellobius talpinus,TRUE,668
-GCA_965120235.1,182682,Desmana moschata,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,590
-GCF_028878055.3,9590,Symphalangus syndactylus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,823
-GCA_024500485.1,561074,Vulpes ferrilata,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,686
-GCA_038501445.1,1088129,Rusa alfredi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,715
-GCA_036768555.1,1884721,Pteronotus parnellii mexicanus,SUBSPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Mormoopidae,NA,NA,530
-GCA_963574925.1,147649,Allochrocebus preussi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,797
-GCF_949987515.2,9728,Delphinus delphis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,679
-GCF_032452875.1,9906,Bos javanicus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,751
-GCA_006410655.1,9962,Kobus ellipsiprymnus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,770
-GCA_003182615.2,72544,Capra sibirica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,757
-GCA_963574625.1,2488670,Plecturocebus grovesi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,768
-GCF_037993035.1,9541,Macaca fascicularis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,820
-GCF_025265405.1,48708,Mesoplodon densirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,680
-GCA_963575015.1,47178,Eulemur fulvus collaris,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,629
-GCA_003118495.1,9543,Macaca fuscata fuscata,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,837
-GCF_014176215.1,9407,Rousettus aegyptiacus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,549
-GCA_963575145.1,9465,Galago senegalensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,Galago senegalensis,TRUE,731
-GCF_016881025.1,43179,Ictidomys tridecemlineatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,677
-GCA_963573515.1,52231,Callithrix geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,745
-GCA_963574545.1,666519,Mico humilis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,784
-GCA_040869175.1,37190,Arctocephalus gazella,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,701
-GCA_964304585.1,9659,Martes foina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,690
-GCF_001604975.1,2715852,Cebus imitator,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,759
-GCA_028646595.1,65615,Phalanger gymnotis,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Phalangeridae,NA,NA,1046
-GCA_946052875.1,1705790,Bos gaurus x Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,747
-GCA_008750995.1,143354,Microcebus griseorufus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,837
-GCF_030254825.1,10047,Meriones unguiculatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,742
-GCA_963573425.1,535896,Cacajao ayresi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,761
-GCA_008086735.1,9460,Cheirogaleus medius,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,623
-GCA_043728145.1,430492,Rhinolophus trifoliatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,618
-GCA_028533245.1,9634,Helarctos malayanus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,719
-GCA_963574265.1,164648,Piliocolobus badius,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCA_963574575.1,89672,Galagoides demidoff,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,Galagoides demidoff,TRUE,734
-GCA_004027875.1,51342,Aplodontia rufa,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Aplodontiidae,NA,NA,861
-GCA_036562045.1,89399,Rhinolophus sinicus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,594
-GCF_015852505.1,9261,Tachyglossus aculeatus,SPECIES,Metazoa,Chordata,Mammalia,Monotremata,Tachyglossidae,Tachyglossus aculeatus,TRUE,574
-GCF_041296265.1,9796,Equus caballus,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,NA,737
-GCA_034233915.1,141656,Rucervus eldii siamensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,704
-GCA_963573525.1,1313323,Avahi peyrierasi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,Avahi peyrierasi,TRUE,641
-GCA_028658325.1,173936,Potorous gilbertii,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Potoroidae,NA,NA,1108
-GCA_003227395.1,79784,Tursiops aduncus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,700
-GCF_002288905.1,391180,Enhydra lutris kenyoni,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,701
-GCF_950005125.1,269649,Chionomys nivalis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Chionomys nivalis,TRUE,670
-GCA_014189135.1,310711,Dicerorhinus sumatrensis harrissoni,SUBSPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,NA,699
-GCA_038363225.1,51014,Artibeus intermedius,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,583
-GCA_029410595.1,74864,Martes flavigula,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,705
-GCA_030463245.1,9629,Vulpes corsac,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,679
-GCF_014898765.1,1608482,Puma yagouaroundi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,699
-GCA_028537955.1,100895,Microtus californicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Microtus californicus,TRUE,644
-GCF_019393635.1,33562,Dromiciops gliroides,SPECIES,Metazoa,Chordata,Mammalia,Microbiotheria,Microbiotheriidae,NA,NA,945
-GCA_963574435.1,47177,Cheirogaleus major,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,653
-GCA_006408695.1,9897,Aepyceros melampus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,733
-GCF_039906515.1,82174,Pseudorca crassidens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,679
-GCF_011800145.1,9715,Mirounga leonina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,694
-GCA_949820135.1,9988,Sylvilagus floridanus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,749
-GCA_963574725.1,9572,Colobus polykomos,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,795
-GCA_963573755.1,2487712,Cheracebus lucifer,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,766
-GCF_028583685.1,3040969,Petaurus breviceps papuanus,SUBSPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Petauridae,NA,NA,993
-GCF_011764305.1,9669,Mustela putorius furo,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,724
-GCA_964270355.1,9852,Alces alces,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,721
-GCA_963574485.1,122220,Hapalemur griseus alaotrensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,Hapalemur griseus alaotrensis,TRUE,622
-GCA_043748645.1,258863,Mops condylurus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,NA,628
-GCF_019186645.2,9423,Phyllostomus hastatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,611
-GCF_014108235.1,51298,Myotis myotis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,571
-GCF_011762505.1,61156,Arvicanthis niloticus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,709
-GCA_963924515.1,59485,Vespertilio murinus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Vespertilio murinus,TRUE,540
-GCF_903995435.1,60746,Acomys russatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,661
-GCF_949786415.1,42410,Peromyscus eremicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,741
-GCA_023807365.1,54601,Macaca silenus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,792
-GCA_963574215.1,43778,Saguinus geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,797
-GCA_963573945.1,198115,Alouatta macconnelli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,768
-GCA_963575035.1,122246,Avahi laniger,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,652
-GCF_020975775.1,9643,Ursus americanus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,676
-GCA_029532125.1,63225,Lepus townsendii,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,754
-GCF_019054845.1,105255,Dipodomys spectabilis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,787
-GCF_014898055.3,50954,Talpa occidentalis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,591
-GCA_028551445.1,36231,Miopithecus talapoin,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,838
-GCA_963919705.1,2162900,Alexandromys oeconomus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Alexandromys oeconomus,TRUE,637
-GCA_963422785.1,77149,Mustela eversmannii,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,714
-GCA_028646485.1,94188,Cryptoprocta ferox,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Eupleridae,NA,NA,689
-GCA_963575045.1,36228,Cercopithecus nictitans,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,794
-GCA_028533205.1,65632,Lagorchestes hirsutus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Macropodidae,NA,NA,983
-GCA_005280165.1,93163,Marmota himalayana,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,688
-GCA_044231825.1,59515,Addax nasomaculatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,794
-GCA_023338255.1,9770,Balaenoptera physalus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,681
-GCF_012393455.1,9711,Halichoerus grypus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,677
-GCA_963573595.1,1137049,Cercopithecus roloway,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,791
-GCA_033318265.1,2804059,Phyllotis vaccarum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,700
-GCA_015472975.1,9408,Rousettus leschenaultii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,561
-GCA_016801295.1,1496684,Manis crassicaudata,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,624
-GCF_022355385.1,77151,Mustela nigripes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,702
-GCF_004126475.2,89673,Phyllostomus discolor,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,611
-GCA_963573665.1,1208734,Semnopithecus hypoleucos,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,789
-GCA_023783555.1,9509,Ateles geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,766
-GCA_963455335.1,29065,Martes martes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,699
-GCA_963573855.1,78584,Lepilemur septentrionalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,Lepilemur septentrionalis,TRUE,634
-GCA_028646465.1,9809,Rhinoceros unicornis,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,NA,767
-GCF_011762595.1,9739,Tursiops truncatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,672
-GCA_008782695.1,9888,Muntiacus muntjak,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,722
-GCF_012274545.1,885580,Fukomys damarensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Bathyergidae,NA,NA,668
-GCA_000152225.2,9813,Procavia capensis,SPECIES,Metazoa,Chordata,Mammalia,Hyracoidea,Procaviidae,NA,NA,945
-GCA_043880285.1,249021,Doryrhina cyclops,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,NA,664
-GCA_964341445.1,52113,Mesoplodon mirus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,754
-GCA_004024925.1,71119,Scalopus aquaticus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,586
-GCA_040869305.1,1385376,Salpingotus crassicauda,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,NA,698
-GCA_023783095.1,9551,Macaca assamensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,789
-GCA_031878705.1,9802,Tapirus indicus,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Tapiridae,NA,NA,708
-GCA_006408755.1,69308,Eudorcas thomsonii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,808
-GCA_008692635.1,9678,Crocuta crocuta,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Hyaenidae,NA,NA,680
-GCA_963575275.1,1812038,Plecturocebus miltoni,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,768
-GCF_000955945.1,9531,Cercocebus atys,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,808
-GCA_023159085.1,2340998,Spilogale interrupta,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mephitidae,NA,NA,682
-GCF_018350175.1,9685,Felis catus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,698
-GCF_002007445.2,9646,Ailuropoda melanoleuca,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,695
-GCF_041146395.1,859984,Eulemur rufifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,Eulemur rufifrons,TRUE,652
-GCF_022376915.1,68408,Moschus berezovskii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Moschidae,Moschus berezovskii,TRUE,759
-GCA_034620425.1,9614,Canis latrans,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,677
-GCA_963574335.1,9587,Hylobates klossii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,779
-GCF_033115175.1,9983,Lepus europaeus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,784
-GCF_001890085.2,186990,Hipposideros armiger,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,Hipposideros armiger,TRUE,576
-GCA_003697995.1,2282171,Taxidea taxus jeffersonii,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,694
-GCF_902686445.1,30640,Sciurus carolinensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,804
-GCA_963575215.1,272115,Presbytis melalophos mitrata,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,793
-GCA_000978805.1,33556,Balaenoptera bonaerensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,660
-GCA_964374135.1,83653,Grampus griseus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,683
-GCF_028885655.2,9601,Pongo abelii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,865
-GCA_963573445.1,100488,Miopithecus ogouensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,796
-GCF_024711535.1,94247,Dipodomys merriami,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,882
-GCF_017311325.1,29073,Ursus maritimus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,678
-GCA_002564285.1,61882,Tympanoctomys barrerae,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Octodontidae,NA,NA,793
-GCA_004027455.1,10149,Hydrochoerus hydrochaeris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Hydrochaeridae,NA,NA,788
-GCF_011100685.1,9615,Canis lupus familiaris,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,707
-GCA_963573605.1,9507,Ateles belzebuth,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,758
-GCA_043748575.1,3030661,Rhinolophus perniger lanosus,SUBSPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,614
-GCF_000003025.6,9823,Sus scrofa,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,NA,710
-GCA_038363175.2,27634,Artibeus lituratus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,583
-GCA_964304595.1,10034,Cricetus cricetus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Cricetus cricetus,TRUE,720
-GCF_003676395.1,3371155,Sagmatias obliquidens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,668
-GCA_000465285.1,77214,Eidolon helvum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,547
-GCF_020740605.2,9447,Lemur catta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,622
-GCA_902168325.1,162314,Peromyscus nudipes,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,705
-GCA_043880545.1,173903,Rhinopoma microphyllum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinopomatidae,NA,NA,691
-GCA_013239585.1,273914,Lama glama chaku,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,596
-GCA_935064755.1,69297,Tragelaphus eurycerus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,764
-GCA_963574365.1,2946512,Alouatta juara,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,764
-GCA_021653895.1,10112,Mastomys natalensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Mastomys natalensis,TRUE,675
-GCA_006410735.1,59544,Raphicerus campestris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,686
-GCF_023065955.2,9644,Ursus arctos,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,681
-GCA_963574345.1,9488,Saguinus mystax,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,789
-GCA_004027475.1,27642,Anoura caudifer,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,Anoura caudifer,TRUE,640
-GCF_004028035.1,34886,Eumetopias jubatus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,691
-GCA_023851605.1,48850,Tamandua tetradactyla,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Myrmecophagidae,NA,NA,915
-GCF_947179515.1,10129,Apodemus sylvaticus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Apodemus sylvaticus,TRUE,766
-GCA_017591445.1,2740528,Giraffa camelopardalis rothschildi,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Giraffidae,NA,NA,692
-GCA_963574895.1,34829,Eulemur rubriventer,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,630
-GCF_015252025.1,60711,Chlorocebus sabaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,835
-GCA_026826555.1,183749,Tolypeutes matacus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Chlamyphoridae,Tolypeutes matacus,TRUE,1039
-GCA_963574415.1,981131,Tarsius wallacei,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,NA,NA,821
-GCA_004027955.1,340076,Chaetophractus vellerosus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Chlamyphoridae,NA,NA,1509
-GCA_963919715.1,523745,Microtus obscurus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,659
-GCA_963574455.1,37588,Saguinus bicolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,796
-GCF_030028045.1,575201,Hippopotamus amphibius kiboko,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Hippopotamidae,Hippopotamus amphibius kiboko,TRUE,703
-GCF_033118175.1,30532,Dama dama,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,764
-GCA_023764705.1,1194336,Rhinopithecus strykeri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,814
-GCA_030846915.1,3371016,Cnephaeus nilssonii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Eptesicus nilssonii,TRUE,577
-GCF_009828535.3,81572,Hylobates moloch,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,796
-GCA_040893245.2,62621,Lepus timidus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,755
-GCF_007827085.1,564181,Peromyscus californicus insignis,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,710
-GCA_037176705.1,1552295,Molossus alvarezi,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,NA,681
-GCF_023159225.1,214514,Perognathus longimembris pacificus,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,577
-GCA_963575255.1,867332,Plecturocebus caligatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,769
-GCA_000978405.1,9923,Capra aegagrus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,738
-GCA_963574235.1,1347729,Alouatta seniculus puruensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,766
-GCF_028021215.1,9764,Eschrichtius robustus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Eschrichtiidae,NA,NA,699
-GCA_964212035.1,109481,Myotis nattereri,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,589
-GCF_030014295.1,9785,Loxodonta africana,SPECIES,Metazoa,Chordata,Mammalia,Proboscidea,Elephantidae,NA,NA,952
-GCA_963575075.1,83281,Propithecus diadema,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,654
-GCA_040207285.2,537920,Clethrionomys rutilus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,677
-GCF_003327715.1,9696,Puma concolor,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,676
-GCA_004023965.1,30551,Spilogale gracilis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mephitidae,NA,NA,706
-GCA_964270905.1,3371109,Leucopleurus acutus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,688
-GCA_028533765.1,196297,Pteropus rufus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,611
-GCA_004027715.1,230833,Plecturocebus donacophilus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,830
-GCA_030556225.1,10044,Phodopus sungorus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Phodopus sungorus,TRUE,637
-GCA_963575235.1,2946520,Plecturocebus dubius,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,766
-GCA_963575005.1,78454,Saguinus labiatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,797
-GCA_907164505.1,83762,Acomys kempi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,623
-GCA_003704135.2,369710,Peromyscus polionotus subgriseus,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,686
-GCA_963575265.1,9489,Leontocebus nigricollis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,812
-GCF_020826845.1,77932,Diceros bicornis minor,SUBSPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,NA,805
-GCA_004025025.1,9801,Tapirus terrestris,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Tapiridae,NA,NA,730
-GCA_963693515.1,59473,Pipistrellus nathusii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Pipistrellus nathusii,TRUE,518
-GCF_963924675.1,9742,Phocoena phocoena,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Phocoenidae,NA,NA,679
-GCA_963574355.1,300163,Loris lydekkerianus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,NA,756
-GCA_020311275.1,204263,Eira barbara,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,706
-GCA_963573955.1,30596,Cacajao calvus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,762
-GCA_963574225.1,9519,Lagothrix lagotricha,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,755
-GCF_000164805.1,1868482,Carlito syrichta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,Carlito syrichta,TRUE,975
-GCF_014108245.1,59472,Pipistrellus kuhlii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Pipistrellus kuhlii,TRUE,513
-GCA_023783435.1,30609,Galago moholi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,Galago moholi,TRUE,736
-GCA_004026885.1,3371112,Lyroderma lyra,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Megadermatidae,NA,NA,735
-GCA_963575105.1,9493,Cebuella pygmaea,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,781
-GCA_963573355.1,867383,Trachypithecus hatinhensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,799
-GCF_000296735.1,185453,Chrysochloris asiatica,SPECIES,Metazoa,Chordata,Mammalia,others,Chrysochloridae,NA,NA,970
-GCA_004027295.1,29091,Dolichotis patagonum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,Dolichotis patagonum,TRUE,919
-GCA_963574085.1,693712,Pygathrix cinerea,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCA_023783515.1,9534,Chlorocebus aethiops,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,804
-GCA_963574935.1,118643,Ateles chamek,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,757
-GCF_000334495.1,246437,Tupaia chinensis,SPECIES,Metazoa,Chordata,Mammalia,Scandentia,Tupaiidae,NA,NA,774
-GCA_007760645.1,103600,Sousa chinensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,660
-GCF_006229205.1,37032,Suricata suricatta,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Herpestidae,NA,NA,687
-GCF_000951045.1,9568,Mandrillus leucophaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,785
-GCA_963574815.1,9536,Cercopithecus hamlyni,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,789
-GCA_004363455.1,302098,Eubalaena japonica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenidae,NA,NA,733
-GCA_004027595.1,108858,Dinomys branickii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dinomyidae,Dinomys branickii,TRUE,747
-GCA_029281585.3,9595,Gorilla gorilla gorilla,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,864
-GCA_963574395.1,57374,Leontopithecus chrysomelas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,793
-GCA_036589455.2,9508,Ateles fusciceps,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,763
-GCA_902168425.1,97206,Peromyscus attwateri,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,716
-GCA_028565675.1,46219,Sorex palustris,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,NA,610
-GCA_009823505.1,53275,Rhizomys pruinosus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Spalacidae,Rhizomys pruinosus,TRUE,997
-GCA_963575065.1,100487,Cercopithecus petaurista,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,793
-GCA_965153135.1,100937,Papio papio,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,834
-GCA_011762505.3,61156,Arvicanthis niloticus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,709
-GCF_027580195.1,72004,Bos mutus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,729
-GCA_004027835.1,30589,Alouatta palliata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,838
-GCA_963573935.1,261739,Arctocebus calabarensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,Arctocebus calabarensis,TRUE,779
-GCA_963573985.1,9510,Ateles paniscus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,759
-GCA_020854095.1,9279,Dasyurus viverrinus,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,NA,888
-GCF_027887165.1,13616,Monodelphis domestica,SPECIES,Metazoa,Chordata,Mammalia,Didelphimorphia,Didelphidae,NA,NA,1005
-GCA_035773235.1,146134,Eospalax fontanierii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Spalacidae,Eospalax fontanierii,TRUE,745
-GCA_963573885.1,1812042,Plecturocebus brunneus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,770
-GCA_963879515.1,9902,Bison bonasus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,757
-GCA_008750955.1,236274,Microcebus mittermeieri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,888
-GCF_902635505.1,9305,Sarcophilus harrisii,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,NA,890
-GCA_006408585.1,59523,Antidorcas marsupialis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,784
-GCF_902655055.1,9657,Lutra lutra,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,698
-GCA_028533065.1,148073,Trachops cirrhosus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,635
-GCF_022837055.1,61388,Prionailurus viverrinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,703
-GCF_011100635.1,9337,Trichosurus vulpecula,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Phalangeridae,NA,NA,973
-GCA_963574855.1,90383,Macaca maura,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,802
-GCA_963574255.1,1985288,Cebus unicolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,769
-GCF_029215605.1,9716,Mirounga angustirostris,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,683
-GCF_002776525.5,591936,Piliocolobus tephrosceles,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,828
-GCA_028583105.1,9316,Macropus fuliginosus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Macropodidae,NA,NA,1060
-GCA_004026855.1,48086,Lepus americanus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,870
-GCF_000349705.1,9713,Leptonychotes weddellii,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,653
-GCA_020740815.1,34861,Sciurus niger,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,859
-GCA_963574195.1,70928,Saimiri oerstedii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,751
-GCA_963573745.1,9588,Hylobates muelleri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,779
-GCA_949987585.1,246814,Pipistrellus pygmaeus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,524
-GCA_006410535.1,69311,Litocranius walleri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,795
-GCF_000299155.1,28737,Elephantulus edwardii,SPECIES,Metazoa,Chordata,Mammalia,Macroscelidea,Macroscelididae,NA,NA,967
-GCA_963574735.1,1079039,Saguinus inustus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,797
-GCA_001685075.1,3370998,Bramus lutescens,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,670
-GCF_010015895.1,76717,Lontra canadensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,694
-GCA_037038555.1,249017,Rhynchonycteris naso,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,NA,645
-GCA_028555095.1,85952,Dicrostonyx torquatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Dicrostonyx torquatus,TRUE,616
-GCA_040955705.1,9622,Lycaon pictus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,680
-GCA_041834305.1,9773,Megaptera novaeangliae,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,713
-GCA_001262655.1,30602,Eulemur macaco,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,624
-GCA_027943515.1,73109,Tokudaia osimensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,688
-GCA_041430695.1,126318,Sorex ornatus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,NA,772
-GCA_036010255.1,203696,Myotis pilosus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,577
-GCA_003798545.1,57737,Axis porcinus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,758
-GCF_003426925.1,9999,Urocitellus parryii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,670
-GCA_003182575.1,59542,Pseudois nayaur,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,728
-GCF_008692025.1,42100,Phocoena sinus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Phocoenidae,NA,NA,673
-GCF_021234435.1,9417,Artibeus jamaicensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,613
-GCA_963574745.1,37295,Cebus olivaceus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,767
-GCF_043159975.1,9545,Macaca nemestrina,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,828
-GCA_006942125.1,82127,Hippotragus niger niger,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,725
-GCA_004024805.1,234690,Xerus inauris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,748
-GCA_015711505.1,365149,Sylvilagus bachmani,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,764
-GCF_910594005.1,9860,Cervus elaphus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,737
-GCA_019924945.1,61376,Felis chaus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,699
-GCF_021613505.1,89248,Equus quagga,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,NA,730
-GCA_046862485.1,57378,Callithrix penicillata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,744
-GCA_003265705.2,34884,Callorhinus ursinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,692
-GCF_014824575.3,192404,Sturnira hondurensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,613
-GCA_963574505.1,292213,Aotus griseimembra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,758
-GCA_047676605.1,76720,Pekania pennanti,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,700
-GCA_004024705.2,68415,Moschus moschiferus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Moschidae,NA,NA,787
-GCA_025584935.1,27596,Bubalus depressicornis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,737
-GCA_963573555.1,1529884,Ateles marginatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,776
-GCA_032206105.1,1836949,Manis culionensis,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,488
-GCA_963574615.1,304410,Cercopithecus campbelli lowei,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,798
-GCA_023783235.1,75566,Lophocebus aterrimus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,818
-GCF_028885625.2,9600,Pongo pygmaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,866
-GCA_963573625.1,40843,Macaca tonkeana,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCA_900661375.1,191816,Lynx pardinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,687
-GCA_043727835.1,188568,Aselliscus stoliczkanus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,Aselliscus stoliczkanus,TRUE,640
-GCF_907164565.1,48139,Psammomys obesus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,678
-GCA_027563665.1,9440,Antrozous pallidus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,608
-GCA_021188215.1,9540,Macaca arctoides,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,799
-GCF_900094665.2,10089,Mus caroli,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Mus caroli,TRUE,665
-GCF_003676075.3,93162,Marmota flaviventris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,731
-GCA_047372625.1,593543,Hoolock leuconedys,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,784
-GCA_949752795.1,48744,Hyperoodon ampullatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,699
-GCA_963574185.1,66063,Trachypithecus johnii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,796
-GCA_963574885.1,78866,Lepilemur ruficaudatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,NA,NA,632
-GCA_963574065.1,75569,Cercocebus chrysogaster,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCA_023781915.1,9557,Papio hamadryas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,832
-GCA_004024965.2,9849,Tragulus javanicus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Tragulidae,Tragulus javanicus,TRUE,703
-GCF_032405125.1,34865,Capricornis sumatraensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,740
-GCF_000276665.1,34839,Chinchilla lanigera,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Chinchillidae,Chinchilla lanigera,TRUE,674
-GCA_028533395.1,77223,Rousettus madagascariensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,681
-GCA_004363605.1,34827,Indri indri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,781
-GCF_000001405.40,9606,Homo sapiens,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,Homo sapiens,TRUE,879
-GCA_020392405.1,88450,Microtus montanus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,610
-GCA_004024585.1,71117,Paradoxurus hermaphroditus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Viverridae,NA,NA,727
-GCA_028627215.1,9317,Macropus giganteus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Macropodidae,NA,NA,1030
-GCA_046562895.1,9777,Trichechus inunguis,SPECIES,Metazoa,Chordata,Mammalia,Sirenia,Trichechidae,NA,NA,911
-GCA_902729485.2,10105,Mus minutoides,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,700
-GCA_043728065.1,59477,Rhinolophus affinis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,625
-GCF_949774975.1,27610,Lagenorhynchus albirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,674
-GCA_028646575.1,656515,Pseudocheirus occidentalis,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Pseudocheiridae,NA,NA,1042
-GCA_006410775.1,9947,Tragelaphus imberbis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,817
-GCF_009873245.2,9771,Balaenoptera musculus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,672
-GCF_000001635.27,10090,Mus musculus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Mus musculus,TRUE,737
-GCA_044885105.1,105295,Pipistrellus abramus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,503
-GCA_004027555.1,208972,Craseonycteris thonglongyai,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Craseonycteridae,NA,NA,626
-GCA_028551375.1,9638,Tremarctos ornatus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,682
-GCA_963574145.1,30590,Alouatta belzebul,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,Alouatta belzebul,TRUE,768
-GCF_000243295.1,127582,Trichechus manatus latirostris,SUBSPECIES,Metazoa,Chordata,Mammalia,Sirenia,Trichechidae,NA,NA,807
-GCA_032200785.1,73815,Phataginus tetradactyla,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,664
-GCA_006408545.1,59517,Alcelaphus buselaphus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,273
-GCF_019923935.1,89462,Bubalus bubalis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,729
-GCA_030035585.1,29137,Dugong dugon,SPECIES,Metazoa,Chordata,Mammalia,Sirenia,Dugongidae,NA,NA,890
-GCA_022376925.1,1088131,Tragulus kanchil,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Tragulidae,NA,NA,779
-GCA_011762595.2,9739,Tursiops truncatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,672
-GCA_964339955.1,412090,Pipistrellus hanaki,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,521
-GCA_006408505.1,9929,Damaliscus lunatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,803
-GCA_029224305.1,27604,Caperea marginata,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Neobalaenidae,NA,NA,663
-GCA_963574465.1,859983,Eulemur rufus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,Eulemur rufus,TRUE,635
-GCA_964194135.1,9375,Talpa europaea,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,579
-GCA_028533215.1,1303000,Babyrousa celebensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,NA,739
-GCF_016699345.2,39432,Saimiri boliviensis boliviensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,751
-GCF_002837175.3,9755,Physeter macrocephalus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Physeteridae,NA,NA,688
-GCA_028627265.1,36225,Cercopithecus mitis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,888
-GCA_963573395.1,2946521,Saimiri cassiquiarensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,747
-GCA_004363435.1,48752,Platanista minor,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Platanistidae,NA,NA,733
-GCA_963574685.1,36227,Cercopithecus neglectus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,796
-GCA_004026665.1,1453894,Murina feae,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Murina aurata feae,TRUE,661
-GCA_963574155.1,222416,Trachypithecus auratus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,797
-GCA_027257055.1,9477,Cephalopachus bancanus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,NA,NA,839
-GCA_963574295.1,1208733,Semnopithecus priam,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,790
-GCF_000164845.4,30538,Vicugna pacos,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,601
-GCA_006410935.1,59556,Redunca redunca,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,760
-GCA_023783085.1,9561,Mandrillus sphinx,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,797
-GCA_963573585.1,465718,Trachypithecus laotum,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,800
-GCA_001262665.1,87288,Eulemur flavifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,619
-GCA_028571685.1,77598,Heterohyrax brucei,SPECIES,Metazoa,Chordata,Mammalia,Hyracoidea,Procaviidae,Heterohyrax brucei,TRUE,967
-GCA_963573435.1,1215604,Eulemur albifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,Eulemur albifrons,TRUE,637
-GCA_036365155.1,2800508,Meriones psammophilus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,696
-GCA_963573695.1,2946514,Pithecia albicans,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,769
-GCA_004363535.1,34846,Dasyprocta punctata,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dasyproctidae,NA,NA,861
-GCF_007565055.1,61622,Rhinopithecus roxellana,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,838
-GCA_004027655.1,51346,Graphiurus murinus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Gliridae,NA,NA,779
-GCA_029593785.1,48852,Cabassous unicinctus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Chlamyphoridae,Cabassous unicinctus,TRUE,1745
-GCA_037038515.1,10058,Microtus pennsylvanicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,656
-GCA_010120015.1,186474,Rhombomys opimus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,650
-GCA_963383645.1,39082,Muscardinus avellanarius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Gliridae,Muscardinus avellanarius,TRUE,698
-GCA_963573545.1,164650,Trachypithecus geei,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,795
-GCF_005190385.1,40151,Monodon monoceros,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Monodontidae,NA,NA,674
-GCF_004348235.1,9720,Phoca vitulina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,677
-GCA_963575285.1,9487,Leontocebus fuscicollis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,Leontocebus fuscicollis,TRUE,803
-GCA_028975605.1,9719,Pusa sibirica,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,656
-GCF_016432865.1,38775,Antechinus flavipes,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,NA,910
-GCA_004364475.1,9760,Ziphius cavirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,829
-GCA_017311185.1,2793304,Proteles cristata cristata,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Hyaenidae,NA,NA,688
-GCA_028534055.1,34828,Eulemur mongoz,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,712
-GCA_963574115.1,36223,Cercopithecus ascanius,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,787
-GCA_028534135.1,29067,Potos flavus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Procyonidae,NA,NA,712
-GCF_003160815.1,9627,Vulpes vulpes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,685
-GCF_000147115.1,59463,Myotis lucifugus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Myotis lucifugus,TRUE,575
-GCA_964194105.1,9997,Spermophilus citellus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,793
-GCA_916098195.1,129801,Ateles hybridus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,761
-GCA_963574275.1,244255,Macaca siberu,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCA_002406435.1,99837,Spermophilus dauricus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,825
-GCA_907164525.1,248799,Lophiomys imhausi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,Lophiomys imhausi,TRUE,761
-GCF_011100555.1,9483,Callithrix jacchus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,807
-GCA_047301775.1,42415,Sigmodon hispidus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,729
-GCA_963574325.1,100224,Allochrocebus lhoesti,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,795
-GCF_027409185.1,110931,Cynocephalus volans,SPECIES,Metazoa,Chordata,Mammalia,Dermoptera,Cynocephalidae,Cynocephalus volans,TRUE,770
-GCA_043882965.1,3079464,Reithrodontomys megalotis longicaudus,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Reithrodontomys megalotis longicaudus,TRUE,959
-GCA_951849835.1,9858,Capreolus capreolus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,770
-GCA_011751065.4,257879,Lasiurus cinereus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,608
-GCF_009829155.1,36723,Mustela erminea,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,700
-GCF_029834395.1,62283,Sorex fumeus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,NA,760
-GCA_031835075.1,9490,Saguinus oedipus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,857
-GCA_028533085.1,9455,Varecia variegata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,Varecia variegata,TRUE,703
-GCA_021461705.1,183661,Cryptotis parvus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,Cryptotis parvus,TRUE,614
-GCA_012922965.1,48560,Capreolus pygargus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,730
-GCF_003339765.1,9544,Macaca mulatta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,819
-GCF_024139225.1,109475,Suncus etruscus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,NA,691
-GCA_046563475.1,1088058,Cervus albirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,754
-GCA_028646385.1,46167,Steno bredanensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,670
-GCA_004027635.1,876679,Crocidura indochinensis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,NA,868
-GCA_963573415.1,1812037,Plecturocebus cinerascens,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,768
-GCF_026419965.1,27615,Kogia breviceps,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Physeteridae,NA,NA,674
-GCA_963574695.1,989338,Propithecus perrieri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,654
-GCA_003508835.1,58065,Eonycteris spelaea,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,573
-GCA_031876335.1,175524,Hipposideros larvatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,NA,629
-GCF_024542745.1,257877,Macaca thibetana thibetana,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,804
-GCA_004026805.1,258930,Lasiurus borealis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,826
-GCA_963924665.1,13151,Micromys minutus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,673
-GCA_014849445.1,36226,Cercopithecus mona,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,806
-GCA_964023405.1,39030,Apodemus agrarius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,733
-GCA_963574075.1,54181,Trachypithecus obscurus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,798
-GCA_963574875.1,78583,Lepilemur dorsalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,NA,NA,631
-GCA_020226075.1,9883,Hydropotes inermis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,715
-GCA_004026965.1,10183,Petromus typicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Petromuridae,NA,NA,668
-GCA_021498475.1,30586,Saguinus midas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,812
-GCA_047496845.1,301146,Lepus yarkandensis,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,745
-GCA_963574385.1,2804203,Semnopithecus schistaceus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,789
-GCA_004024685.1,323379,Dipodomys stephensi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,635
-GCA_038630795.1,3085897,Myotis findleyi,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Myotis findleyi,TRUE,568
-GCA_963574015.1,66265,Saimiri ustus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,748
-GCA_042919465.1,446353,Scaptochirus moschatus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,593
-GCA_963573645.1,2946516,Pithecia hirsuta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,770
-GCA_047496155.1,30594,Brachyteles arachnoides,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,755
-GCA_028885625.3,9600,Pongo pygmaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,866
-GCA_905335845.1,315377,Sus cebifrons,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,NA,701
-GCA_963575175.1,3043112,Hapalemur meridionalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,621
-GCF_027595985.1,42254,Sorex araneus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,NA,684
-GCA_028627135.1,37702,Pseudochirops cupreus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Pseudocheiridae,NA,NA,1039
-GCA_043643345.1,30520,Bos frontalis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,728
-GCA_043290065.1,320637,Rhynchocyon petersi,SPECIES,Metazoa,Chordata,Mammalia,Macroscelidea,Macroscelididae,NA,NA,1418
-GCA_047496905.1,64680,Tamias sibiricus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,745
-GCA_011754075.1,48723,Pontoporia blainvillei,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Pontoporiidae,NA,NA,601
-GCF_018345385.1,494514,Vulpes lagopus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,676
-GCF_000283155.1,73337,Ceratotherium simum simum,SUBSPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,NA,699
-GCA_026018925.1,70687,Tupaia tana,SPECIES,Metazoa,Chordata,Mammalia,Scandentia,Tupaiidae,NA,NA,787
-GCF_000412655.1,109478,Myotis brandtii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,Myotis brandtii,TRUE,579
-GCA_006416875.1,9945,Tragelaphus oryx,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,812
-GCA_004027495.1,59527,Beatragus hunteri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,743
-GCA_004027205.1,10166,Ctenodactylus gundi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Ctenodactylidae,NA,NA,661
-GCA_963992745.1,227087,Bradypus torquatus,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Bradypodidae,NA,NA,883
-GCF_943737965.1,109678,Phodopus roborovskii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Phodopus roborovskii,TRUE,676
-GCA_030015415.1,9400,Cynopterus sphinx,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,Cynopterus sphinx,TRUE,541
-GCF_001698545.2,61621,Rhinopithecus bieti,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,809
-GCA_922984935.2,9662,Meles meles,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,751
-GCA_963574515.1,36229,Papio ursinus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,801
-GCA_963574765.1,36224,Cercopithecus diana,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,795
-GCA_963573565.1,9482,Mico argentatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,785
-GCF_028564815.1,27606,Eubalaena glacialis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenidae,NA,NA,699
-GCA_903992545.1,59474,Pipistrellus pipistrellus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,512
-GCA_963573495.1,867363,Callithrix kuhlii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,757
-GCA_963574705.1,1812036,Plecturocebus bernhardi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,769
-GCA_040938815.1,36722,Martes zibellina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,689
-GCA_963575115.1,60710,Chlorocebus pygerythrus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,798
-GCA_014926565.1,91880,Kobus leche leche,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,774
-GCA_028534165.1,187985,Coendou prehensilis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Erethizontidae,NA,NA,822
-GCA_902686455.2,55149,Sciurus vulgaris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,773
-GCA_004024625.1,9664,Mellivora capensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,855
-GCA_964271855.1,83528,Acomys minous,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,657
-GCA_041154305.1,10169,Thryonomys swinderianus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Thryonomyidae,NA,NA,611
-GCF_000317375.1,79684,Microtus ochrogaster,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,Microtus ochrogaster,TRUE,621
-GCA_963573785.1,342401,Lepilemur ankaranensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,NA,NA,633
-GCA_028644305.1,226860,Xerus rutilus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,786
-GCA_014824575.3,192404,Sturnira hondurensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,612
+GCA_000152225.2,9813,Procavia capensis,SPECIES,Metazoa,Chordata,Mammalia,Hyracoidea,Procaviidae,NA,TRUE,986
+GCA_000164785.2,9358,Choloepus hoffmanni,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Megalonychidae,NA,NA,970
+GCA_000181375.1,37347,Tupaia belangeri,SPECIES,Metazoa,Chordata,Mammalia,Scandentia,Tupaiidae,NA,NA,639
+GCA_000465285.1,77214,Eidolon helvum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,571
+GCA_000688575.1,37548,Cavia aperea,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,NA,TRUE,545
+GCA_000978405.1,9923,Capra aegagrus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,770
+GCA_000978805.1,33556,Balaenoptera bonaerensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,689
+GCA_001262655.1,30602,Eulemur macaco,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,651
+GCA_001262665.1,87288,Eulemur flavifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,646
+GCA_001675575.1,56216,Neotoma lepida,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,640
+GCA_001685075.1,3370998,Bramus lutescens,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,699
+GCA_001685095.1,329620,Ellobius talpinus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,698
+GCA_002007465.1,424585,Ailurus styani,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ailuridae,NA,TRUE,701
+GCA_002406435.1,99837,Spermophilus dauricus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,860
+GCA_002564285.1,61882,Tympanoctomys barrerae,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Octodontidae,NA,TRUE,827
+GCA_002564305.1,135583,Octomys mimax,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Octodontidae,NA,NA,642
+GCA_003118495.1,9543,Macaca fuscata fuscata,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,873
+GCA_003182575.1,59542,Pseudois nayaur,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,759
+GCA_003182615.2,72544,Capra sibirica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,790
+GCA_003227395.1,79784,Tursiops aduncus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,730
+GCA_003258685.1,1328070,Prolemur simus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,683
+GCA_003265705.2,34884,Callorhinus ursinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,722
+GCA_003336285.2,10103,Mus spicilegus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,723
+GCA_003508835.1,58065,Eonycteris spelaea,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,TRUE,599
+GCA_003697995.1,2282171,Taxidea taxus jeffersonii,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,723
+GCA_003704135.2,369710,Peromyscus polionotus subgriseus,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,716
+GCA_003798545.1,57737,Axis porcinus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,791
+GCA_003945745.1,9958,Oryx gazella,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,762
+GCA_004023785.1,210652,Mungos mungo,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Herpestidae,NA,NA,742
+GCA_004023845.1,210647,Helogale parvula,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Herpestidae,NA,NA,730
+GCA_004023965.1,30551,Spilogale gracilis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mephitidae,NA,TRUE,737
+GCA_004024585.1,71117,Paradoxurus hermaphroditus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Viverridae,NA,TRUE,758
+GCA_004024605.1,9672,Pteronura brasiliensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,771
+GCA_004024625.1,9664,Mellivora capensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,890
+GCA_004024645.1,47180,Mirza coquereli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,702
+GCA_004024685.1,323379,Dipodomys stephensi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,662
+GCA_004024705.2,68415,Moschus moschiferus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Moschidae,NA,TRUE,820
+GCA_004024745.2,51154,Catagonus wagneri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Tayassuidae,NA,TRUE,744
+GCA_004024765.1,160400,Zapus hudsonius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,TRUE,775
+GCA_004024805.1,3371099,Geosciurus inauris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,780
+GCA_004024825.1,54133,Pygathrix nemaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,918
+GCA_004024845.1,2683044,Tonatia bakeri,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,642
+GCA_004024885.1,9491,Saguinus imperator,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,998
+GCA_004024925.1,71119,Scalopus aquaticus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,TRUE,611
+GCA_004024945.1,182669,Uropsilus gracilis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,TRUE,635
+GCA_004024965.2,9849,Tragulus javanicus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Tragulidae,NA,TRUE,733
+GCA_004024985.1,34875,Saiga tatarica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,819
+GCA_004025025.1,9801,Tapirus terrestris,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Tapiridae,NA,TRUE,761
+GCA_004026545.1,118852,Mormoops blainvillei,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Mormoopidae,NA,TRUE,650
+GCA_004026585.1,94963,Noctilio leporinus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Noctilionidae,NA,NA,495
+GCA_004026605.1,10060,Ondatra zibethicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,770
+GCA_004026665.1,1453894,Murina feae,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,689
+GCA_004026705.1,2583312,Nesogale talazaci,SPECIES,Metazoa,Chordata,Mammalia,Afrosoricida,Tenrecidae,NA,NA,993
+GCA_004026745.1,71006,Myrmecophaga tridactyla,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Myrmecophagidae,NA,NA,1068
+GCA_004026765.1,148065,Micronycteris hirsuta,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,694
+GCA_004026805.1,258930,Lasiurus borealis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,862
+GCA_004026825.1,3349691,Nilgiritragus hylocrius,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,782
+GCA_004026855.1,48086,Lepus americanus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,907
+GCA_004026885.1,3371112,Lyroderma lyra,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Megadermatidae,NA,TRUE,765
+GCA_004026905.1,10137,Hystrix cristata,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Hystricidae,NA,NA,726
+GCA_004026965.1,10183,Petromus typicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Petromuridae,NA,TRUE,696
+GCA_004027025.1,10157,Myocastor coypus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Myocastoridae,NA,TRUE,823
+GCA_004027165.1,43321,Ctenomys sociabilis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Ctenomyidae,NA,TRUE,842
+GCA_004027185.1,41261,Glis glis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Gliridae,NA,TRUE,726
+GCA_004027205.1,10166,Ctenodactylus gundi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Ctenodactylidae,NA,TRUE,690
+GCA_004027295.1,29091,Dolichotis patagonum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,NA,TRUE,957
+GCA_004027375.1,326083,Macroglossus sobrinus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,TRUE,578
+GCA_004027455.1,10149,Hydrochoerus hydrochaeris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Hydrochaeridae,NA,TRUE,822
+GCA_004027475.1,27642,Anoura caudifer,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,668
+GCA_004027495.1,59527,Beatragus hunteri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,774
+GCA_004027555.1,208972,Craseonycteris thonglongyai,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Craseonycteridae,NA,TRUE,653
+GCA_004027575.1,10085,Cricetomys gambianus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Nesomyidae,NA,NA,705
+GCA_004027595.1,108858,Dinomys branickii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dinomyidae,NA,TRUE,779
+GCA_004027635.1,876679,Crocidura indochinensis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,904
+GCA_004027655.1,51346,Graphiurus murinus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Gliridae,NA,TRUE,812
+GCA_004027695.1,143287,Cavia tschudii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,NA,NA,905
+GCA_004027715.1,230833,Plecturocebus donacophilus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,865
+GCA_004027735.1,40233,Carollia perspicillata,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,802
+GCA_004027775.1,9355,Bradypus variegatus,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Bradypodidae,NA,TRUE,440
+GCA_004027835.1,30589,Alouatta palliata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,874
+GCA_004027875.1,51342,Aplodontia rufa,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Aplodontiidae,NA,TRUE,898
+GCA_004027895.1,1041416,Orientallactaga bullata,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,NA,899
+GCA_004027915.1,34842,Capromys pilorides,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Capromyidae,NA,TRUE,904
+GCA_004027955.1,340076,Chaetophractus vellerosus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Chlamyphoridae,NA,TRUE,1566
+GCA_004363435.1,48752,Platanista minor,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Platanistidae,NA,TRUE,765
+GCA_004363455.1,302098,Eubalaena japonica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenidae,NA,NA,764
+GCA_004363535.1,34846,Dasyprocta punctata,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dasyproctidae,NA,TRUE,898
+GCA_004363575.1,79805,Solenodon paradoxus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Solenodontidae,NA,TRUE,645
+GCA_004363605.1,34827,Indri indri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,813
+GCA_004364475.1,9760,Ziphius cavirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,862
+GCA_004365215.1,108852,Cuniculus paca,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cuniculidae,NA,TRUE,963
+GCA_005190385.3,40151,Monodon monoceros,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Monodontidae,NA,NA,698
+GCA_005280165.1,93163,Marmota himalayana,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,718
+GCA_005887515.3,30521,Bos grunniens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,790
+GCA_006408505.1,9929,Damaliscus lunatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,836
+GCA_006408545.1,59517,Alcelaphus buselaphus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,285
+GCA_006408585.1,59523,Antidorcas marsupialis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,818
+GCA_006408615.1,9927,Connochaetes taurinus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,770
+GCA_006408635.1,27591,Nanger granti,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,591
+GCA_006408675.1,66434,Madoqua kirkii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,780
+GCA_006408695.1,9897,Aepyceros melampus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,765
+GCA_006408735.1,119562,Sylvicapra grimmia,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,745
+GCA_006408755.1,69308,Eudorcas thomsonii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,843
+GCA_006410495.1,66440,Tragelaphus scriptus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,797
+GCA_006410515.1,157668,Procapra przewalskii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,768
+GCA_006410535.1,69311,Litocranius walleri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,830
+GCA_006410555.1,72542,Capra ibex,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,786
+GCA_006410615.1,66442,Neotragus moschatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,750
+GCA_006410635.1,129224,Cephalophus harveyi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,803
+GCA_006410655.1,9962,Kobus ellipsiprymnus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,804
+GCA_006410675.1,66444,Oreotragus oreotragus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,843
+GCA_006410695.1,907741,Philantomba maxwellii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,667
+GCA_006410735.1,59544,Raphicerus campestris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,716
+GCA_006410775.1,9947,Tragelaphus imberbis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,852
+GCA_006410795.1,9946,Tragelaphus strepsiceros,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,813
+GCA_006410875.1,1027985,Neotragus pygmaeus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,841
+GCA_006410935.1,59556,Redunca redunca,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,793
+GCA_006411685.1,69296,Tragelaphus buxtoni,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,861
+GCA_006416875.1,9945,Tragelaphus oryx,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,843
+GCA_006417275.1,59536,Ourebia ourebi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,768
+GCA_006461725.1,68412,Moschus chrysogaster,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Moschidae,NA,TRUE,680
+GCA_006942125.1,82127,Hippotragus niger niger,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,756
+GCA_007570785.1,9891,Antilocapra americana,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Antilocapridae,NA,TRUE,738
+GCA_007760645.1,103600,Sousa chinensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,688
+GCA_007922755.1,10023,Pedetes capensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Pedetidae,NA,TRUE,836
+GCA_007922795.1,27670,Nycticeius humeralis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,820
+GCA_007922815.1,9419,Macrotus californicus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,626
+GCA_008086735.1,9460,Cheirogaleus medius,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,TRUE,650
+GCA_008692635.1,9678,Crocuta crocuta,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Hyaenidae,NA,NA,709
+GCA_008728515.2,9555,Papio anubis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,858
+GCA_008750895.1,339999,Mirza zaza,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,TRUE,722
+GCA_008750935.1,143351,Microcebus tavaratra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,TRUE,791
+GCA_008750955.1,343908,Microcebus lehilahytsara,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,TRUE,927
+GCA_008750975.1,122231,Microcebus ravelobensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,NA,740
+GCA_008750995.1,143354,Microcebus griseorufus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,TRUE,874
+GCA_008782695.1,9888,Muntiacus muntjak,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,753
+GCA_009493645.1,331036,Bos grunniens x Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,771
+GCA_009660055.1,441215,Ursus thibetanus thibetanus,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,718
+GCA_009758055.1,34873,Oreamnos americanus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,740
+GCA_009793145.1,58060,Cynopterus brachyotis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,524
+GCA_009823505.1,53275,Rhizomys pruinosus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Spalacidae,NA,TRUE,1040
+GCA_010120015.1,186474,Rhombomys opimus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,678
+GCA_010411085.1,84702,Cervus hanglu yarkandensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,TRUE,765
+GCA_011680675.1,38618,Gymnobelideus leadbeateri,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Petauridae,NA,TRUE,1031
+GCA_011751065.4,257879,Lasiurus cinereus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,635
+GCA_011754075.1,48723,Pontoporia blainvillei,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Pontoporiidae,NA,TRUE,627
+GCA_011762505.3,61156,Arvicanthis niloticus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,740
+GCA_011762595.2,9739,Tursiops truncatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,702
+GCA_012922965.1,48560,Capreolus pygargus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,762
+GCA_013239585.1,273914,Lama glama chaku,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,622
+GCA_013239625.1,273908,Lama guanicoe cacsilensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,629
+GCA_013265495.1,273917,Vicugna vicugna mensalis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,620
+GCA_013496395.1,439328,Giraffa tippelskirchi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Giraffidae,NA,NA,721
+GCA_014182915.2,9904,Bos gaurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,786
+GCA_014189135.1,310711,Dicerorhinus sumatrensis harrissoni,SUBSPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,TRUE,729
+GCA_014363405.1,1496133,Pteropus pselaphon,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,595
+GCA_014523465.1,469796,Ovis orientalis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,631
+GCA_014824575.3,192404,Sturnira hondurensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,639
+GCA_014849445.1,36226,Cercopithecus mona,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,841
+GCA_014926565.1,91880,Kobus leche leche,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,808
+GCA_015472975.1,9408,Rousettus leschenaultii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,585
+GCA_015711505.1,365149,Sylvilagus bachmani,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,TRUE,796
+GCA_016696395.1,9283,Antechinus stuartii,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,TRUE,965
+GCA_016801275.1,143286,Hystrix brachyura,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Hystricidae,NA,TRUE,679
+GCA_016801295.1,1496684,Manis crassicaudata,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,652
+GCA_016801355.1,61394,Caracal caracal,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,708
+GCA_017311185.1,2793304,Proteles cristata cristata,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Hyaenidae,NA,TRUE,718
+GCA_017311385.1,118798,Platanista gangetica,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Platanistidae,NA,NA,687
+GCA_017311455.1,2793302,Otocyon megalotis megalotis,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,711
+GCA_017591445.1,2740528,Giraffa camelopardalis rothschildi,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Giraffidae,NA,TRUE,722
+GCA_018403415.1,37030,Prionailurus iriomotensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,727
+GCA_019206885.2,111840,Microtus richardsoni,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,630
+GCA_019455555.1,202257,Galemys pyrenaicus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,TRUE,550
+GCA_019843815.1,3371118,Montemys delectorum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,727
+GCA_019843835.1,491754,Grammomys dolichurus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,642
+GCA_019843855.1,34858,Hylomyscus alleni,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,667
+GCA_019843965.1,1217597,Rhynchomys soricoides,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,661
+GCA_019844195.1,996586,Rhabdomys dilectus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,670
+GCA_019924945.1,61376,Felis chaus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,730
+GCA_020226025.1,145526,Muntiacus gongshanensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,740
+GCA_020226075.1,9883,Hydropotes inermis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,TRUE,746
+GCA_020276665.1,71854,Muntiacus crinifrons,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,TRUE,744
+GCA_020311275.1,204263,Eira barbara,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,737
+GCA_020392405.1,88450,Microtus montanus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,636
+GCA_020662805.1,64683,Glaucomys volans,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,TRUE,771
+GCA_020740815.1,34861,Sciurus niger,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,896
+GCA_020854095.1,9279,Dasyurus viverrinus,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,NA,926
+GCA_020976825.1,9872,Odocoileus hemionus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,755
+GCA_021018665.1,43332,Elaphurus davidianus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,740
+GCA_021188215.1,9540,Macaca arctoides,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_021461705.1,183661,Cryptotis parvus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,641
+GCA_021464545.1,867831,Hipposideros pendleburyi,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,TRUE,649
+GCA_021498465.1,9589,Hylobates pileatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,824
+GCA_021498475.1,30586,Saguinus midas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,848
+GCA_021653895.1,10112,Mastomys natalensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,704
+GCA_022376925.1,1088131,Tragulus kanchil,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Tragulidae,NA,TRUE,813
+GCA_023065765.1,56798,Hexaprotodon liberiensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Hippopotamidae,NA,NA,716
+GCA_023101885.1,687455,Typhlomys cinereus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Platacanthomyidae,NA,TRUE,776
+GCA_023159085.1,2340998,Spilogale interrupta,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mephitidae,NA,NA,712
+GCA_023170115.1,68741,Speothos venaticus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,705
+GCA_023338255.1,9770,Balaenoptera physalus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,710
+GCA_023548195.1,881300,Bettongia penicillata ogilbyi,SUBSPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Potoroidae,NA,TRUE,1021
+GCA_023553655.1,55782,Myrmecobius fasciatus,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Myrmecobiidae,NA,NA,969
+GCA_023701675.1,2918886,Ovis ammon polii x Ovis aries,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,781
+GCA_023762245.1,272121,Trachypithecus phayrei crepuscula,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,843
+GCA_023764695.1,310352,Pygathrix nigripes,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,851
+GCA_023764705.1,1194336,Rhinopithecus strykeri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,849
+GCA_023779675.1,43777,Pithecia pithecia,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,820
+GCA_023781915.1,9557,Papio hamadryas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,868
+GCA_023783065.1,9586,Nomascus siki,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,671
+GCA_023783085.1,9561,Mandrillus sphinx,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,832
+GCA_023783095.1,9551,Macaca assamensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,823
+GCA_023783135.1,9468,Loris tardigradus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,NA,814
+GCA_023783235.1,75566,Lophocebus aterrimus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,853
+GCA_023783435.1,30609,Galago moholi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,NA,TRUE,768
+GCA_023783455.1,9538,Erythrocebus patas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,869
+GCA_023783515.1,9534,Chlorocebus aethiops,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,839
+GCA_023783535.1,867370,Cercopithecus albogularis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,828
+GCA_023783555.1,9509,Ateles geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,TRUE,800
+GCA_023783575.1,9514,Cebus albifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,832
+GCA_023807365.1,54601,Macaca silenus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,827
+GCA_023851605.1,48850,Tamandua tetradactyla,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Myrmecophagidae,NA,TRUE,954
+GCA_023898255.1,261741,Nycticebus bengalensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,NA,835
+GCA_024291935.2,86973,Okapia johnstoni,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Giraffidae,NA,NA,704
+GCA_024500485.1,561074,Vulpes ferrilata,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,716
+GCA_024510155.1,2888765,Gulo gulo luscus,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,721
+GCA_025134845.1,2613871,Neodon shergylaensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,677
+GCA_025583905.1,360967,Ia io,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,627
+GCA_025584935.1,27596,Bubalus depressicornis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,770
+GCA_026018925.1,70687,Tupaia tana,SPECIES,Metazoa,Chordata,Mammalia,Scandentia,Tupaiidae,NA,TRUE,821
+GCA_026225945.1,1157628,Cricetomys ansorgei,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Nesomyidae,NA,TRUE,755
+GCA_026230045.1,124745,Corynorhinus townsendii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,585
+GCA_026826555.1,183749,Tolypeutes matacus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Chlamyphoridae,NA,TRUE,1085
+GCA_026956025.1,78449,Macaca cyclopis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,834
+GCA_027257055.1,9477,Cephalopachus bancanus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,NA,TRUE,875
+GCA_027422475.1,427616,Neofelis diardi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,725
+GCA_027563665.1,9440,Antrozous pallidus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,634
+GCA_027943515.1,73109,Tokudaia osimensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,718
+GCA_028372415.1,9315,Notamacropus eugenii,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Macropodidae,NA,NA,1029
+GCA_028451465.1,34844,Erethizon dorsatum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Erethizontidae,NA,TRUE,733
+GCA_028533065.1,148073,Trachops cirrhosus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,662
+GCA_028533085.1,9455,Varecia variegata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,732
+GCA_028533165.1,30588,Leontopithecus rosalia,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,855
+GCA_028533205.1,65632,Lagorchestes hirsutus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Macropodidae,NA,TRUE,1026
+GCA_028533215.1,1303000,Babyrousa celebensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,NA,770
+GCA_028533245.1,9634,Helarctos malayanus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,749
+GCA_028533335.1,68728,Chrysocyon brachyurus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,709
+GCA_028533395.1,77223,Rousettus madagascariensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,710
+GCA_028533765.1,196297,Pteropus rufus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,637
+GCA_028533885.1,352831,Nasua narica,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Procyonidae,NA,NA,784
+GCA_028534055.1,34828,Eulemur mongoz,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,742
+GCA_028534135.1,29067,Potos flavus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Procyonidae,NA,TRUE,742
+GCA_028534165.1,187985,Coendou prehensilis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Erethizontidae,NA,TRUE,856
+GCA_028537955.1,100895,Microtus californicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,672
+GCA_028551375.1,9638,Tremarctos ornatus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,TRUE,710
+GCA_028551405.1,36800,Uromys caudimaculatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,780
+GCA_028551445.1,36231,Miopithecus talapoin,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,874
+GCA_028555095.1,85952,Dicrostonyx torquatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,641
+GCA_028564725.2,61408,Otocolobus manul,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,736
+GCA_028565675.1,46219,Sorex palustris,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,637
+GCA_028571685.1,77598,Heterohyrax brucei,SPECIES,Metazoa,Chordata,Mammalia,Hyracoidea,Procaviidae,NA,TRUE,1009
+GCA_028583105.1,9316,Macropus fuliginosus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Macropodidae,NA,TRUE,1105
+GCA_028583565.1,230172,Ovis ammon polii,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,772
+GCA_028627135.1,37702,Pseudochirops cupreus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Pseudocheiridae,NA,TRUE,1083
+GCA_028627145.1,58063,Eidolon dupreanum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,TRUE,693
+GCA_028627215.1,9317,Macropus giganteus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Macropodidae,NA,TRUE,1075
+GCA_028627265.1,36225,Cercopithecus mitis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,926
+GCA_028644305.1,226860,Xerus rutilus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,TRUE,820
+GCA_028646355.1,161921,Arctocephalus townsendi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,716
+GCA_028646385.1,46167,Steno bredanensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,699
+GCA_028646465.1,9809,Rhinoceros unicornis,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,TRUE,800
+GCA_028646485.1,94188,Cryptoprocta ferox,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Eupleridae,NA,TRUE,719
+GCA_028646515.1,65629,Pseudochirops corinnae,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Pseudocheiridae,NA,TRUE,1061
+GCA_028646535.1,9654,Procyon lotor,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Procyonidae,NA,TRUE,755
+GCA_028646575.1,656515,Pseudocheirus occidentalis,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Pseudocheiridae,NA,TRUE,1086
+GCA_028646595.1,65615,Phalanger gymnotis,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Phalangeridae,NA,TRUE,1091
+GCA_028658305.1,298894,Pachyuromys duprasi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,747
+GCA_028658325.1,173936,Potorous gilbertii,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Potoroidae,NA,TRUE,1155
+GCA_028858775.3,9598,Pan troglodytes,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,881
+GCA_028885625.3,9600,Pongo pygmaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,903
+GCA_028885655.3,9601,Pongo abelii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,903
+GCA_028975605.1,9719,Pusa sibirica,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,684
+GCA_029224305.1,27604,Caperea marginata,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Neobalaenidae,NA,NA,692
+GCA_029281585.3,9595,Gorilla gorilla gorilla,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,901
+GCA_029289425.3,9597,Pan paniscus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,885
+GCA_029410595.1,74864,Martes flavigula,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,736
+GCA_029532125.1,63225,Lepus townsendii,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,787
+GCA_029593785.1,48852,Cabassous unicinctus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Chlamyphoridae,NA,TRUE,1814
+GCA_029783875.1,358128,Phataginus tricuspis,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,715
+GCA_029890205.1,10068,Acomys cahirinus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,685
+GCA_030015415.1,9400,Cynopterus sphinx,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,TRUE,565
+GCA_030035585.1,29137,Dugong dugon,SPECIES,Metazoa,Chordata,Mammalia,Sirenia,Dugongidae,NA,TRUE,928
+GCA_030068075.1,9675,Paguma larvata,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Viverridae,NA,NA,735
+GCA_030247045.1,33548,Colobus guereza,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,857
+GCA_030324115.1,395025,Sorex maritimensis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,614
+GCA_030463245.1,9629,Vulpes corsac,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,709
+GCA_030556225.1,3774379,Cricetiscus sungorus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,665
+GCA_030674055.1,121573,Rhabdomys pumilio,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,703
+GCA_030846915.1,3371016,Cnephaeus nilssonii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,602
+GCA_030848825.1,9438,Tadarida brasiliensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,TRUE,670
+GCA_031835075.1,9490,Saguinus oedipus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,894
+GCA_031876335.1,175524,Hipposideros larvatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,TRUE,657
+GCA_031878705.1,9802,Tapirus indicus,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Tapiridae,NA,NA,738
+GCA_032199065.1,1559511,Smutsia gigantea,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,TRUE,708
+GCA_032200785.1,73815,Phataginus tetradactyla,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,TRUE,692
+GCA_032201145.1,302418,Smutsia temminckii,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,679
+GCA_032206105.1,1836949,Manis culionensis,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,509
+GCA_032313775.1,55040,Urocyon cinereoargenteus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,742
+GCA_032458615.1,61379,Felis nigripes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,727
+GCA_033118175.2,30532,Dama dama,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,797
+GCA_033318265.1,2804059,Phyllotis vaccarum,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,730
+GCA_034233915.1,141656,Rucervus eldii siamensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,734
+GCA_034620425.1,9614,Canis latrans,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,707
+GCA_035771395.1,233766,Myotis vivesi,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,599
+GCA_035773235.1,146134,Eospalax fontanierii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Spalacidae,NA,TRUE,777
+GCA_036010255.1,203696,Myotis pilosus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,602
+GCA_036184795.1,742508,Tokudaia tokunoshimensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,727
+GCA_036250175.1,1209081,Myotis planiceps,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,543
+GCA_036325905.1,112018,Lepus oiostolus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,805
+GCA_036346955.1,73863,Dipus sagitta,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,TRUE,829
+GCA_036365155.1,2800508,Meriones psammophilus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,726
+GCA_036417435.1,9725,Inia geoffrensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Iniidae,NA,NA,730
+GCA_036562045.1,89399,Rhinolophus sinicus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,TRUE,620
+GCA_036589455.2,9508,Ateles fusciceps,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,796
+GCA_036768555.1,1884721,Pteronotus parnellii mexicanus,SUBSPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Mormoopidae,NA,TRUE,553
+GCA_036971965.2,187010,Nyctalus aviator,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,537
+GCA_037038515.1,10058,Microtus pennsylvanicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,685
+GCA_037038555.1,249017,Rhynchonycteris naso,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,TRUE,673
+GCA_037176705.1,1552295,Molossus alvarezi,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,NA,710
+GCA_037893015.1,92651,Macrotis lagotis,SPECIES,Metazoa,Chordata,Mammalia,Peramelemorphia,Peramelidae,NA,TRUE,1046
+GCA_038363175.2,27634,Artibeus lituratus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,608
+GCA_038363225.1,51014,Artibeus intermedius,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,608
+GCA_038501445.1,1088129,Rusa alfredi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,747
+GCA_038502695.1,48167,Capra falconeri,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,708
+GCA_038630795.1,3085897,Myotis findleyi,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,593
+GCA_039655065.1,2994998,Glossophaga mutica,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,646
+GCA_039877825.1,9887,Muntiacus vaginalis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,764
+GCA_039880945.1,2997257,Molossus nigricans,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,NA,719
+GCA_040085125.1,9863,Cervus nippon,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,770
+GCA_040182635.1,59538,Pantholops hodgsonii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,793
+GCA_040207255.1,93167,Marmota vancouverensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,744
+GCA_040207285.2,537920,Clethrionomys rutilus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,705
+GCA_040207635.1,2983910,Thomomys bottae limpiae,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Geomyidae,NA,TRUE,549
+GCA_040207655.1,27682,Geomys bursarius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Geomyidae,NA,TRUE,545
+GCA_040437455.1,202457,Plecturocebus cupreus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,825
+GCA_040869175.1,37190,Arctocephalus gazella,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,732
+GCA_040869305.1,1385376,Salpingotus crassicauda,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,TRUE,728
+GCA_040893245.2,62621,Lepus timidus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,787
+GCA_040938815.1,36722,Martes zibellina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,719
+GCA_040955705.1,9622,Lycaon pictus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,TRUE,710
+GCA_041154305.1,10169,Thryonomys swinderianus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Thryonomyidae,NA,TRUE,638
+GCA_041156055.1,37176,Ovibos moschatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,761
+GCA_041429955.1,234626,Orientallactaga sibirica,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,NA,831
+GCA_041430695.1,126318,Sorex ornatus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,805
+GCA_041825415.1,188572,Rhinolophus rex,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,TRUE,637
+GCA_041834305.1,9773,Megaptera novaeangliae,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,743
+GCA_042027585.1,9981,Lepus capensis,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,818
+GCA_042919465.1,446353,Scaptochirus moschatus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,618
+GCA_043290065.1,320637,Rhynchocyon petersi,SPECIES,Metazoa,Chordata,Mammalia,Macroscelidea,Macroscelididae,NA,TRUE,1480
+GCA_043643345.1,30520,Bos frontalis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,760
+GCA_043727835.1,188568,Aselliscus stoliczkanus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,TRUE,668
+GCA_043728065.1,59477,Rhinolophus affinis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,TRUE,653
+GCA_043728145.1,430492,Rhinolophus trifoliatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,TRUE,645
+GCA_043748575.1,3030661,Rhinolophus perniger lanosus,SUBSPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,TRUE,641
+GCA_043748645.1,258863,Mops condylurus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,TRUE,655
+GCA_043880285.1,249021,Doryrhina cyclops,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,TRUE,693
+GCA_043880425.1,2952509,Rhinolophus yonghoiseni,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,NA,652
+GCA_043880545.1,173903,Rhinopoma microphyllum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinopomatidae,NA,TRUE,721
+GCA_043880595.1,9414,Megaderma spasma,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Megadermatidae,NA,TRUE,622
+GCA_043882965.1,3079464,Reithrodontomys megalotis longicaudus,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,1000
+GCA_044048945.1,31869,Daubentonia madagascariensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Daubentoniidae,NA,TRUE,745
+GCA_044231825.1,59515,Addax nasomaculatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,828
+GCA_044509165.1,187003,Taphozous melanopogon,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,TRUE,652
+GCA_044665705.1,47230,Microtus arvalis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,598
+GCA_044885105.1,105295,Pipistrellus abramus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,525
+GCA_045298715.1,105296,Apodemus speciosus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,730
+GCA_046562895.1,9777,Trichechus inunguis,SPECIES,Metazoa,Chordata,Mammalia,Sirenia,Trichechidae,NA,NA,951
+GCA_046563475.1,1088058,Cervus albirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,787
+GCA_046862485.1,57378,Callithrix penicillata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,775
+GCA_047047975.1,271260,Trachypithecus germaini,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,858
+GCA_047150545.1,742503,Tokudaia muenninki,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,967
+GCA_047301775.1,42415,Sigmodon hispidus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,760
+GCA_047372625.1,593543,Hoolock leuconedys,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,818
+GCA_047496155.1,30594,Brachyteles arachnoides,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,787
+GCA_047496705.1,1046098,Presbytis potenziani,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,810
+GCA_047496735.1,170207,Simias concolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,807
+GCA_047496845.1,301146,Lepus yarkandensis,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,778
+GCA_047496905.1,64680,Tamias sibiricus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,777
+GCA_047571435.1,771787,Neodon fuscus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,682
+GCA_047655295.1,88029,Semnopithecus entellus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,822
+GCA_047676605.1,76720,Pekania pennanti,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,731
+GCA_047834645.1,43780,Nasalis larvatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,868
+GCA_048126345.1,37699,Notoryctes typhlops,SPECIES,Metazoa,Chordata,Mammalia,Notoryctemorphia,Notoryctidae,NA,NA,1119
+GCA_048197345.1,693431,Pusa caspica,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,722
+GCA_900661375.1,191816,Lynx pardinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,716
+GCA_902168325.1,162314,Peromyscus nudipes,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,736
+GCA_902168405.1,57100,Peromyscus aztecus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,738
+GCA_902168415.1,246392,Peromyscus melanophrys,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,725
+GCA_902168425.1,97206,Peromyscus attwateri,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,747
+GCA_902686455.2,55149,Sciurus vulgaris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,806
+GCA_902729485.2,10105,Mus minutoides,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,730
+GCA_902806775.1,29092,Microtus agrestis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,682
+GCA_902825105.1,9970,Syncerus caffer,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,770
+GCA_903231385.1,1867112,Ovis nivicola lydekkeri,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,765
+GCA_903992545.1,59474,Pipistrellus pipistrellus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,534
+GCA_905335845.1,315377,Sus cebifrons,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,NA,732
+GCA_907164435.1,60744,Acomys dimidiatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,690
+GCA_907164505.1,83762,Acomys kempi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,650
+GCA_907164525.1,248799,Lophiomys imhausi,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,794
+GCA_907169655.1,83527,Acomys percivali,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,681
+GCA_916098195.1,129801,Ateles hybridus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,794
+GCA_917880005.1,67940,Nanger dama,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,788
+GCA_921997135.2,10096,Mus spretus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,741
+GCA_922984935.2,9662,Meles meles,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,783
+GCA_928851695.1,54600,Macaca nigra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,838
+GCA_935064755.1,69297,Tragelaphus eurycerus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,797
+GCA_946052875.1,1705790,Bos gaurus x Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,780
+GCA_947044825.1,248495,Pusa saimensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,709
+GCA_949752795.1,48744,Hyperoodon ampullatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,730
+GCA_949782905.1,3082113,Rangifer tarandus platyrhynchus,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,781
+GCA_949786385.1,38668,Onychomys leucogaster,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,796
+GCA_949786405.1,38679,Onychomys arenicola,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,779
+GCA_949820135.1,9988,Sylvilagus floridanus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,TRUE,781
+GCA_949987585.1,246814,Pipistrellus pygmaeus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,546
+GCA_951394435.1,9737,Stenella coeruleoalba,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,709
+GCA_951849835.1,9858,Capreolus capreolus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,803
+GCA_963383645.1,39082,Muscardinus avellanarius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Gliridae,NA,TRUE,728
+GCA_963422785.1,77149,Mustela eversmannii,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,745
+GCA_963455305.1,61862,Plecotus auritus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,635
+GCA_963455335.1,29065,Martes martes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,730
+GCA_963573345.1,9521,Saimiri sciureus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,782
+GCA_963573355.1,867383,Trachypithecus hatinhensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,834
+GCA_963573385.1,70825,Cacajao melanocephalus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,TRUE,797
+GCA_963573395.1,2946521,Saimiri cassiquiarensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,780
+GCA_963573405.1,208091,Papio kindae,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,837
+GCA_963573415.1,1812037,Plecturocebus cinerascens,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,801
+GCA_963573425.1,535896,Cacajao ayresi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,795
+GCA_963573435.1,1215604,Eulemur albifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,665
+GCA_963573445.1,100488,Miopithecus ogouensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,830
+GCA_963573465.1,30591,Aotus azarai,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,789
+GCA_963573475.1,465719,Trachypithecus poliocephalus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_963573495.1,867363,Callithrix kuhlii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,790
+GCA_963573505.1,2946522,Saimiri macrodon,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,782
+GCA_963573515.1,52231,Callithrix geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,777
+GCA_963573525.1,1313323,Avahi peyrierasi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,TRUE,669
+GCA_963573545.1,164650,Trachypithecus geei,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,830
+GCA_963573555.1,1529884,Ateles marginatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,TRUE,810
+GCA_963573565.1,9482,Mico argentatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,818
+GCA_963573585.1,465718,Trachypithecus laotum,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,834
+GCA_963573595.1,1137049,Cercopithecus roloway,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,825
+GCA_963573605.1,9507,Ateles belzebuth,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,790
+GCA_963573625.1,40843,Macaca tonkeana,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,836
+GCA_963573645.1,2946516,Pithecia hirsuta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,TRUE,803
+GCA_963573665.1,1208734,Semnopithecus hypoleucos,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,823
+GCA_963573675.1,554167,Varecia rubra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,657
+GCA_963573695.1,2946514,Pithecia albicans,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,803
+GCA_963573705.1,122225,Eulemur sanfordi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,664
+GCA_963573735.1,9548,Macaca radiata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,830
+GCA_963573745.1,9588,Hylobates muelleri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,813
+GCA_963573755.1,2487712,Cheracebus lucifer,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,799
+GCA_963573775.1,57176,Aotus vociferans,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,790
+GCA_963573785.1,342401,Lepilemur ankaranensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,NA,TRUE,660
+GCA_963573795.1,535897,Cacajao hosomi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,796
+GCA_963573805.1,164651,Trachypithecus pileatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,825
+GCA_963573825.1,90387,Macaca leonina,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,835
+GCA_963573855.1,78584,Lepilemur septentrionalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,NA,TRUE,662
+GCA_963573885.1,1812042,Plecturocebus brunneus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,803
+GCA_963573905.1,78452,Presbytis comata,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,830
+GCA_963573925.1,9495,Callimico goeldii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,814
+GCA_963573935.1,261739,Arctocebus calabarensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,TRUE,813
+GCA_963573945.1,198115,Alouatta macconnelli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,801
+GCA_963573955.1,30596,Cacajao calvus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,796
+GCA_963573965.1,658221,Chiropotes chiropotes,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,795
+GCA_963573985.1,9510,Ateles paniscus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,792
+GCA_963574005.1,2946519,Pithecia vanzolinii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,801
+GCA_963574015.1,66265,Saimiri ustus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,780
+GCA_963574045.1,122765,Trachypithecus cristatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_963574065.1,75569,Cercocebus chrysogaster,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,836
+GCA_963574075.1,54181,Trachypithecus obscurus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_963574085.1,693712,Pygathrix cinerea,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,836
+GCA_963574095.1,9579,Hylobates agilis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,811
+GCA_963574105.1,9523,Plecturocebus moloch,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,800
+GCA_963574115.1,36223,Cercopithecus ascanius,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,822
+GCA_963574135.1,9530,Cercocebus torquatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,840
+GCA_963574145.1,30590,Alouatta belzebul,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,TRUE,801
+GCA_963574155.1,222416,Trachypithecus auratus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,832
+GCA_963574175.1,3134011,Chiropotes sagulatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,TRUE,799
+GCA_963574185.1,66063,Trachypithecus johnii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,831
+GCA_963574195.1,70928,Saimiri oerstedii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,783
+GCA_963574215.1,43778,Saguinus geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,831
+GCA_963574225.1,9519,Lagothrix lagotricha,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,TRUE,788
+GCA_963574235.1,1347729,Alouatta seniculus puruensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,799
+GCA_963574245.1,54135,Allenopithecus nigroviridis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,835
+GCA_963574255.1,1985288,Cebus unicolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,802
+GCA_963574265.1,164648,Piliocolobus badius,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,836
+GCA_963574275.1,244255,Macaca siberu,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,835
+GCA_963574285.1,591933,Piliocolobus gordonorum,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_963574295.1,1208733,Semnopithecus priam,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,824
+GCA_963574315.1,30601,Propithecus tattersalli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,TRUE,679
+GCA_963574325.1,100224,Allochrocebus lhoesti,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,830
+GCA_963574335.1,9587,Hylobates klossii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,813
+GCA_963574345.1,9488,Saguinus mystax,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,823
+GCA_963574355.1,300163,Loris lydekkerianus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,TRUE,789
+GCA_963574365.1,2946512,Alouatta juara,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,TRUE,797
+GCA_963574385.1,2804203,Semnopithecus schistaceus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,824
+GCA_963574395.1,57374,Leontopithecus chrysomelas,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,827
+GCA_963574405.1,630277,Tarsius lariang,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,NA,TRUE,855
+GCA_963574415.1,981131,Tarsius wallacei,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,NA,NA,857
+GCA_963574435.1,47177,Cheirogaleus major,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,TRUE,682
+GCA_963574455.1,37588,Saguinus bicolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,831
+GCA_963574465.1,859983,Eulemur rufus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,662
+GCA_963574485.1,3370048,Hapalemur alaotrensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,649
+GCA_963574505.1,292213,Aotus griseimembra,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,791
+GCA_963574515.1,36229,Papio ursinus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,836
+GCA_963574525.1,1616038,Nomascus annamensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,814
+GCA_963574535.1,210166,Cheracebus lugens,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,800
+GCA_963574545.1,666519,Mico humilis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,817
+GCA_963574555.1,61852,Nomascus gabriellae,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,812
+GCA_963574575.1,89672,Galagoides demidoff,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,NA,TRUE,765
+GCA_963574585.1,9463,Otolemur crassicaudatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,NA,NA,748
+GCA_963574605.1,52232,Mico humeralifer,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,816
+GCA_963574615.1,304410,Cercopithecus campbelli lowei,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_963574625.1,2488670,Plecturocebus grovesi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,802
+GCA_963574635.1,1812110,Cheracebus regulus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,801
+GCA_963574645.1,30592,Cheracebus torquatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,798
+GCA_963574655.1,9472,Perodicticus potto,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,TRUE,783
+GCA_963574665.1,475619,Propithecus deckenii coronatus,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,TRUE,683
+GCA_963574685.1,36227,Cercopithecus neglectus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,831
+GCA_963574695.1,989338,Propithecus perrieri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,TRUE,682
+GCA_963574705.1,1812036,Plecturocebus bernhardi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,803
+GCA_963574715.1,9556,Papio cynocephalus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_963574725.1,9572,Colobus polykomos,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,830
+GCA_963574735.1,1079039,Saguinus inustus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,832
+GCA_963574745.1,37295,Cebus olivaceus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,801
+GCA_963574765.1,36224,Cercopithecus diana,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,830
+GCA_963574785.1,9505,Aotus trivirgatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,NA,789
+GCA_963574805.1,591937,Piliocolobus kirkii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,832
+GCA_963574815.1,9536,Cercopithecus hamlyni,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,823
+GCA_963574845.1,29089,Nomascus concolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,814
+GCA_963574855.1,90383,Macaca maura,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,837
+GCA_963574875.1,78583,Lepilemur dorsalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,NA,NA,659
+GCA_963574885.1,78866,Lepilemur ruficaudatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lepilemuridae,NA,TRUE,660
+GCA_963574895.1,34829,Eulemur rubriventer,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,658
+GCA_963574905.1,2946515,Pithecia chrysocephala,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,803
+GCA_963574925.1,147649,Allochrocebus preussi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,831
+GCA_963574935.1,118643,Ateles chamek,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,790
+GCA_963574965.1,13514,Eulemur coronatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,662
+GCA_963574975.1,2946517,Pithecia mittermeieri,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,802
+GCA_963574985.1,54137,Semnopithecus vetulus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,829
+GCA_963575005.1,78454,Saguinus labiatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,832
+GCA_963575015.1,47178,Eulemur fulvus collaris,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,656
+GCA_963575025.1,2826950,Cebuella niveiventris,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,814
+GCA_963575035.1,122246,Avahi laniger,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,TRUE,679
+GCA_963575045.1,36228,Cercopithecus nictitans,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,828
+GCA_963575055.1,102108,Cercopithecus pogonias,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,828
+GCA_963575065.1,100487,Cercopithecus petaurista,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,828
+GCA_963575075.1,83281,Propithecus diadema,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,TRUE,682
+GCA_963575085.1,543559,Propithecus edwardsi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,679
+GCA_963575105.1,9493,Cebuella pygmaea,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,815
+GCA_963575115.1,60710,Chlorocebus pygerythrus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,833
+GCA_963575125.1,34825,Propithecus verreauxi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,NA,686
+GCA_963575145.1,9465,Galago senegalensis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,NA,TRUE,763
+GCA_963575155.1,867377,Hapalemur occidentalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,NA,649
+GCA_963575175.1,3043112,Hapalemur meridionalis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,648
+GCA_963575185.1,499232,Gorilla beringei,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,830
+GCA_963575195.1,147650,Allochrocebus solatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,835
+GCA_963575205.1,2905217,Alouatta discolor,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,801
+GCA_963575215.1,272115,Presbytis melalophos mitrata,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,828
+GCA_963575225.1,9535,Cercopithecus cephus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,827
+GCA_963575235.1,867332,Plecturocebus caligatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,799
+GCA_963575245.1,78255,Plecturocebus hoffmannsi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,800
+GCA_963575255.1,867332,Plecturocebus caligatus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,803
+GCA_963575265.1,9489,Leontocebus nigricollis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,848
+GCA_963575275.1,1812038,Plecturocebus miltoni,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,801
+GCA_963575285.1,9487,Leontocebus fuscicollis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,838
+GCA_963575295.1,9502,Alouatta caraya,SPECIES,Metazoa,Chordata,Mammalia,Primates,Atelidae,NA,NA,805
+GCA_963575305.1,2946518,Pithecia pissinatti,SPECIES,Metazoa,Chordata,Mammalia,Primates,Pitheciidae,NA,NA,803
+GCA_963693515.1,59473,Pipistrellus nathusii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,541
+GCA_963879515.1,9902,Bison bonasus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,790
+GCA_963919705.1,2162900,Alexandromys oeconomus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,665
+GCA_963919715.1,523745,Microtus obscurus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,688
+GCA_963924515.1,59485,Vespertilio murinus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,564
+GCA_963924665.1,13151,Micromys minutus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,702
+GCA_963981305.1,34869,Rupicapra rupicapra,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,764
+GCA_963992745.1,227087,Bradypus torquatus,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Bradypodidae,NA,NA,921
+GCA_964023405.1,39030,Apodemus agrarius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,764
+GCA_964094495.2,109479,Myotis mystacinus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,611
+GCA_964146895.1,9433,Miniopterus schreibersii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Miniopteridae,NA,TRUE,542
+GCA_964148845.1,48745,Mesoplodon bidens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,706
+GCA_964194105.1,9997,Spermophilus citellus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,828
+GCA_964194135.1,9375,Talpa europaea,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,604
+GCA_964194185.1,77218,Rhinolophus hipposideros,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,TRUE,640
+GCA_964212035.1,109481,Myotis nattereri,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,614
+GCA_964264875.1,59465,Nyctalus leisleri,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,615
+GCA_964270355.1,9852,Alces alces,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,TRUE,752
+GCA_964270905.1,3371109,Leucopleurus acutus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,718
+GCA_964271855.1,83528,Acomys minous,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,685
+GCA_964304585.1,9659,Martes foina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,721
+GCA_964304595.1,10034,Cricetus cricetus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,751
+GCA_964339955.1,412090,Pipistrellus hanaki,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,544
+GCA_964341445.1,52113,Mesoplodon mirus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,NA,786
+GCA_964374135.1,83653,Grampus griseus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,713
+GCA_964662115.1,36239,Mustela nivalis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,848
+GCA_965115925.1,109480,Myotis emarginatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,605
+GCA_965120235.1,182682,Desmana moschata,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,NA,615
+GCA_965153135.1,100937,Papio papio,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,871
+GCF_000001405.40,9606,Homo sapiens,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,TRUE,916
+GCF_000001635.27,10090,Mus musculus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,769
+GCF_000003025.6,9823,Sus scrofa,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,NA,740
+GCF_000147115.1,59463,Myotis lucifugus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,599
+GCF_000151845.1,132908,Pteropus vampyrus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,615
+GCF_000151885.1,10020,Dipodomys ordii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,599
+GCF_000164805.1,1868482,Carlito syrichta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Tarsiidae,NA,TRUE,1017
+GCF_000164845.4,30538,Vicugna pacos,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,TRUE,627
+GCF_000165445.2,30608,Microcebus murinus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cheirogaleidae,NA,TRUE,723
+GCF_000181295.1,30611,Otolemur garnettii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Galagidae,NA,NA,722
+GCF_000243295.1,127582,Trichechus manatus latirostris,SUBSPECIES,Metazoa,Chordata,Mammalia,Sirenia,Trichechidae,NA,TRUE,843
+GCF_000247695.1,10181,Heterocephalus glaber,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Bathyergidae,NA,TRUE,709
+GCF_000260255.1,10160,Octodon degus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Octodontidae,NA,NA,772
+GCF_000260355.1,143302,Condylura cristata,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,TRUE,513
+GCF_000276665.1,34839,Chinchilla lanigera,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Chinchillidae,NA,TRUE,703
+GCF_000283155.1,73337,Ceratotherium simum simum,SUBSPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,TRUE,729
+GCF_000296735.1,185453,Chrysochloris asiatica,SPECIES,Metazoa,Chordata,Mammalia,Afrosoricida,Chrysochloridae,NA,TRUE,1013
+GCF_000298275.1,1230840,Orycteropus afer afer,SUBSPECIES,Metazoa,Chordata,Mammalia,Tubulidentata,Orycteropodidae,NA,NA,1024
+GCF_000299155.1,28737,Elephantulus edwardii,SPECIES,Metazoa,Chordata,Mammalia,Macroscelidea,Macroscelididae,NA,TRUE,1009
+GCF_000313985.2,9371,Echinops telfairi,SPECIES,Metazoa,Chordata,Mammalia,Afrosoricida,Tenrecidae,NA,NA,811
+GCF_000317375.1,79684,Microtus ochrogaster,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,648
+GCF_000321225.1,9708,Odobenus rosmarus divergens,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Odobenidae,NA,NA,702
+GCF_000325575.1,9402,Pteropus alecto,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,TRUE,600
+GCF_000327345.1,225400,Myotis davidii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,578
+GCF_000334495.1,246437,Tupaia belangeri chinensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Scandentia,Tupaiidae,NA,TRUE,807
+GCF_000349705.1,9713,Leptonychotes weddellii,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,680
+GCF_000412655.1,109478,Myotis brandtii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,604
+GCF_000442215.2,118797,Lipotes vexillifer,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Lipotidae,NA,TRUE,715
+GCF_000622305.1,1026970,Nannospalax galili,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Spalacidae,NA,NA,887
+GCF_000696425.1,482537,Galeopterus variegatus,SPECIES,Metazoa,Chordata,Mammalia,Dermoptera,Cynocephalidae,NA,TRUE,855
+GCF_000754665.1,43346,Bison bison bison,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,775
+GCF_000767855.1,9837,Camelus bactrianus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,612
+GCF_000951035.1,336983,Colobus angolensis palliatus,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,811
+GCF_000951045.1,9568,Mandrillus leucophaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,820
+GCF_000955945.1,9531,Cercocebus atys,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,843
+GCF_000956105.1,379532,Propithecus coquereli,SPECIES,Metazoa,Chordata,Mammalia,Primates,Indriidae,NA,TRUE,643
+GCF_001458135.2,9994,Marmota marmota marmota,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,735
+GCF_001595765.1,291302,Miniopterus natalensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Miniopteridae,NA,TRUE,535
+GCF_001604975.1,2715852,Cebus imitator,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,792
+GCF_001698545.2,61621,Rhinopithecus bieti,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,843
+GCF_001704415.2,9925,Capra hircus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,823
+GCF_001890085.2,186990,Hipposideros armiger,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Hipposideridae,NA,TRUE,601
+GCF_001984765.1,51338,Castor canadensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Castoridae,NA,TRUE,759
+GCF_002007445.2,9646,Ailuropoda melanoleuca,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,725
+GCF_002099425.1,38626,Phascolarctos cinereus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Phascolarctidae,NA,TRUE,973
+GCF_002201575.2,29088,Neomonachus schauinslandi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,714
+GCF_002263795.3,9913,Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,788
+GCF_002288905.1,391180,Enhydra lutris kenyoni,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,732
+GCF_002288925.2,9749,Delphinapterus leucas,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Monodontidae,NA,TRUE,699
+GCF_002776525.5,591936,Piliocolobus tephrosceles,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,864
+GCF_002837175.3,9755,Physeter macrocephalus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Physeteridae,NA,TRUE,718
+GCF_003009895.1,95912,Hyaena hyaena,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Hyaenidae,NA,TRUE,715
+GCF_003031525.2,1706337,Neophocaena asiaeorientalis asiaeorientalis,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Phocoenidae,NA,NA,688
+GCF_003160815.1,9627,Vulpes vulpes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,715
+GCF_003254725.2,286419,Canis lupus dingo,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,707
+GCF_003255815.1,9565,Theropithecus gelada,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,848
+GCF_003265705.1,34884,Callorhinus ursinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,TRUE,798
+GCF_003327715.1,9696,Puma concolor,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,705
+GCF_003339765.1,9544,Macaca mulatta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,855
+GCF_003369695.1,30522,Bos indicus x Bos taurus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,775
+GCF_003426925.1,9999,Urocitellus parryii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,699
+GCF_003668045.3,10029,Cricetulus griseus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,713
+GCF_003676075.3,93162,Marmota flaviventris,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,763
+GCF_003676395.1,3371155,Sagmatias obliquidens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,697
+GCF_003704035.1,230844,Peromyscus maniculatus bairdii,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,730
+GCF_004028035.1,34886,Eumetopias jubatus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,NA,721
+GCF_004115215.2,9258,Ornithorhynchus anatinus,SPECIES,Metazoa,Chordata,Mammalia,Monotremata,Ornithorhynchidae,NA,NA,542
+GCF_004115265.2,59479,Rhinolophus ferrumequinum,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Rhinolophidae,NA,TRUE,630
+GCF_004126475.2,89673,Phyllostomus discolor,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,638
+GCF_004348235.1,9720,Phoca vitulina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,TRUE,707
+GCF_004664715.2,10041,Peromyscus leucopus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,750
+GCF_004785775.1,491861,Grammomys surdaster,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,722
+GCF_005190385.1,40151,Monodon monoceros,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Monodontidae,NA,NA,704
+GCF_006229205.1,37032,Suricata suricatta,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Herpestidae,NA,TRUE,717
+GCF_006542625.1,61853,Nomascus leucogenys,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,834
+GCF_007474595.2,61383,Lynx canadensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,723
+GCF_007565055.1,61622,Rhinopithecus roxellana,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,875
+GCF_007827085.1,564181,Peromyscus californicus insignis,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,740
+GCF_008632895.1,35658,Mastomys coucha,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,703
+GCF_008692025.1,42100,Phocoena sinus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Phocoenidae,NA,NA,702
+GCF_008728515.1,9555,Papio anubis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,858
+GCF_009761245.1,9515,Sapajus apella,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,808
+GCF_009762305.2,9704,Zalophus californianus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,NA,TRUE,717
+GCF_009764315.1,54180,Trachypithecus francoisi,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,848
+GCF_009828535.3,81572,Hylobates moloch,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,NA,831
+GCF_009829155.1,36723,Mustela erminea,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,730
+GCF_009834535.1,419612,Camelus ferus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,TRUE,620
+GCF_009873245.2,9771,Balaenoptera musculus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,702
+GCF_010015895.1,76717,Lontra canadensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,724
+GCF_011064425.1,10117,Rattus rattus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,719
+GCF_011100555.1,9483,Callithrix jacchus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,TRUE,842
+GCF_011100635.1,9337,Trichosurus vulpecula,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Phalangeridae,NA,TRUE,1014
+GCF_011100685.1,9615,Canis lupus familiaris,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,TRUE,738
+GCF_011762505.1,61156,Arvicanthis niloticus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,740
+GCF_011762595.1,9739,Tursiops truncatus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,702
+GCF_011764305.1,9669,Mustela putorius furo,SUBSPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,756
+GCF_011800145.1,9715,Mirounga leonina,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,723
+GCF_012274545.1,885580,Fukomys damarensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Bathyergidae,NA,TRUE,697
+GCF_012393455.1,9711,Halichoerus grypus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,706
+GCF_014108235.1,51298,Myotis myotis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,595
+GCF_014108245.1,59472,Pipistrellus kuhlii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,535
+GCF_014108415.1,27622,Molossus molossus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Molossidae,NA,TRUE,675
+GCF_014176215.1,9407,Rousettus aegyptiacus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,TRUE,573
+GCF_014570535.1,9974,Manis javanica,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,NA,678
+GCF_014754425.2,59534,Oryx dammah,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,787
+GCF_014824575.3,192404,Sturnira hondurensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,639
+GCF_014885135.2,100897,Alexandromys fortis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,643
+GCF_014898055.3,50954,Talpa occidentalis,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Talpidae,NA,TRUE,617
+GCF_014898765.1,1608482,Herpailurus yagouaroundi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,730
+GCF_015220235.1,27675,Choloepus didactylus,SPECIES,Metazoa,Chordata,Mammalia,Pilosa,Megalonychidae,NA,TRUE,927
+GCF_015252025.1,60711,Chlorocebus sabaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,TRUE,871
+GCF_015852505.1,9261,Tachyglossus aculeatus,SPECIES,Metazoa,Chordata,Mammalia,Monotremata,Tachyglossidae,NA,TRUE,599
+GCF_016432865.1,38775,Antechinus flavipes,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,TRUE,949
+GCF_016433145.1,191870,Gracilinanus agilis,SPECIES,Metazoa,Chordata,Mammalia,Didelphimorphia,Didelphidae,NA,TRUE,1026
+GCF_016509475.1,37029,Prionailurus bengalensis,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,TRUE,730
+GCF_016699345.2,39432,Saimiri boliviensis boliviensis,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cebidae,NA,NA,783
+GCF_016772045.2,9940,Ovis aries,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,773
+GCF_016881025.1,43179,Ictidomys tridecemlineatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,NA,706
+GCF_016906955.1,41426,Phacochoerus africanus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Suidae,NA,TRUE,728
+GCF_017311325.1,29073,Ursus maritimus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,TRUE,707
+GCF_017591425.1,130825,Ochotona curzoniae,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Ochotonidae,NA,NA,628
+GCF_017639785.1,10036,Mesocricetus auratus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,713
+GCF_018167655.1,111838,Microtus oregoni,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,815
+GCF_018345385.1,494514,Vulpes lagopus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,705
+GCF_018350155.1,46844,Leopardus geoffroyi,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,728
+GCF_018350175.1,9685,Felis catus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,728
+GCF_018350195.1,9694,Panthera tigris,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,729
+GCF_018350215.1,9689,Panthera leo,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,694
+GCF_019054845.1,105255,Dipodomys spectabilis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,TRUE,820
+GCF_019186645.2,9423,Phyllostomus hastatus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,637
+GCF_019320065.1,1574408,Cervus canadensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,748
+GCF_019393635.1,33562,Dromiciops gliroides,SPECIES,Metazoa,Chordata,Mammalia,Microbiotheria,Microbiotheriidae,NA,TRUE,986
+GCF_019923935.1,89462,Bubalus bubalis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,761
+GCF_020171115.1,452646,Neogale vison,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,776
+GCF_020740605.2,9447,Lemur catta,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,649
+GCF_020740685.1,51337,Jaculus jaculus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Dipodidae,NA,TRUE,839
+GCF_020826845.1,77932,Diceros bicornis minor,SUBSPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,NA,NA,840
+GCF_020975775.1,9643,Ursus americanus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,705
+GCF_021218885.2,9995,Marmota monax,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,TRUE,789
+GCF_021234165.1,1884717,Pteronotus mesoamericanus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Mormoopidae,NA,TRUE,633
+GCF_021234435.1,9417,Artibeus jamaicensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,TRUE,639
+GCF_021613505.1,89248,Equus quagga,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,TRUE,762
+GCF_022079265.1,61384,Lynx rufus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,731
+GCF_022355385.1,77151,Mustela nigripes,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,NA,732
+GCF_022376915.1,68408,Moschus berezovskii,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Moschidae,NA,TRUE,792
+GCF_022682495.2,9430,Desmodus rotundus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Phyllostomidae,NA,NA,619
+GCF_022837055.1,61388,Prionailurus viverrinus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,733
+GCF_023065955.2,9644,Ursus arctos,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Ursidae,NA,NA,710
+GCF_023091745.1,37181,Budorcas taxicolor,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,777
+GCF_023159225.1,214514,Perognathus longimembris pacificus,SUBSPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,TRUE,602
+GCF_023699985.2,9874,Odocoileus virginianus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,723
+GCF_023721935.1,29064,Panthera uncia,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,731
+GCF_024139225.1,109475,Suncus etruscus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,721
+GCF_024166365.1,99487,Elephas maximus indicus,SUBSPECIES,Metazoa,Chordata,Mammalia,Proboscidea,Elephantidae,NA,TRUE,960
+GCF_024362965.1,9691,Panthera pardus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,731
+GCF_024542745.1,257877,Macaca thibetana thibetana,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,839
+GCF_024711535.1,94247,Dipodomys merriami,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Heteromyidae,NA,NA,921
+GCF_025265405.1,48708,Mesoplodon densirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Ziphiidae,NA,TRUE,710
+GCF_026419965.1,27615,Kogia breviceps,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Physeteridae,NA,NA,703
+GCF_027406575.1,9470,Nycticebus coucang,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lorisidae,NA,NA,851
+GCF_027409185.1,110931,Cynocephalus volans,SPECIES,Metazoa,Chordata,Mammalia,Dermoptera,Cynocephalidae,NA,TRUE,804
+GCF_027475565.1,32536,Acinonyx jubatus,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,721
+GCF_027574615.1,29078,Eptesicus fuscus,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,604
+GCF_027580195.1,72004,Bos mutus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,761
+GCF_027595985.1,42254,Sorex araneus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,712
+GCF_027887165.1,13616,Monodelphis domestica,SPECIES,Metazoa,Chordata,Mammalia,Didelphimorphia,Didelphidae,NA,TRUE,1049
+GCF_028018385.1,61452,Neofelis nebulosa,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,735
+GCF_028021215.1,9764,Eschrichtius robustus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Eschrichtiidae,NA,NA,730
+GCF_028023285.1,2746895,Balaenoptera ricei,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,718
+GCF_028533385.1,9690,Panthera onca,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Felidae,NA,NA,720
+GCF_028538775.1,159337,Myotis yumanensis,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,NA,459
+GCF_028564815.1,27606,Eubalaena glacialis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenidae,NA,TRUE,730
+GCF_028583685.1,3040969,Petaurus breviceps papuanus,SUBSPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Petauridae,NA,TRUE,1035
+GCF_028858775.2,9598,Pan troglodytes,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,881
+GCF_028878055.3,9590,Symphalangus syndactylus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hylobatidae,NA,TRUE,859
+GCF_028885625.2,9600,Pongo pygmaeus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,TRUE,904
+GCF_028885655.2,9601,Pongo abelii,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,903
+GCF_029215605.1,9716,Mirounga angustirostris,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,NA,NA,713
+GCF_029281585.2,9595,Gorilla gorilla gorilla,SUBSPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,TRUE,902
+GCF_029289425.2,9597,Pan paniscus,SPECIES,Metazoa,Chordata,Mammalia,Primates,Hominidae,NA,NA,885
+GCF_029378745.1,9915,Bos indicus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,768
+GCF_029407905.1,3119969,Bubalus kerabau,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,TRUE,782
+GCF_029834395.1,62283,Sorex fumeus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Soricidae,NA,TRUE,793
+GCF_030014295.1,9785,Loxodonta africana,SPECIES,Metazoa,Chordata,Mammalia,Proboscidea,Elephantidae,NA,NA,993
+GCF_030020395.1,143292,Manis pentadactyla,SPECIES,Metazoa,Chordata,Mammalia,Pholidota,Manidae,NA,TRUE,756
+GCF_030028045.1,575201,Hippopotamus amphibius kiboko,SUBSPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Hippopotamidae,NA,TRUE,733
+GCF_030222135.1,37293,Aotus nancymaae,SPECIES,Metazoa,Chordata,Mammalia,Primates,Aotidae,NA,TRUE,819
+GCF_030254825.1,10047,Meriones unguiculatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,775
+GCF_030435755.1,9978,Ochotona princeps,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Ochotonidae,NA,NA,671
+GCF_030435805.1,9666,Mustela lutreola,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,747
+GCF_030445035.2,9361,Dasypus novemcinctus,SPECIES,Metazoa,Chordata,Mammalia,Cingulata,Dasypodidae,NA,NA,1063
+GCF_032405125.1,34865,Capricornis sumatraensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,772
+GCF_032452875.1,9906,Bos javanicus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,784
+GCF_033115175.1,9983,Lepus europaeus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,TRUE,818
+GCF_033118175.1,30532,Dama dama,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,NA,797
+GCF_034190915.1,10141,Cavia porcellus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Caviidae,NA,TRUE,845
+GCF_036321535.1,9838,Camelus dromedarius,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Camelidae,NA,NA,644
+GCF_036323735.1,10116,Rattus norvegicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,796
+GCF_036850765.1,59482,Saccopteryx bilineata,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,TRUE,753
+GCF_036850995.1,249018,Saccopteryx leptura,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Emballonuridae,NA,TRUE,750
+GCF_037783145.1,9798,Equus przewalskii,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,NA,736
+GCF_037993035.1,9541,Macaca fascicularis,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,856
+GCF_039906515.1,82174,Pseudorca crassidens,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,710
+GCF_041146395.1,859984,Eulemur rufifrons,SPECIES,Metazoa,Chordata,Mammalia,Primates,Lemuridae,NA,TRUE,680
+GCF_041296235.1,9793,Equus asinus,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,NA,768
+GCF_041296265.1,9796,Equus caballus,SPECIES,Metazoa,Chordata,Mammalia,Perissodactyla,Equidae,NA,NA,770
+GCF_042477335.2,37174,Ovis canadensis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Bovidae,NA,NA,785
+GCF_043159975.1,9545,Macaca nemestrina,SPECIES,Metazoa,Chordata,Mammalia,Primates,Cercopithecidae,NA,NA,863
+GCF_900094665.2,10089,Mus caroli,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,694
+GCF_900095145.1,10093,Mus pahari,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,684
+GCF_900497805.2,29139,Vombatus ursinus,SPECIES,Metazoa,Chordata,Mammalia,Diprotodontia,Vombatidae,NA,TRUE,1060
+GCF_902635505.1,9305,Sarcophilus harrisii,SPECIES,Metazoa,Chordata,Mammalia,Dasyuromorphia,Dasyuridae,NA,TRUE,929
+GCF_902655055.1,9657,Lutra lutra,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,728
+GCF_902686445.1,30640,Sciurus carolinensis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Sciuridae,NA,TRUE,839
+GCF_902729225.1,143291,Pteropus medius,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Pteropodidae,NA,NA,603
+GCF_902806735.1,447135,Myodes glareolus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,702
+GCF_903992535.2,1047088,Arvicola amphibius,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,695
+GCF_903995435.1,60746,Acomys russatus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,690
+GCF_905146905.1,34880,Nyctereutes procyonoides,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Canidae,NA,NA,719
+GCF_907164565.1,48139,Psammomys obesus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,NA,708
+GCF_910594005.1,9860,Cervus elaphus,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,TRUE,770
+GCF_922984935.1,9662,Meles meles,SPECIES,Metazoa,Chordata,Mammalia,Carnivora,Mustelidae,NA,TRUE,783
+GCF_937001465.1,9733,Orcinus orca,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,712
+GCF_943737965.1,109678,Phodopus roborovskii,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,706
+GCF_947179515.1,10129,Apodemus sylvaticus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Muridae,NA,TRUE,799
+GCF_949774975.1,27610,Lagenorhynchus albirostris,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,703
+GCF_949786415.1,42410,Peromyscus eremicus,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,NA,773
+GCF_949987515.2,9728,Delphinus delphis,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,708
+GCF_949987535.1,9767,Balaenoptera acutorostrata,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Balaenopteridae,NA,NA,731
+GCF_950005125.1,269649,Chionomys nivalis,SPECIES,Metazoa,Chordata,Mammalia,Rodentia,Cricetidae,NA,TRUE,699
+GCF_950295315.1,9365,Erinaceus europaeus,SPECIES,Metazoa,Chordata,Mammalia,Eulipotyphla,Erinaceidae,NA,TRUE,767
+GCF_963259705.1,98922,Myotis daubentonii,SPECIES,Metazoa,Chordata,Mammalia,Chiroptera,Vespertilionidae,NA,TRUE,614
+GCF_963455315.2,9731,Globicephala melas,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Delphinidae,NA,NA,706
+GCF_963924675.1,9742,Phocoena phocoena,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Phocoenidae,NA,NA,708
+GCF_963930625.1,9886,Muntiacus reevesi,SPECIES,Metazoa,Chordata,Mammalia,Artiodactyla,Cervidae,NA,TRUE,763
+GCF_964237555.1,9986,Oryctolagus cuniculus,SPECIES,Metazoa,Chordata,Mammalia,Lagomorpha,Leporidae,NA,NA,809
