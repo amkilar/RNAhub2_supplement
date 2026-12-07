@@ -1,0 +1,1 @@
+/home/akilar/rnahub/rnahub//rnahub.py --cpus 2 --input /home/akilar/rnahub_examples/TR_vert/telomerase_RNA_human.fa --db /home/akilar/rnahub_examples/TR_vert/Vertebrates.fasta --job-folder /home/akilar/rnahub_examples/TR_vert/rnahub
